@@ -1,0 +1,8 @@
+{"praxen":[
+{"lat":50.43397,"lon":12.70991,"t":{"name":"Silke Menge","amenity":"dentist"}},
+{"lat":50.43747,"lon":12.70703,"t":{"name":"Zahnarztpraxis Thomas Mißler","amenity":"dentist","addr:street":"Eibenstocker Straße","addr:housenumber":"72","addr:postcode":"08349","addr:city":"Johanngeorgenstadt"}},
+{"lat":50.4813,"lon":12.97423,"t":{"name":"Zahnarztpraxis Steinberger","amenity":"dentist","addr:street":"Karlsbader Straße","addr:housenumber":"163","addr:postcode":"09465","addr:city":"Sehmatal","contact:phone":"+49 37342 8157","contact:website":"https://www.zahnarzt-dr-steinberger.de/","opening_hours":"Mo-Fr 07:15-11:00, Mo,Th 13:00-17:00"}},
+{"lat":50.48547,"lon":12.9716,"t":{"name":"Arztpraxis Seupel","amenity":"doctors","healthcare:speciality":"general","addr:street":"Siedlung","addr:housenumber":"1","addr:postcode":"09465","addr:city":"Sehmatal","contact:phone":"+49 37342 8193","opening_hours":"Mo,Fr 08:00-12:00, Mo,Th 15:00-19:00; Tu 08:00-13:00"}},
+{"lat":50.48555,"lon":12.97163,"t":{"name":"Zahnarztpraxis Müller","amenity":"dentist","addr:street":"Siedlung","addr:housenumber":"1","addr:postcode":"09465","addr:city":"Sehmatal","contact:phone":"+49 37342 8194","opening_hours":"Mo,Tu,Th 07:30-12:00,14:30-18:00; We,Fr 07:30-12:00"}},
+{"lat":50.49553,"lon":12.60134,"t":{"name":"Zahnarztpraxis Matthes","amenity":"dentist","healthcare:speciality":"dentist","addr:street":"Clara-Angermann-Straße","addr:housenumber":"8","addr:postcode":"08309","addr:city":"Eibenstock","contact:phone":"+49 37752 2067","opening_hours":"Mo,Tu,Th 08:00-12:00,13:00-18:00; We 08:00-12:00; Fr 08:00-12:00,13:00-16:00"}}
+]}

@@ -1,0 +1,16 @@
+{"praxen":[
+{"lat":52.56755,"lon":14.07334,"t":{"name":"Hausarztpraxis-Pogoreutz","amenity":"doctors","healthcare:speciality":"general","addr:street":"Hauptstraße","addr:housenumber":"3","addr:postcode":"15377","addr:city":"Buckow (Märkische Schweiz)","website":"https://www.hausarztpraxis-pogoreutz.de/"}},
+{"lat":52.56839,"lon":14.07311,"t":{"name":"Gesundheitszentrum Buckow","amenity":"clinic","healthcare:speciality":"general;gynaecology","addr:street":"Am Markt","addr:housenumber":"7","addr:postcode":"15377","addr:city":"Buckow (Märkische Schweiz)","website":"https://www.gesundheitszentrum-buckow.de/"}},
+{"lat":52.57161,"lon":14.07,"t":{"name":"Wiencke","amenity":"dentist","addr:street":"Ringstraße","addr:housenumber":"22","addr:postcode":"15377","addr:city":"Buckow (Märkische Schweiz)","phone":"+49 33433 57058","opening_hours":"Mo-We,Fr 07:00-12:00, Mo,Th 14:00-19:00, We 07:00-14:00"}},
+{"lat":52.66355,"lon":14.22599,"t":{"name":"Zahnarztpraxis Dr. Wesolek","amenity":"dentist","addr:street":"Hauptstraße","addr:housenumber":"79","addr:postcode":"15320","addr:city":"Neutrebbin"}},
+{"lat":52.71969,"lon":14.27008,"t":{"name":"Dr. Rainer Fricke Allgemeinarzt","amenity":"doctors","healthcare:speciality":"general"}},
+{"lat":52.72038,"lon":14.13692,"t":{"name":"Zahnmedizin im Oderland","amenity":"dentist"}},
+{"lat":52.72134,"lon":14.134,"t":{"name":"Fachzahnärzte Ehritt & Schultze","amenity":"dentist","opening_hours":"Mo,Th 08:30-11:30,14:00-17:30; Tu,We,Fr 08:30-11:30"}},
+{"lat":52.78282,"lon":14.03741,"t":{"name":"Zahnarztpraxis K. Großkopf","amenity":"dentist","addr:street":"Alte Scheunenstraße","addr:housenumber":"1","addr:postcode":"16259","addr:city":"Bad Freienwalde (Oder)"}},
+{"lat":52.78362,"lon":14.03401,"t":{"name":"Kurstadt Zahnarzt","amenity":"dentist","website":"https://kurstadt-zahnarzt.de/"}},
+{"lat":52.7868,"lon":14.03216,"t":{"name":"Sabine Kettel","amenity":"dentist","addr:street":"Grünstraße","addr:housenumber":"19","addr:postcode":"16259","addr:city":"Bad Freienwalde (Oder)","website":"https://www.zahnarztpraxis-kettel.de/"}},
+{"lat":52.78686,"lon":14.03248,"t":{"name":"Ina Preller","amenity":"doctors","healthcare:speciality":"paediatrics","addr:street":"Grünstraße","addr:housenumber":"17","addr:postcode":"16259","addr:city":"Bad Freienwalde (Oder)","contact:phone":"+49 3344 3614","opening_hours":"Mo 08:00-12:00; Tu 10:00-12:00; Th 10:00-12:00; Fr 10:00-12:00"}},
+{"lat":52.78791,"lon":14.02874,"t":{"name":"MVZ Zahnmedizin","amenity":"dentist","phone":"+49 3344 33477312"}},
+{"lat":52.86895,"lon":14.04266,"t":{"name":"Christian Voß","amenity":"doctors","healthcare:speciality":"general","addr:street":"Angermünder Straße","addr:housenumber":"22","addr:postcode":"16248","addr:city":"Oderberg","phone":"+49 33369 9741","opening_hours":"Mo 08:00-11:30,15:00-17:30; Tu 08:00-10:00; We 08:00-11:30; Th 15:00-17:30; Fr 08:00-11:30"}},
+{"lat":52.92242,"lon":14.11999,"t":{"name":"BAG-Hausärtzliche Praxis Lunow","amenity":"doctors","healthcare:speciality":"general","addr:street":"Fischerstraße","addr:housenumber":"1a","addr:postcode":"16248","addr:city":"Lunow-Stolzenhagen","phone":"+49 33365 655","opening_hours":"Mo,Th 08:00-11:00,15:00-18:00; Tu,Fr 08:00-11:00; We 08:00-09:00"}}
+]}

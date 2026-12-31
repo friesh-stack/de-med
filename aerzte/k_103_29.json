@@ -1,0 +1,13 @@
+{"praxen":[
+{"lat":51.74224,"lon":14.63355,"t":{"name":"Zahnarztpraxis- Dipl.med. Margit Müller","amenity":"dentist","addr:street":"August-Bebel-Straße","addr:housenumber":"49","addr:postcode":"03149","addr:city":"Forst (Lausitz)","phone":"+49 3562 7559","opening_hours":"Mo,Th 09:00-12:00, Mo 14:00-18:00, Tu 09:00-12:00,14:00-16:30, We 09:00-13:00, Fr 09:00-12:00"}},
+{"lat":51.94758,"lon":14.67923,"t":{"name":"Psychiatrische Tagesklinik","amenity":"clinic","healthcare:speciality":"psychiatry","addr:street":"Am Gehege","addr:housenumber":"1 a","addr:postcode":"03172","addr:city":"Guben"}},
+{"lat":51.95766,"lon":14.69122,"t":{"name":"Hartwich","amenity":"dentist","healthcare:speciality":"stomatology","phone":"+49 3561 3914"}},
+{"lat":51.95774,"lon":14.69117,"t":{"name":"Pech","amenity":"dentist","healthcare:speciality":"stomatology","phone":"+49 3561 433338"}},
+{"lat":51.50486,"lon":14.62907,"t":{"name":"Tagesklinik Weißwasser","amenity":"clinic","healthcare:speciality":"psychiatry","website":"https://www.skh-grossschweidnitz.sachsen.de/medizinische-einrichtungen/tageskliniken/tagesklinik-weisswasser/"}},
+{"lat":51.50528,"lon":14.63217,"t":{"name":"Zahnarztpraxis Nickel","amenity":"dentist","addr:street":"Berliner Straße","addr:housenumber":"39","addr:postcode":"02943","addr:city":"Weißwasser/O.L.","phone":"+49 3576 205323"}},
+{"lat":51.51564,"lon":14.71796,"t":{"name":"Praxis Dr. Schmitz","amenity":"dentist","addr:street":"Görlitzer Straße","addr:housenumber":"1","addr:postcode":"02957","addr:city":"Krauschwitz"}},
+{"lat":51.52025,"lon":14.71419,"t":{"name":"Arztpraxis Dipl. med. Schartel","amenity":"doctors","healthcare:speciality":"paediatrics","addr:street":"Geschwister-Scholl-Straße","addr:housenumber":"41","addr:postcode":"02957","addr:city":"Krauschwitz"}},
+{"lat":51.53268,"lon":14.66263,"t":{"name":"Noack","amenity":"dentist"}},
+{"lat":51.5391,"lon":14.53275,"t":{"name":"Arztpraxis Rudtsch","amenity":"doctors","healthcare:speciality":"general","addr:street":"Strugaaue","addr:housenumber":"6","addr:postcode":"02959","addr:city":"Schleife","contact:phone":"+49 35773 71015","contact:website":"http://www.arztpraxis-schleife.de","opening_hours":"Mo,Th 08:00-11:00,15:00-18:00; Tu,We,Fr 08:00-11:00; PH off"}},
+{"lat":51.53914,"lon":14.5317,"t":{"name":"Zahnarztpraxis Christoffel","amenity":"dentist","healthcare:speciality":"dentist","addr:street":"Strugaaue","addr:housenumber":"2","addr:postcode":"02959","addr:city":"Schleife","contact:phone":"+49 35773 76930","opening_hours":"Mo-We 08:00-12:00,14:00-18:00; Th 08:00-12:00; PH off"}}
+]}

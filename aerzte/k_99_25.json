@@ -1,0 +1,4 @@
+{"praxen":[
+{"lat":49.51031,"lon":12.54813,"t":{"name":"Allgemeinarzt, Dres. Feldmeier","amenity":"doctors","healthcare:speciality":"general","addr:street":"Hauptstraße","addr:housenumber":"10","addr:postcode":"92539","addr:city":"Schönsee","phone":"+49 9674 92200","opening_hours":"Mo 07:00-12:00; Tu 07:00-12:00,15:00-18:00; We,Th 07:00-12:00; Fr 07:00-12:00,15:00-18:00"}},
+{"lat":49.5136,"lon":12.54919,"t":{"name":"Allgemeinarztpraxis Dr. Killer und Kollegen","amenity":"doctors","healthcare:speciality":"general","addr:street":"Eslarner Straße","addr:housenumber":"5","addr:postcode":"92539","addr:city":"Schönsee","phone":"+49 9674 257","opening_hours":"Mo-Fr 07:30-12:00,15:00-18:00; We 07:30-12:00"}}
+]}

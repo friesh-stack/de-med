@@ -1,0 +1,15 @@
+{"praxen":[
+{"lat":53.54589,"lon":11.50093,"t":{"name":"Dr. G. Reichelt M.Sc. & Chr. Reichelt-Bohse","amenity":"dentist","addr:street":"Wiesenweg","addr:housenumber":"3a","addr:postcode":"19086","addr:city":"Plate","phone":"+49 3861 21 81","website":"https://www.zahnarztpraxisplate.de/","opening_hours":"Mo,We,Th 07:00-11:30,13:00-18:30; Tu,Fr 07:00-11:30"}},
+{"lat":53.60214,"lon":11.55955,"t":{"name":"Zahnarztpraxis Dipl.-Stom. Klaudiusz Orlik","amenity":"dentist","phone":"+49 3860 238","opening_hours":"Mo-Tu 08:00-11:30, 13:00-17:00; We 08:30-11:30, 14:30-17:00, Th 08:30-11:30, 14:30-17:30; Fr 08:00-11:30"}},
+{"lat":53.65936,"lon":11.90214,"t":{"name":"Dr. Elke Brandt","amenity":"doctors","healthcare:speciality":"general","website":"http://www.arztpraxis-brandt.de/","opening_hours":"Mo-Th 08:00-11:30,15:30-17:00; We,Fr 08:00-11:30; Sa 08:00-10:00"}},
+{"lat":53.65941,"lon":11.90216,"t":{"name":"Zahnarztpraxis Brandt","amenity":"dentist","addr:street":"Am Mattenstieg","addr:housenumber":"1","addr:postcode":"19406","addr:city":"Dabel","contact:phone":"+49 38485 20424","contact:website":"http://www.arztpraxis-brandt.de/","opening_hours":"Mo 08:00-12:30,14:00-16:00; Tu,Th 08:00-12:00,14:00-18:00; We,Fr 08:00-12:00; Sa,Su,PH off"}},
+{"lat":53.71396,"lon":11.82487,"t":{"name":"Praxis Fels","amenity":"dentist","contact:phone":"+49 3847 5353"}},
+{"lat":53.71487,"lon":11.83073,"t":{"name":"Zahnarzt Zander","amenity":"dentist"}},
+{"lat":53.74342,"lon":11.71028,"t":{"name":"Praxis für Zahnerhaltung und Kieferorthopädie - Dr. Ronald Möbius MSc. & Sebastian Möbius","amenity":"dentist","addr:street":"Bergstraße","addr:housenumber":"1a","addr:postcode":"19412","addr:city":"Brüel","phone":"+49 38483 3150","website":"https://www.moebius-dental.de/","opening_hours":"Mo-Th 07:00-12:00, 13:00-18:00"}},
+{"lat":53.84197,"lon":11.97748,"t":{"name":"Orthopädische Praxis","amenity":"doctors","healthcare:speciality":"orthopaedics","addr:street":"Am Forsthof","addr:housenumber":"22","addr:postcode":"18246","addr:city":"Bützow"}},
+{"lat":53.84202,"lon":11.97776,"t":{"name":"Internist","amenity":"doctors","healthcare:speciality":"internal","addr:street":"Am Forsthof","addr:housenumber":"22","addr:postcode":"18246","addr:city":"Bützow"}},
+{"lat":53.84214,"lon":11.97762,"t":{"name":"Zahnarztpraxis","amenity":"dentist","addr:street":"Am Forsthof","addr:housenumber":"22","addr:postcode":"18246","addr:city":"Bützow","opening_hours":"Mo 08:00-12:00,14:00-18:00; Tu 08:00-14:00; We 08:00-12:00; Th 14:00-18:30; Fr 08:00-12:00"}},
+{"lat":53.84566,"lon":11.99163,"t":{"name":"Cornelia Kühn","amenity":"dentist"}},
+{"lat":53.84568,"lon":11.99156,"t":{"name":"Sandra Köpke","amenity":"dentist"}},
+{"lat":53.84811,"lon":11.98238,"t":{"name":"Hefftler","amenity":"doctors","healthcare:speciality":"general","addr:street":"Langestraße","addr:housenumber":"36","addr:postcode":"18246","addr:city":"Bützow"}}
+]}

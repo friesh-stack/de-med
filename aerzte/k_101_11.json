@@ -1,0 +1,6 @@
+{"praxen":[
+{"lat":50.99286,"lon":5.99198,"t":{"name":"Katharina Kasper ViaNobis GmbH","amenity":"doctors","healthcare:speciality":"psychiatry","addr:street":"Katharina-Kasper-Straße","addr:housenumber":"6","addr:postcode":"52538","addr:city":"Gangelt","phone":"+49 2454 590","website":"https://www.vianobis.de"}},
+{"lat":50.99481,"lon":5.99961,"t":{"name":"MVZ Dental Center Gangelt","amenity":"dentist","healthcare:speciality":"stomatology","addr:street":"Hanxler Straße","addr:housenumber":"8","addr:postcode":"52538","addr:city":"Gangelt","website":"https://www.dc-gangelt.com/","opening_hours":"Mo,Tu,Th 08:00-19:00; We 08:00-17:00; Fr 08:00-13:00"}},
+{"lat":50.99593,"lon":5.99905,"t":{"name":"Gemeinschaftspraxis von den Driesch jun., Becker","amenity":"doctors","healthcare:speciality":"general","addr:street":"Lindenstraße","addr:housenumber":"2","addr:postcode":"52538","addr:city":"Gangelt","phone":"+49 2454 5027","opening_hours":"Mo-Fr 07:30-12:30; Mo,Tu,Th,Fr 16:30-17:30"}},
+{"lat":50.99754,"lon":5.93203,"t":{"name":"Praxis Dr. med. Harry Kurvers","amenity":"doctors","healthcare:speciality":"general","addr:street":"Römerstraße","addr:housenumber":"18","addr:postcode":"52538","addr:city":"Selfkant","phone":"+49 2456 3215","opening_hours":"Mo-Fr 08:30-11:30; Mo,Th 16:00-19:00"}}
+]}

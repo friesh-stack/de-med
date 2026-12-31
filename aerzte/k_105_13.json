@@ -1,0 +1,6 @@
+{"praxen":[
+{"lat":52.58056,"lon":6.9451,"t":{"name":"Zahnarztpraxis Hoogstede Vechtetal Dr.Elisabeth Robbert","amenity":"dentist","addr:street":"Wilsumer Straße","addr:housenumber":"3c","addr:postcode":"49846","addr:city":"Hoogstede","phone":"+49 5944 471"}},
+{"lat":52.60889,"lon":6.84224,"t":{"name":"van der Veen","amenity":"dentist","addr:street":"Moalenkamp","addr:housenumber":"4","addr:postcode":"49824","addr:city":"Emlichheim"}},
+{"lat":52.6111,"lon":6.85367,"t":{"name":"Dr. Proll","amenity":"dentist","addr:street":"Mühlenstraße","addr:housenumber":"12","addr:postcode":"49824","addr:city":"Emlichheim","website":"https://www.praxis-proll.de/"}},
+{"lat":52.61516,"lon":6.84861,"t":{"name":"Gemeinschaftspraxis Am Park","amenity":"doctors","healthcare:speciality":"general","opening_hours":"Mo-Tu 07:30-12:00,15:00-18:00; We 07:30-12:00; Th 07:30-13:00,14:00-18:30; Fr 07:30-12:00; PH off"}}
+]}

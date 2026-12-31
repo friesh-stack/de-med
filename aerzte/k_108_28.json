@@ -1,0 +1,4 @@
+{"praxen":[
+{"lat":54.01572,"lon":14.05136,"t":{"name":"Jens Dillmann","amenity":"doctors","healthcare:speciality":"general","addr:street":"Am Kurplatz","addr:housenumber":"20","addr:postcode":"17459","addr:city":"Ückeritz","opening_hours":"Mo 07:00-11:00,15:00-17:00; Tu 07:00-11:00,15:00-17:00; We 07:00-11:00; Th 15:00-17:00; Fr 07:00-11:00; Sa off; Su off"}},
+{"lat":54.03324,"lon":14.01915,"t":{"name":"Jörn Wabnitz","amenity":"doctors","healthcare:speciality":"general;internal","addr:street":"Triftweg","addr:postcode":"17459","addr:city":"Loddin","phone":"+49 38375 20424","opening_hours":"Mo-Th 07:30-11:30, Mo-Tu 16:00-18:00, Fr 07:30-14:00"}}
+]}

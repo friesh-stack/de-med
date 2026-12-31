@@ -1,0 +1,16 @@
+{"praxen":[
+{"lat":53.50654,"lon":13.74778,"t":{"name":"Frau Dr. med. Marita Litzenberger","amenity":"doctors","healthcare:speciality":"general"}},
+{"lat":53.50678,"lon":13.74406,"t":{"name":"Herr Dipl.-Med. Axel Lichteblau","amenity":"doctors","healthcare:speciality":"general","addr:street":"Falkenberger Straße","addr:housenumber":"2a","addr:postcode":"17335","addr:city":"Strasburg (Uckermark)"}},
+{"lat":53.50722,"lon":13.98911,"t":{"name":"Lutz Fehrmann","amenity":"dentist","opening_hours":"Mo,Tu,Th 08:00-12:30, Mo,Tu 14:00-17:00, Th 15:00-17:30; We,Fr 07:00-11:30"}},
+{"lat":53.50761,"lon":13.98661,"t":{"name":"Dr. med. Heike Quenkert","amenity":"doctors","healthcare:speciality":"gynaecology","addr:street":"Gartenstraße","addr:housenumber":"60","addr:postcode":"17309","addr:city":"Pasewalk","opening_hours":"Mo,We,Fr 08:00-12:00, Mo 13:00-16:00, Tu,Th 09:00-12:00,13:00-18:00"}},
+{"lat":53.50792,"lon":13.74335,"t":{"name":"Marie-Luise Reimann","amenity":"dentist","addr:street":"Baustraße","addr:housenumber":"42","addr:postcode":"17335","addr:city":"Strasburg (Uckermark)"}},
+{"lat":53.66709,"lon":13.55038,"t":{"name":"MVZ","amenity":"doctors","healthcare:speciality":"ophthalmology","addr:street":"An der Marienkirche","addr:housenumber":"1","addr:postcode":"17098","addr:city":"Friedland","contact:phone":"+49 39601 20068"}},
+{"lat":53.66979,"lon":13.54904,"t":{"name":"Birgit Repschläger","amenity":"dentist"}},
+{"lat":53.67172,"lon":13.56,"t":{"name":"Zahnarzt Christian Schultz","amenity":"dentist","healthcare:speciality":"dentistry","addr:street":"Pasewalker Straße","addr:housenumber":"6","addr:postcode":"17098","addr:city":"Friedland","phone":"+49 3960121464","website":"https://www.christian-schultz.de/","opening_hours":"Mo-Fr 07:30-12:00, Mo,Tu,Th 14:00-18:00"}},
+{"lat":53.67448,"lon":13.56068,"t":{"name":"Arztpraxis","amenity":"doctors","healthcare:speciality":"general"}},
+{"lat":53.76445,"lon":13.78493,"t":{"name":"Ameos Poliklinikum Ducherow","amenity":"doctors","healthcare:speciality":"general","addr:street":"Hauptstraße","addr:housenumber":"73","addr:postcode":"17398","addr:city":"Ducherow","phone":"+49 39726 202 67","opening_hours":"Mo-Fr 07:30-12:00, Mo-Tu 13:00-18:00, We \"nach Vereinbarung\""}},
+{"lat":53.76833,"lon":13.97261,"t":{"name":"Dr. med. Heidemarie Winter","amenity":"dentist","addr:street":"Haffstraße","addr:housenumber":"28","addr:postcode":"17375","addr:city":"Mönkebude","phone":"+493977420382"}},
+{"lat":53.786,"lon":13.53341,"t":{"name":"Arztraxis Dr.med.Christine Albrecht","amenity":"doctors","healthcare:speciality":"general","addr:street":"Burgstraße","addr:housenumber":"72","addr:postcode":"17392","addr:city":"Spantekow","contact:phone":"+49 397 27 20 216","opening_hours":"Mo-Th 07:30-11:30; Tu 15:00-18:00; Th 14:00-16:00; Fr 07:30-11:00"}},
+{"lat":53.87328,"lon":13.91595,"t":{"name":"Zahnarztpraxis","amenity":"dentist","opening_hours":"Mo,Tu,Th 08:00-12:00,14:00-18:00; We,Fr 08:00-12:00"}},
+{"lat":53.97624,"lon":13.55029,"t":{"name":"Dr. med. Christina Pohlman","amenity":"doctors","healthcare:speciality":"general","addr:street":"Am Mühlenberg","addr:housenumber":"29","addr:postcode":"17495","addr:city":"Züssow","phone":"+49 38355 612 30","website":"https://www.landarztpraxis-pohlman.de/","opening_hours":"PH off; Mo-Fr 08:00-10:30; Mo 16:00-18:00; Th 15:00-17:00"}}
+]}

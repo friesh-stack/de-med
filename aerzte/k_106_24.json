@@ -1,0 +1,20 @@
+{"praxen":[
+{"lat":53.05349,"lon":12.29186,"t":{"name":"Dr. Evelyn Jannasch","amenity":"doctors","healthcare:speciality":"depth","website":"http://jannasch.com"}},
+{"lat":53.35317,"lon":12.358,"t":{"name":"Praxis Ingolf Müller Facharzt für Allgemeinmedizin","amenity":"doctors","healthcare:speciality":"general","addr:street":"Freyensteiner Chaussee","addr:housenumber":"28","addr:postcode":"17209","addr:city":"Altenhof"}},
+{"lat":53.44658,"lon":12.28287,"t":{"name":"Dr. med. Jan Wilde","amenity":"doctors","healthcare:speciality":"general;ultraschalldiagnostik"}},
+{"lat":53.45697,"lon":12.04472,"t":{"name":"Rudolf Retzlaff","amenity":"doctors","healthcare:speciality":"general","contact:phone":"+49 38731 22950"}},
+{"lat":53.45891,"lon":12.26148,"t":{"name":"Dental Manufaktur Prüßner","amenity":"dentist","opening_hours":"Mo-Fr 07:30-12:30,13:30-17:00"}},
+{"lat":53.45927,"lon":12.03699,"t":{"name":"Dr. Herling","amenity":"doctors","healthcare:speciality":"internal","contact:phone":"+49 38731 22774","opening_hours":"Mo,Tu,Th 07:30-11:30,15:00-17:00; We,Fr 07:30-11:30; Sa,Su,PH off"}},
+{"lat":53.46062,"lon":12.03377,"t":{"name":"Zahnarztpraxis Heike Jesse","amenity":"dentist","contact:phone":"+49 38731 23333","contact:website":"https://www.zahnaerztin-jesse.de/","opening_hours":"Mo 09:00-12:00,15:00-18:00; Tu 08:00-12:00,13:00-16:00; We 08:00-12:00,14:00-17:30; Th 08:00-12:00; Fr 08:00-11:30; Sa,Su,PH off"}},
+{"lat":53.4618,"lon":12.03055,"t":{"name":"Praxis Wallstabe","amenity":"doctors","healthcare:speciality":"surgery","addr:street":"Am Markt","addr:housenumber":"14","addr:postcode":"19386","addr:city":"Lübz","contact:phone":"+49 38731 23106","contact:website":"http://praxis-wallstabe.de/","opening_hours":"Mo,Tu,Th 08:00-12:00,14:00-17:00; We,Fr 08:00-12:00; Sa,Su,PH off"}},
+{"lat":53.46292,"lon":12.02662,"t":{"name":"Ralf Müller","amenity":"doctors","healthcare:speciality":"general","contact:phone":"+49 38731 22231"}},
+{"lat":53.46356,"lon":12.02497,"t":{"name":"Zahnarztpraxis Katja Schwarz","amenity":"dentist","contact:phone":"+49 38731 20765","contact:website":"https://www.zahnarztpraxis-katja-schwarz.de/","opening_hours":"Mo-Fr 07:45-12:00, Mo,We 13:00-18:00, Tu,Th 13:00-15:00; Sa,Su,PH off"}},
+{"lat":53.46372,"lon":12.03068,"t":{"name":"Janek Hasak","amenity":"dentist","contact:phone":"+49 38731 23100","contact:website":"https://www.zahnarzt-luebz.de/","opening_hours":"Mo,Th 08:00-12:00; Tu 08:00-12:00,13:00-19:00; We,Fr 08:00-12:00; Sa,Su,PH off"}},
+{"lat":53.46531,"lon":12.02617,"t":{"name":"Dr. med Kirsten Rogman","amenity":"doctors","healthcare:speciality":"gynaecology","contact:phone":"+493873122266","opening_hours":"Mo-Fr 08:00-12:00, Tu,Th 13:00-16:00, Mo 13:00-17:00"}},
+{"lat":53.46596,"lon":12.03976,"t":{"name":"Dr. Bianca Lupu","amenity":"doctors","healthcare:speciality":"general","contact:phone":"+49 38731 22583","opening_hours":"Mo,Th 08:00-13:30,14:30-17:00; Tu,We 08:00-12:00; Fr 08:00-11:00; Sa,Su,PH off"}},
+{"lat":53.46598,"lon":12.0403,"t":{"name":"Elenore Jekal","amenity":"doctors","healthcare:speciality":"general","contact:phone":"+49 38731 24633"}},
+{"lat":53.46601,"lon":12.04011,"t":{"name":"Jens Küchler","amenity":"doctors","healthcare:speciality":"internal","contact:phone":"+49 38731 23325"}},
+{"lat":53.46607,"lon":12.03987,"t":{"name":"Olaf Mews","amenity":"dentist","contact:phone":"+4938731 23361","opening_hours":"Mo 08:00-12:00,13:00-16:00, Tu 08:00-12:00,13:00-17:00; Th 08:00-12:00,13:00-17:00; Fr 08:00-12:00; Sa,Su,PH off"}},
+{"lat":53.4661,"lon":12.03957,"t":{"name":"HNO Kirsten Schöler","amenity":"doctors","healthcare:speciality":"otolaryngology","contact:phone":"+49 38731 564445","contact:website":"https://hnopraxis-schoeler.de/"}},
+{"lat":53.47443,"lon":12.42072,"t":{"name":"Jacqueline Thamm","amenity":"doctors","healthcare:speciality":"gynaecology","addr:street":"Clara-Zetkin-Ring","addr:housenumber":"24","addr:postcode":"17213","addr:city":"Malchow"}}
+]}

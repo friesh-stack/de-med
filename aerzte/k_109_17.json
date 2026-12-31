@@ -1,0 +1,19 @@
+{"praxen":[
+{"lat":54.51956,"lon":8.68473,"t":{"name":"Medizinisches Versorgungszentrum Pellworm","amenity":"doctors","healthcare:speciality":"general","addr:street":"Uthlandestraße","addr:housenumber":"7","addr:postcode":"25849","addr:city":"Pellworm","phone":"+49 4844 9010","opening_hours":"Mo-Fr 08:00-11:00, Mo 16:00-18:00, Fr 16:00-17:00"}},
+{"lat":54.61741,"lon":8.96874,"t":{"name":"Zahnarztpraxis Svenja Erichsen","amenity":"dentist"}},
+{"lat":54.61797,"lon":8.96458,"t":{"name":"Zahnärzte Larsen","amenity":"dentist","addr:street":"Markt","addr:housenumber":"17","addr:postcode":"25821","addr:city":"Bredstedt","phone":"+49 4671 3055"}},
+{"lat":54.61827,"lon":8.96274,"t":{"name":"Zahnarztpraxis Gundula Jobst","amenity":"dentist","addr:street":"Bohnenstraße","addr:housenumber":"2","addr:postcode":"25821","addr:city":"Bredstedt"}},
+{"lat":54.61898,"lon":8.96153,"t":{"name":"Ihr Zahnarzt Mikkel Ro Larsen","amenity":"dentist"}},
+{"lat":54.62119,"lon":8.95787,"t":{"name":"Augenarztpraxis Bredstedt","amenity":"doctors","healthcare:speciality":"ophthalmology"}},
+{"lat":54.62135,"lon":8.95781,"t":{"name":"Dres. Katrin Breckling (Internistin) und Angelika Sauter (Allgemeinmedizinerin)","amenity":"doctors","healthcare:speciality":"general","addr:street":"Gerichtstraße","addr:housenumber":"30","addr:postcode":"25821","addr:city":"Bredstedt"}},
+{"lat":54.69129,"lon":8.56692,"t":{"name":"Dr. Daniel Filippow","amenity":"dentist","addr:street":"Boldixumer Straße","addr:housenumber":"2","addr:postcode":"25938","addr:city":"Wyk auf Föhr"}},
+{"lat":54.71483,"lon":8.52247,"t":{"name":"Gemeinschaftspraxis Midlum","amenity":"doctors","healthcare:speciality":"general","addr:street":"Schulweg","addr:housenumber":"3","addr:postcode":"25938","addr:city":"Midlum","phone":"+49 4681 4555","website":"https://gemeinschaftspraxis-midlum.de/"}},
+{"lat":54.76603,"lon":8.88048,"t":{"name":"Zahnarzt Thomas Jensen","amenity":"dentist","addr:street":"Holme","addr:housenumber":"3","website":"https://www.ihr-zahnarzt-jensen.de/kontakt.php"}},
+{"lat":54.76916,"lon":8.97736,"t":{"name":"Dr. med. dent. Rainer Walz","amenity":"dentist","addr:street":"Flensburger Straße","addr:housenumber":"6","addr:postcode":"25917","addr:city":"Leck","phone":"+49 4662 617","opening_hours":"Mo 08:00-12:00, 16:00-20:00; Tu 08:00-12:00, 14:00-18:00; We 08:00-13:00, 14:00-18:00; Th 08:00-18:00; Fr 08:00-14:00||\"nach Vereinbarung\";Sa \"nach Vereinbarung\";Su,PH closed"}},
+{"lat":54.77159,"lon":8.98154,"t":{"name":"Dr. med. dent. Martin Reiser","amenity":"dentist","addr:street":"Osterstraße","addr:housenumber":"1","addr:postcode":"25917","addr:city":"Leck","opening_hours":"Mo-Th 09:00-12:30,14:00-19:00; We 08:30-12:30; Fr 08:00-13:00"}},
+{"lat":54.77432,"lon":8.97065,"t":{"name":"Hausarztzentrum Leck","amenity":"doctors","healthcare:speciality":"general;internal;chiropractic","phone":"+49 4662 882050","website":"https://www.hausarztzentrum-leck.de","opening_hours":"Mo, Tu, Th 07:30-18:00; We, Fr 07:30-13:00"}},
+{"lat":54.77696,"lon":8.98285,"t":{"name":"Farschad Tavassoli-Asly","amenity":"doctors","healthcare:speciality":"general","addr:street":"Büllsbüller Chaussee","addr:housenumber":"7","addr:postcode":"25917","addr:city":"Leck"}},
+{"lat":54.78682,"lon":8.82591,"t":{"name":"Torben Dippmann","amenity":"dentist","addr:street":"Westersteig","addr:housenumber":"4","addr:postcode":"25899","addr:city":"Niebüll","phone":"+49 4661 67660","website":"https://www.cdc-niebuell.de/"}},
+{"lat":54.86224,"lon":8.68013,"t":{"name":"Doktor Ralf Büchner Facharzt für Allgemeinmedizin","amenity":"doctors","healthcare:speciality":"general","addr:street":"Am Bahnhof","addr:housenumber":"14","addr:postcode":"25924","addr:city":"Klanxbüll","opening_hours":"Mo-Fr 08:00-12:00, Mo,Th 15:00-18:00; PH off"}},
+{"lat":54.86923,"lon":8.90837,"t":{"name":"Zahnarztpraxis Marc Ziriakus","amenity":"dentist"}}
+]}

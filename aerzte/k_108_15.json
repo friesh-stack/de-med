@@ -1,0 +1,5 @@
+{"praxen":[
+{"lat":54.17882,"lon":7.88667,"t":{"name":"Gesundheitszentrum Helgoland","amenity":"doctors","healthcare:speciality":"general","addr:street":"Invasorenpfad","addr:housenumber":"1040","addr:postcode":"27498","addr:city":"Helgoland","phone":"+49 47 25 800 99 79","website":"https://gz-hgl.de/","opening_hours":"Mo-Tu 08:30-12:00,16:00-18:00; We 08:30-13:00; Th 08:30-12:00,16:00-18:00; Fr 08:30-13:00"}},
+{"lat":54.18223,"lon":7.88913,"t":{"name":"Dr. Willi Stiehler","amenity":"dentist","addr:street":"Aquariumstraße","addr:housenumber":"182","addr:postcode":"27498","phone":"+49 4725 8006136","website":"https://www.zahnarzt-helgoland.com/","opening_hours":"Mo,Tu,Th,Fr 07:00-12:00; We 15:00-20:00"}},
+{"lat":54.18501,"lon":7.90499,"t":{"name":"Dünenarzt","amenity":"doctors","healthcare:speciality":"general","addr:housenumber":"2","addr:postcode":"27498","addr:city":"Helgoland","phone":"+49 4725 1456"}}
+]}

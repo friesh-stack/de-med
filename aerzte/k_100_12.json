@@ -1,0 +1,14 @@
+{"praxen":[
+{"lat":50.08924,"lon":6.27233,"t":{"name":"Dr. med. Jörg Barte","amenity":"doctors","healthcare:speciality":"general","addr:street":"Rote-Kreuz-Straße","addr:housenumber":"6","addr:postcode":"54687","addr:city":"Arzfeld","phone":"+49 6550 92620","opening_hours":"Tu,We,Fr 08:00-13:00; Mo, Th 08:00-12:00, 16:00-18:00"}},
+{"lat":50.09237,"lon":6.37209,"t":{"name":"Dr. Markus Kremer","amenity":"doctors","healthcare:speciality":"general","addr:street":"In der Gauch","addr:housenumber":"29","addr:postcode":"54649","addr:city":"Waxweiler","phone":"+49 6554 7997"}},
+{"lat":50.09658,"lon":6.35905,"t":{"name":"Dr. Klaus Spies","amenity":"doctors","healthcare:speciality":"general","addr:street":"Auf Staudigt","addr:housenumber":"22","addr:postcode":"54649","addr:city":"Waxweiler","phone":"+49 6554 92500"}},
+{"lat":50.15388,"lon":6.46771,"t":{"name":"Dr. Ess","amenity":"doctors","healthcare:speciality":"general","addr:street":"Auf dem Hostert","addr:housenumber":"19","addr:postcode":"54614","addr:city":"Schönecken","phone":"+49 6553 2319","opening_hours":"Mo-Fr 08:00-11:00, Tu, Th 16:00-18:00"}},
+{"lat":50.15482,"lon":6.46798,"t":{"name":"Dr. Husemann","amenity":"dentist","phone":"+49 6553 2254","opening_hours":"Mo-Fr 08:00-12:00, Mo,Tu,Th 15:00-18:00"}},
+{"lat":50.15717,"lon":6.46514,"t":{"name":"Dr. Becker","amenity":"doctors","healthcare:speciality":"general","addr:street":"Teichstraße","addr:housenumber":"3","addr:postcode":"54614","addr:city":"Schönecken","phone":"+49 6553 2248","opening_hours":"Mo-Fr 08:00-12:00, Mo,Tu 14:00-17:00, Th 15:00-18:30"}},
+{"lat":50.20575,"lon":6.4228,"t":{"name":"Dr. Zwerenz / Dr. Schier","amenity":"doctors","healthcare:speciality":"general;diabetology","addr:street":"Fuhrweg","addr:housenumber":"25","addr:postcode":"54595","addr:city":"Prüm","phone":"+49 6551 95260"}},
+{"lat":50.20579,"lon":6.42286,"t":{"name":"Dr. Stahl / Dr. Hoffmann","amenity":"doctors","healthcare:speciality":"paediatrics","addr:street":"Fuhrweg","addr:housenumber":"25","addr:postcode":"54595","addr:city":"Prüm","phone":"+49 6551 971000"}},
+{"lat":50.20581,"lon":6.4229,"t":{"name":"Dr. Anna Maria Zwerenz","amenity":"doctors","healthcare:speciality":"gynaecology","addr:street":"Fuhrweg","addr:housenumber":"25","addr:postcode":"54595","addr:city":"Prüm","phone":"+49 6551 95260","opening_hours":"Mo-Fr 07:30-12:00, Tu,Th 14:00-18:00, Fr 14:00-15:30"}},
+{"lat":50.20804,"lon":6.42581,"t":{"name":"Dr. Sebastian Telkes","amenity":"dentist","addr:street":"Ritzstraße","addr:housenumber":"1","addr:postcode":"54595","addr:city":"Prüm","opening_hours":"Mo,Tu,Th 08:00-12:00, Mo,Tu,Th 14:00-18:00, Fr 08:00-15:00"}},
+{"lat":50.20848,"lon":6.42448,"t":{"name":"Dr. Wehse","amenity":"dentist","addr:street":"Gartenstraße","addr:housenumber":"20","addr:postcode":"54595","addr:city":"Prüm"}},
+{"lat":50.2104,"lon":6.41592,"t":{"name":"Dr. Akst","amenity":"doctors","healthcare:speciality":"dermatology","phone":"+49 6551 985223"}}
+]}

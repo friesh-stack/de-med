@@ -1,0 +1,17 @@
+{"praxen":[
+{"lat":48.57137,"lon":13.66312,"t":{"name":"Dr. Luise Andraschko","amenity":"doctors","healthcare:speciality":"general","opening_hours":"Mo 08:00-12:00; Tu 08:00-12:00,16:00-19:00; We 08:00-12:00; Th 09:00-12:00; Fr 08:00-12:00,15:00-17:00"}},
+{"lat":48.57198,"lon":13.65952,"t":{"name":"zph Reinhard Hohl","amenity":"dentist","opening_hours":"Mo 10:00-13:00,15:00-19:00; Tu 08:30-12:00,13:30-18:00; We 08:30-12:00; Th 08:30-12:00,13:30-18:00; Fr 08:30-11:00,13:00-16:00"}},
+{"lat":48.57362,"lon":13.66839,"t":{"name":"Dr. Matthias Baierl","amenity":"dentist"}},
+{"lat":48.65194,"lon":13.62392,"t":{"name":"Dr. Ritt Zahnheilkunde","amenity":"dentist","addr:street":"Am Rathaus","addr:housenumber":"7","addr:postcode":"94051","addr:city":"Hauzenberg"}},
+{"lat":48.65627,"lon":13.63066,"t":{"name":"Facharztzentrum Hauzenberg","amenity":"clinic","healthcare:speciality":"gynaecology;dermatology;psychiatry","addr:street":"Florianstraße","addr:housenumber":"6","addr:postcode":"94051","addr:city":"Hauzenberg","website":"https://www.faz-hauzenberg.de/"}},
+{"lat":48.72879,"lon":13.60207,"t":{"name":"Dr. Wimmer","amenity":"doctors","healthcare:speciality":"children"}},
+{"lat":48.73155,"lon":13.60055,"t":{"name":"Dr. med. Leonhard Bürger","amenity":"doctors","healthcare:speciality":"general","addr:street":"Bahnhofstraße","addr:housenumber":"10","addr:postcode":"94065","addr:city":"Waldkirchen"}},
+{"lat":48.73161,"lon":13.60169,"t":{"name":"Drs. Knollmüller & Rieger","amenity":"dentist"}},
+{"lat":48.80643,"lon":13.54529,"t":{"name":"Dr. Agathe Ascher","amenity":"dentist","addr:street":"Geyersberger Straße","addr:housenumber":"4","addr:postcode":"94078","addr:city":"Freyung"}},
+{"lat":48.80853,"lon":13.54691,"t":{"name":"zähne zeigen","amenity":"dentist","healthcare:speciality":"orthodontics","addr:street":"Stadtplatz","addr:housenumber":"8-10","addr:postcode":"94078","addr:city":"Freyung","contact:website":"https://www.zz-dental.de/freyung.html"}},
+{"lat":48.80905,"lon":13.55178,"t":{"name":"Dr. med. Richard Hofmann","amenity":"doctors","healthcare:speciality":"general","addr:street":"Waldkirchener Straße","addr:housenumber":"6","addr:postcode":"94078","addr:city":"Freyung","contact:phone":"+49 8551 7400"}},
+{"lat":48.80976,"lon":13.54719,"t":{"name":"Bayerwaldzahn","amenity":"dentist","addr:street":"Grafenauer Straße","addr:housenumber":"9","addr:postcode":"94078","addr:city":"Freyung","contact:phone":"+49 8551 6850"}},
+{"lat":48.81822,"lon":13.59768,"t":{"name":"Dr Vorreiter Klinik","amenity":"doctors","healthcare:speciality":"chiropractic;naturopathy;acupuncture;biology;general","addr:street":"Säumerweg","addr:housenumber":"5","addr:postcode":"94146","addr:city":"Hinterschmiding","phone":"+49 8551 911057","website":"http://vorreiter.doctor","opening_hours":"Mo-Fr 09:00-17:00"}},
+{"lat":48.82274,"lon":13.6011,"t":{"name":"Isabella Vorreiter","amenity":"dentist","addr:street":"Dorfplatz","addr:housenumber":"34","addr:postcode":"94146","addr:city":"Hinterschmiding","phone":"+49 8551 7441"}},
+{"lat":48.82444,"lon":13.59856,"t":{"name":"Dr. Veronika Przesdzink","amenity":"doctors","healthcare:speciality":"general","addr:street":"Scheibenweg","addr:housenumber":"10","phone":"+49 8551 6691"}}
+]}

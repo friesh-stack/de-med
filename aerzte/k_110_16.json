@@ -1,0 +1,4 @@
+{"praxen":[
+{"lat":55.01527,"lon":8.42863,"t":{"name":"Bianca Maus","amenity":"dentist","addr:street":"Listlandstraße","addr:housenumber":"25","addr:postcode":"25992","addr:city":"List auf Sylt","phone":"+49 4651 870511","website":"https://zahnaerzte-sylt.de"}},
+{"lat":55.02173,"lon":8.42893,"t":{"name":"Felix Tragatschnig","amenity":"doctors","healthcare:speciality":"general","addr:street":"Am Brünk","addr:housenumber":"1","addr:postcode":"25992","addr:city":"List auf Sylt","phone":"+49 4651 870350"}}
+]}

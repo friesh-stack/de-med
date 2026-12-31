@@ -1,0 +1,13 @@
+{"praxen":[
+{"lat":49.01182,"lon":13.22574,"t":{"name":"Roman Bernreiter MSc.","amenity":"dentist","opening_hours":"Mo-Fr 08:00-12:00, Mo,Th 14:00-18:00, Tu 16:00-20:00, Fr 13:00-17:00"}},
+{"lat":49.01206,"lon":13.22526,"t":{"name":"Sebastian Pfrogner","amenity":"doctors","healthcare:speciality":"physiotherapy","phone":"+49 9922 8036556","website":"http://www.physio-zwiesel.de","opening_hours":"Mo-Th 08:00-18:00; Fr 08:00-16:00"}},
+{"lat":49.01207,"lon":13.22516,"t":{"name":"Dr. med. Jackeline Eisch","amenity":"dentist","phone":"+49 9922 5002952","opening_hours":"\"nach Vereinbarung\""}},
+{"lat":49.0121,"lon":13.22521,"t":{"name":"MU Dr. (Dr. med.) Jaroslava Lórenczová","amenity":"doctors","healthcare:speciality":"general","phone":"+49 9922 2200","opening_hours":"Mo-Fr 07:45-12:00, Mo,Tu 16:30-18:00, Th 16:30-19:00"}},
+{"lat":49.01213,"lon":13.2251,"t":{"name":"Dr. med. Franz-Josef Uhrmann","amenity":"doctors","healthcare:speciality":"cardiology;internal","phone":"+49 9922 1330","website":"https://praxis-uhrmann.de","opening_hours":"Mo-Th 07:00-12:00, Mo,Tu,Th 15:00-18:00, Fr 07:00-12:00"}},
+{"lat":49.01346,"lon":13.22996,"t":{"name":"Dr. Benno Wagenbauer","amenity":"dentist","phone":"+49 9922 4200"}},
+{"lat":49.01348,"lon":13.2275,"t":{"name":"Dr. Pinker","amenity":"dentist","addr:street":"Binderanger","addr:housenumber":"1","contact:website":"https://www.dr-pinker.de","opening_hours":"Mo-Fr 09:00-11:00; Mo, Tu, Th 15:00-16:30; We 14:00-15:30"}},
+{"lat":49.01445,"lon":13.23433,"t":{"name":"Dr. Alfred Gürster","amenity":"dentist","phone":"+49 9922 9163"}},
+{"lat":49.16836,"lon":13.09242,"t":{"name":"Dr. med. Volkmar Ette","amenity":"doctors","healthcare:speciality":"general","opening_hours":"Mo-Th 08:00-13:00; Fr 08:00-11:00,15:00-19:00"}},
+{"lat":49.19533,"lon":13.0278,"t":{"name":"Naturheilpraxis Hans-Peter Lojdl","amenity":"doctors","healthcare:speciality":"homeopathy","website":"https://www.naturheilpraxis-lojdl.de/"}},
+{"lat":49.20195,"lon":13.05328,"t":{"name":"Zahnarztpraxis am Kolbichtenhang","amenity":"dentist","addr:street":"Am Kolbichtenhang","addr:housenumber":"7","addr:postcode":"93462","addr:city":"Lam","phone":"+49 9943 905033","website":"https://zahnarzt-lam.de/","opening_hours":"Mo 08:30-16:00; Tu,Th 08:30-13:00,14:00-20:00; We 08:00-14:00; Fr 08:00-13:00"}}
+]}

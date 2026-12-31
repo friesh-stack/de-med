@@ -1,0 +1,11 @@
+{"praxen":[
+{"lat":53.0017,"lon":11.74665,"t":{"name":"Stefan Wolf","amenity":"dentist"}},
+{"lat":53.0043,"lon":11.75689,"t":{"name":"Dr. Jürgen-Walter Schimko","amenity":"dentist"}},
+{"lat":53.00601,"lon":11.74372,"t":{"name":"Dr. Christine Pingel","amenity":"dentist"}},
+{"lat":53.07213,"lon":11.85359,"t":{"name":"Schmidt","amenity":"doctors","healthcare:speciality":"general"}},
+{"lat":53.07488,"lon":11.86705,"t":{"name":"Zahnärztliche Gemeinschaftspraxis","amenity":"dentist","contact:phone":"+49 3876 612572","contact:website":"http://www.implantate-glatz.de","opening_hours":"\"Nach Vereinbarung\""}},
+{"lat":53.19731,"lon":11.57909,"t":{"name":"Dr. med Conrad Staeck","amenity":"doctors","healthcare:speciality":"general","addr:street":"Pröttliner Hauptstraße","addr:housenumber":"25","addr:postcode":"19357","addr:city":"Karstädt","phone":"+493878850423","website":"https://www.gemeinde-karstaedt.de/verzeichnis/visitenkarte.php?mandat=20516"}},
+{"lat":53.37943,"lon":11.59409,"t":{"name":"Mandy Wagner","amenity":"dentist","addr:street":"Neuhöfer Straße","addr:housenumber":"1a","addr:postcode":"19306","addr:city":"Neustadt-Glewe"}},
+{"lat":53.42267,"lon":11.84903,"t":{"name":"Dr. Susann Behrens","amenity":"dentist"}},
+{"lat":53.42347,"lon":11.84868,"t":{"name":"Dr. Jörg Menschikowski","amenity":"doctors","healthcare:speciality":"otolaryngology","addr:street":"Buchholzallee","addr:housenumber":"3","addr:postcode":"19370","addr:city":"Parchim","phone":"+49 3871 21 27 60","website":"https://www.hno-praxis-menschikowski-parchim.de/"}}
+]}
