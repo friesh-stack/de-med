@@ -5,7 +5,7 @@ import json, os, sys, time, urllib.parse, urllib.request
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from statisch import B, STAEDTE, slug
 SERVER = ["https://overpass-api.de/api/interpreter", "https://overpass.private.coffee/api/interpreter"]
-FELDER = ["name", "amenity", "healthcare:speciality", "addr:street", "addr:housenumber", "addr:postcode", "addr:city", "phone", "contact:phone", "website", "contact:website", "opening_hours"]
+FELDER = ["name", "amenity", "healthcare:speciality", "addr:street", "addr:housenumber", "addr:postcode", "addr:city", "phone", "contact:phone", "website", "contact:website", "opening_hours", "emergency"]
 NAME = {"Frankfurt": "Frankfurt am Main", "Oldenburg": "Oldenburg( [(]Old.*)?"}
 def frage(q):
     for s in SERVER * 2:
@@ -14,7 +14,7 @@ def frage(q):
             with urllib.request.urlopen(r, timeout=200) as a: return json.load(a)["elements"]
         except Exception as ex: print("  !", s, ex, file=sys.stderr); time.sleep(20)
 LAND = ["BW", "BY", "BE", "BB", "HB", "HH", "HE", "MV", "NI", "NW", "RP", "SL", "SN", "ST", "SH", "TH"]
-WAS = '(nwr["amenity"~"^(doctors|clinic)$"]["healthcare:speciality"](area.a);nwr["amenity"="dentist"](area.a););out center tags;'
+WAS = '(nwr["amenity"~"^(doctors|clinic)$"]["healthcare:speciality"](area.a);nwr["amenity"~"^(dentist|veterinary)$"](area.a););out center tags;'
 def praxen(l):
     p = [{"lat": round(e.get("lat") or e["center"]["lat"], 5), "lon": round(e.get("lon") or e["center"]["lon"], 5), "t": {f: e["tags"][f] for f in FELDER if e["tags"].get(f)}} for e in l or [] if e.get("tags", {}).get("name") and (e.get("lat") or e.get("center"))]
     return sorted(p, key=lambda x: (x["lat"], x["lon"]))

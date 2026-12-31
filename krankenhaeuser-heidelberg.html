@@ -101,12 +101,13 @@
 .az{display:grid;gap:4px;padding:12px 14px;border-radius:14px;border:1px solid var(--line);background:var(--bg);font-size:15px}.az b{font:700 17px/1.25 "Playfair Display",serif}
 </style>
 <section class="band" id="aerzte"><div class="wrap">
-  <div class="head"><div><h2>Hausärzte und Fachärzte finden</h2><p class="muted">Erst die Fachrichtung wählen, dann den Ort. Die Praxen erscheinen nach Postleitzahl geordnet und auf der Karte.</p></div></div>
+  <div class="head"><div><h2>Hausärzte, Fachärzte und Tierärzte finden</h2><p class="muted">Erst die Fachrichtung wählen, dann den Ort. Die Praxen erscheinen nach Postleitzahl geordnet und auf der Karte.</p></div></div>
   <h3 style="margin-bottom:10px">Die erste Anlaufstelle</h3><div class="fach" id="fH"></div>
   <h3 style="margin-bottom:10px">Fachärzte</h3><div class="fach" id="fF"></div>
+  <h3 style="margin-bottom:10px">Für Tiere</h3><div class="fach" id="fT"></div>
   <form class="filter" id="aForm" style="all:unset;display:flex;flex-wrap:wrap;gap:10px"><input id="aOrt" list="orte" placeholder="Ort, zum Beispiel Oldenburg" aria-label="Ort für die Arztsuche" style="flex:1 1 220px"><datalist id="orte"></datalist><button class="btn rot" type="submit">Praxen suchen</button><button class="btn" type="button" id="aKarte">Im Kartenausschnitt suchen</button></form>
   <p role="status" id="aMsg" class="muted" style="margin:14px 0"></p><div id="aOut"></div>
-  <p class="note">Die Praxen stammen aus OpenStreetMap, das Freiwillige pflegen. Die Liste ist nicht vollständig und keine Empfehlung. Termine und alle Kassenärzte: <a href="https://www.116117.de/" target="_blank" rel="noopener">116117.de</a>.</p>
+  <p class="note">Die Praxen stammen aus OpenStreetMap, das Freiwillige pflegen. Die Liste ist nicht vollständig und keine Empfehlung. Termine und alle Kassenärzte: <a href="https://www.116117.de/" target="_blank" rel="noopener">116117.de</a>. Diese Nummer gilt nur für Menschen. Rufen Sie bei einem Notfall mit Ihrem Tier vor der Fahrt in der Praxis oder Tierklinik an.</p>
 </div></section>
 
 <style>
@@ -181,7 +182,7 @@
   <div><h2>Machen Sie mit</h2><p>Eine Praxis fehlt oder eine Angabe stimmt nicht mehr? Schreiben Sie uns.</p>
   <ul><li>Füllen Sie das Formular aus und tippen Sie auf den Knopf.</li><li>Wir prüfen den Beitrag und stellen ihn dann auf die Seite.</li><li>Bitte schicken Sie keine Angaben zu Ihrer eigenen Gesundheit.</li></ul></div>
   <form id="form" novalidate>
-    <div class="two"><label class="f">Worum geht es?<select id="fArt"><option>Arztpraxis</option><option>Krankenhaus</option><option>Forschungsbericht</option><option>Korrektur</option></select></label><label class="f">Titel oder Name<input id="fTitel" maxlength="140"></label></div>
+    <div class="two"><label class="f">Worum geht es?<select id="fArt"><option>Arztpraxis</option><option>Tierarztpraxis</option><option>Krankenhaus</option><option>Forschungsbericht</option><option>Korrektur</option></select></label><label class="f">Titel oder Name<input id="fTitel" maxlength="140"></label></div>
     <div class="two"><label class="f">Ort<input id="fOrt" maxlength="80"></label><label class="f">Link (freiwillig)<input id="fLink" type="url" placeholder="https://" maxlength="300"></label></div>
     <label class="f">Beschreibung<textarea id="fText" maxlength="3000"></textarea></label>
     <label class="f">Ihr Name<input id="fName" autocomplete="name" maxlength="80"></label>
