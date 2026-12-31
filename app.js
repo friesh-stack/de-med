@@ -119,7 +119,7 @@ const rahmen = () => { const g = MAP.getBounds(); return [g.getSouth(), g.getWes
 async function suchNah(i, b) {
   if (!MAP) return; if (MAP.getZoom() < 10) return mst("Bitte erst näher an einen Ort heranzoomen.");
   $$("#nBar .chip").forEach(x => x.setAttribute("aria-pressed", x === b)); NAH.clearLayers(); const [n, f] = NAHE[i]; mst(n + " werden gesucht …");
-  try { const l = await overpass(typeof f === "string" ? fachFilter(f) : f, rahmen()); l.forEach(p => nadel(p, n)); mst(l.length ? `${l.length} Treffer: ${n}` : `Keine ${n} in diesem Ausschnitt eingetragen.`); } catch (e) { mst("OpenStreetMap antwortet gerade nicht. Bitte in einer Minute noch einmal versuchen."); }
+  try { const da = typeof f === "string" ? await kacheln(rahmen()) : null, l = da ? da.filter(p => f === "dentist" ? p.t.amenity === f : (p.t["healthcare:speciality"] || "").split(";").map(x => x.trim()).includes(f)) : await overpass(typeof f === "string" ? fachFilter(f) : f, rahmen()); l.forEach(p => nadel(p, n)); mst(l.length ? `${l.length} Treffer: ${n}` : `Keine ${n} in diesem Ausschnitt eingetragen.`); } catch (e) { mst("OpenStreetMap antwortet gerade nicht. Bitte in einer Minute noch einmal versuchen."); }
 }
 
 /* Ärzte */
@@ -128,20 +128,30 @@ const FACH = [["internal", "Internist", "Innere Organe, Blutdruck, Stoffwechsel"
 let fach = "general"; const fName = () => [...HAUS, ...FACH].find(f => f[0] === fach)[1];
 const fachFilter = f => f === "dentist" ? ['["amenity"="dentist"]'] : [`["amenity"~"^(doctors|clinic)$"]["healthcare:speciality"~"(^|;) *${f} *(;|$)"]`];
 function zeigeFach() { const h = ([k, n, t]) => `<button class="f1" type="button" data-f="${k}" aria-pressed="${fach === k}"><b>${n}</b><span>${t}</span></button>`; $("#fH").innerHTML = HAUS.map(h).join(""); $("#fF").innerHTML = FACH.map(h).join(""); }
+const hatFach = p => fach === "dentist" ? p.t.amenity === "dentist" : (p.t["healthcare:speciality"] || "").split(";").map(x => x.trim()).includes(fach);
+let KACH = null; const kSpeicher = {};
+/* Gespeicherte Praxen im Rechteck "Süd,West,Nord,Ost"; null, wenn nichts gespeichert ist */
+async function kacheln(bb) {
+  KACH ??= await holen("aerzte/kacheln") || []; if (!KACH.length) return null;
+  const [s, w, n, o] = bb.split(",").map(Number), l = [];
+  for (let y = Math.floor(s * 2); y <= Math.floor(n * 2); y++) for (let x = Math.floor(w * 2); x <= Math.floor(o * 2); x++) { const k = y + "_" + x; if (KACH.includes(k)) { const d = await (kSpeicher[k] ??= holen("aerzte/k_" + k)); if (!d) { delete kSpeicher[k]; return null; } l.push(...d.praxen); } }
+  return l.filter(p => p.lat >= s && p.lat <= n && p.lon >= w && p.lon <= o);
+}
 async function sucheArzt(kartenausschnitt) {
   const o = $("#aOrt").value.trim(), m = t => $("#aMsg").textContent = t; let bb, wo; $("#aOut").innerHTML = "";
   if (kartenausschnitt) { await karteStart(); if (!MAP || MAP.getZoom() < 10) return m("Bitte zoomen Sie erst auf der Karte näher an Ihren Ort."); bb = rahmen(); wo = "im Kartenausschnitt"; }
   else { const n = K.find(k => norm(k.o) === norm(o))?.o; if (!n) return m(o ? `„${o}“ kennt die Ortsliste nicht. Wählen Sie einen Ort aus den Vorschlägen oder suchen Sie im Kartenausschnitt.` : "Bitte geben Sie einen Ort ein."); const c = mitte(n), w = STAEDTE.slice(0, 5).includes(n) ? 2.2 : 1; bb = [c[0] - .055 * w, c[1] - .09 * w, c[0] + .055 * w, c[1] + .09 * w].map(x => x.toFixed(4)).join(","); wo = "in " + n; }
   m(`${fName()} ${wo} wird gesucht …`);
   try {
-    let l = null; if (!kartenausschnitt) { const d = await holen("aerzte/" + slug(wo.slice(3))); if (d) l = d.praxen.filter(p => fach === "dentist" ? p.t.amenity === "dentist" : (p.t["healthcare:speciality"] || "").split(";").map(x => x.trim()).includes(fach)); }
+    let l = null; if (!kartenausschnitt && STAEDTE.includes(wo.slice(3))) { const d = await holen("aerzte/" + slug(wo.slice(3))); if (d) l = d.praxen.filter(hatFach); }
+    if (!l) l = (await kacheln(bb))?.filter(hatFach);
     if (!l) l = await overpass(fachFilter(fach), bb);
     l = l.filter(p => p.t.name).sort((a, b) => (a.t["addr:postcode"] || "99999").localeCompare(b.t["addr:postcode"] || "99999") || a.t.name.localeCompare(b.t.name, "de"));
     m(l.length ? `${l.length} Praxen ${wo}, Fachrichtung ${fName()}.` : `Für ${fName()} ist ${wo} nichts eingetragen. Versuchen Sie es bei 116117.de.`);
     const g = new Map(); l.forEach(p => { const z = p.t["addr:postcode"] || ""; g.set(z, [...(g.get(z) || []), p]); });
     $("#aOut").innerHTML = [...g].map(([z, x]) => `<div class="grp"><div class="bhead"><h3>${z ? "Postleitzahl " + esc(z) : "Ohne Adresse"}</h3></div><ul class="rl">${x.map(p => { const w = url(p.t.website || p.t["contact:website"]), t = p.t.phone || p.t["contact:phone"]; return `<li class="az"><b>${esc(p.t.name)}</b><span>${esc(adr(p.t)) || "Adresse nicht eingetragen"}</span>${p.t.opening_hours ? `<span class="muted small">${esc(p.t.opening_hours)}</span>` : ""}<span class="acts">${t ? `<a href="tel:${esc(t.replace(/[^+\d]/g, ""))}">${esc(t)}</a>` : ""}${w ? `<a href="${w}" target="_blank" rel="noopener">Webseite</a>` : ""}<a href="https://www.google.com/maps/dir/?api=1&destination=${p.lat},${p.lon}" target="_blank" rel="noopener">Route</a></span></li>`; }).join("")}</ul></div>`).join("");
     await karteStart(); if (MAP) { NAH.clearLayers(); l.forEach(p => nadel(p, fName())); if (l.length && !kartenausschnitt) MAP.fitBounds(L.latLngBounds(l.map(p => [p.lat, p.lon])).pad(.1)); }
-  } catch (e) { $("#aMsg").innerHTML = `Die Praxen lassen sich gerade nicht laden. In der Vorschau ist das normal, dort sind andere Webseiten gesperrt. Auf der veröffentlichten Seite hilft es, in einer Minute neu zu suchen oder <a href="https://www.116117.de/" target="_blank" rel="noopener">116117.de</a> zu nutzen.`; }
+  } catch (e) { $("#aMsg").innerHTML = `Die Praxen lassen sich gerade nicht laden. Bitte suchen Sie in einer Minute noch einmal oder nutzen Sie <a href="https://www.116117.de/" target="_blank" rel="noopener">116117.de</a>.`; }
 }
 
 /* Grippewelle */
