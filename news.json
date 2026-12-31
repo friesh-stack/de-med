@@ -1,10 +1,405 @@
-{"aktualisiert":"2026-12-31T13:00:00+01:00","meldungen":[
-{"titel":"KI auf dem Weg zu neuen Heilmitteln: große Hoffnung, wenig Belege","quelle":"Axios (englisch)","datum":"2026-12-31","o":"","k":"Forschung","link":"https://www.axios.com/2026/12/31/ai-medical-cures-discovery-research"},
-{"titel":"Grippewelle zu Weihnachten: 8,4 Millionen mit Atemwegsinfekt","quelle":"Netz-Trends","datum":"2026-12-25","o":"","k":"Grippe","link":"https://www.netz-trends.de/grippewelle-weihnachten-besuche-rki/"},
-{"titel":"ARE-Wochenbericht KW 51","quelle":"Robert Koch-Institut","datum":"2026-12-23","o":"Berlin","k":"Grippe","link":"https://edoc.rki.de/items/57138b4c-58b6-4538-ab99-1e5d79713ad8"},
-{"titel":"Grippefälle in Deutschland haben sich in einer Woche fast verdoppelt","quelle":"Forschung und Wissen","datum":"2026-12-18","o":"","k":"Grippe","link":"https://www.forschung-und-wissen.de/nachrichten/medizin/grippefaelle-in-deutschland-haben-sich-in-einer-woche-fast-verdoppelt-133717579"},
-{"titel":"Was Studien über KI-Medikamente wirklich belegen","quelle":"NeoTeo (englisch)","datum":"2026-12-18","o":"","k":"Forschung","link":"https://www.neoteo.com/en/isomorphic-labs-and-ai-drug-trials-what-the-evidence-says"},
-{"titel":"Prostatakrebs: Bildgebung und Bluttest zusammen könnten Rückfälle besser vorhersagen","quelle":"DKFZ","datum":"2026-12-17","o":"Heidelberg","k":"Forschung","link":"https://www.dkfz.de/"},
-{"titel":"Weltbeste Fachkliniken 2027: Viele deutsche Krankenhäuser vorn dabei","quelle":"t-online","datum":"2026-11-10","o":"","k":"Kliniken","link":"https://www.t-online.de/gesundheit/aktuelles/id_101519998/weltbeste-fachkliniken-2027-viele-deutsche-krankenhaeuser-vorn-dabei.html"},
-{"titel":"Krebsmedizin von UKE und UKSH gemeinsam ausgezeichnet","quelle":"idw","datum":"2026-08-04","o":"Hamburg","k":"Kliniken","link":"https://idw-online.de/de/news875497"}
-]}
+{
+ "aktualisiert": "2026-12-31T13:51:14.620091+00:00",
+ "meldungen": [
+  {
+   "titel": "Neue Empfehlungen zu Hodenkrebs: Schonendere Therapien rücken in den Fokus",
+   "quelle": "T-Online",
+   "datum": "2026-12-31T11:28:02+00:00",
+   "o": "",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPSEkyanZFbGoxcWk3NzlpdGY2SUQ4Q19kdE5YVkpETE5USDVPOUxhLVVjQVNFTEgwNWFMZjVSZng3cndlV0dHZFBuM2ROa1JsME5jUWkteFRhRUJOTGhodGxLQl9Md09vQ1U2UlpHYWQxLURSZWVLckR4a3plOEcxeEZ4WFd6WmFZWTFmSjlBc3hvVjY1ZURKZ01YX1pYRXd6eHNhQmN6S25COUJPUFRQRkRjbDJFZlpOQ0xRTVBFaHNLVm1oUHlEMzYtdmxhQQ?oc=5",
+   "k": "Kliniken"
+  },
+  {
+   "titel": "Krankenhausreform: Klinik Rendsburg wird Maximalversorger",
+   "quelle": "Kieler Nachrichten",
+   "datum": "2026-12-31T10:05:00+00:00",
+   "o": "",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOUWZzYmFXVXd0dldXTXZMVHRZbUNySWU5bnU0cm9EZmtLdHNHVEZVWlBTc1hrbEVLb0xFMzU1SzlMR3A5VERhRllFNmUzcXh0R0U3Mmc1a2U0bWxXeldOREpQY2ZGdzdtemZPdTZwWlA4M2hyYkdfMGpNY0FEcmxnSVJqel8yODNxZ2pOQUJJd3IzaG03ZmxwRnJ2ZWJWY2M2LThiWjZ5Wm5fa2FoQmhGRi13WlF3OUdsNTFwUGlycFFwbFZud1hqYk1ZaWVpdGhKZm1OVVIwdlhQQzZj0gH4AUFVX3lxTE5zNkg0MEdZcTJpZmJpYVI4Y2NvM3ZpNjh0dUVNQVRFZmZkUlRyUWtvZERnX2RHd19zS2RBTnNBeVZPSkJEZThLLXJ6T1dWWktNSDctRERzc2lQRVpZSV84OGJVV2dXQ2N6T3ozNjRKcjl6cHFvTHp1R3RpX003NmlpUWc4eVBSY1hONE42T1ZXc1d6SzVLUWtaV3ZBaDdsM1ZIMUFfeENESnNmQzdCZ0lmejc1bzlXYXA0TmZQTVJLZS01a3dZZ3FQb2dHZnBNbWRZZWxzRUpCbU5Idjc1VkctVFhob00xRWpNaWIxbU5sazRzaDZfV3VM?oc=5",
+   "k": "Kliniken"
+  },
+  {
+   "titel": "Hausarztzentrum Garching: Ehemaliger Schulsanitäter übernimmt die Praxis",
+   "quelle": "Merkur.de",
+   "datum": "2026-12-31T08:28:00+00:00",
+   "o": "",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZjNBRmZEcjhuNmlUZFRWaEd2aFZxZDlGZEVkZDR4VG1iTTRwZFU3a0hEeWJHdW5qeVB5TDJCYmZ6LUZrY3pUdjlSN0tSQk94cDBYdmQ4bURJV3hKckVpWXRVSllWcDRFUXNUU1U1TmdLUV9CMDN2UkhITnhyVG9tNDh6RF9zMzJqbE5qSVN2TUhBT01LdzRQV0hIdEE2OFJUM1VjVVBDSXh2dzBzclBVSFA4X0szX1lVVW5wTnlhSkh1cXJVSHg4aHpiZVVRWjV5QkJiSnlzQkR4dEstOEJ3Yg?oc=5",
+   "k": "Ärzte"
+  },
+  {
+   "titel": "Krankenhausreform ab 1. Januar 2027: Was ändert sich im Krankenhaus für Patienten?",
+   "quelle": "Nacionale",
+   "datum": "2026-12-31T07:53:14+00:00",
+   "o": "",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNHRpMnpfVGVQZHFpQl95Z1FwME1jWWgyOXVSRmVoS2JBQWFFald5ZTZ5RWh3aDhpdVkzX3E1WjBkTFBDRWpxWE5rQTdWRW5Lalc1XzNHc2JDcVMtVEFxXzNFZ2dDZ2lFcFZydjhoN2g2TjhrUUFySEktUDVnYUExQWJrVkZIdmxucUpLWHJTWHpranBQSTN2WG9uVi1NRGVmZElaOFVPcw?oc=5",
+   "k": "Kliniken"
+  },
+  {
+   "titel": "Grippewelle trifft Bayern: Infektionszahlen steigen sprunghaft an",
+   "quelle": "Augsburger Allgemeine",
+   "datum": "2026-12-31T06:04:58+00:00",
+   "o": "",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdnAzZjMwZ0VKektITGhhUUdTMVVuTHNlbUJ5MXBPcVFRbnVhNzA2TVF6eGl5RGFvdWh4dGZxU25sMlllV1N6bWlJR2JOSmdKUTB5UFMxSnlpNHBRQnpKT04ta0pqNFdEN2ZWOXo3cWVHUHJlSnRFa0lya1lIOGVKM1dPLXBuVHk5Ul9CUXJXMXotYlZJVWNrY1B2SHFFOG5lOXVSbFFlTnJqQWpVc2pzc2FIdmFLN0hv?oc=5",
+   "k": "Grippe"
+  },
+  {
+   "titel": "Wie unterscheiden sich die Antworten von KI-Systemen, wenn ihnen dieselbe Frage zu Brustkrebs gestellt wird?",
+   "quelle": "Vietnam.vn",
+   "datum": "2026-12-31T05:21:57+00:00",
+   "o": "",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZjhyaURlRkVqd0Q3VGZxZk1VZVVsdTFqN3NwVjFHR1pJckQybTM1M0liX3hqY3VHTFIwOWxGbzNEU0luTjVtT2QtYWNrelhXM0xlZjFUTWxJX3hMdjdfZXlBYnJBejFsb19NRUpLSUQzOFpzdmRzQ2Utd053SjdxS0lvYUk0Nm8?oc=5",
+   "k": "Forschung"
+  },
+  {
+   "titel": "Baugebiet in Heikendorf soll 50 geförderte Wohnungen bekommen - Wie sich die Krankenhausreform auf die Klinik Preetz auswirkt",
+   "quelle": "Kieler Nachrichten",
+   "datum": "2026-12-31T03:57:40+00:00",
+   "o": "",
+   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOeEVZbWtpZHpJTlRtb1ZxcVhydmFWNkhDa2J3TVVlNDRERUxQSTY3cDNUbThnUExkWTNwal9XQnE1dVFSRl9NZDFLNklrNnRSUDJzSGV1X25KU1oteEp0WHVrLTgzVWcyNm1nWnZkek9ISnlFYmNIdEVVUzVRVkREYzlSVk5UOU42azdRNm9NWVkyaUpRSjFRRjZfM3pBZFZSLXFuWHh3Q2RJZGN2UF9nYndJS2o3S2N1N0JwajRjdUlTM2VGMnNuOFhpM1JDNWtnd1pVemhYMW9iYUx4cWhVS29EVUlrRVRmcERnWHJjSG1kNHRuRWFDeEFfTFDSAZgCQVVfeXFMTktBVFVNQU5HdGZRaVp0NW5WR3owVjdNeE5aNVppbnFmWE1vaXdSanBBWno1M0NtOHprTUJJVTZLTUVoTUhHMjBIUzJvbDBlXzZLd1RvU0pEbWhOVjktZFJEZ2VBWGtSeFItSWpTbksxaHI1WDVTREtCRXpnNm1XYmlwVXFxSlpRUV94bnZSdUM1UFBBZ2h6SDVxS1ZIVGs2V1pHYm1oZEFxdTgxaExWM1NGUDJuLWxNSzJNSDVLd3hmQUpsampNTzl0QjJvUERaOW44LU5DTHU3M0ZsNm5UMk1zSUN3eWV0aTFkbTNGSG9DbXNSSU5xcUlLQWFRR2hOalhtdVpvZ3VMak5uVDk5MEtiSjYyVy1zSQ?oc=5",
+   "k": "Kliniken"
+  },
+  {
+   "titel": "Israel entwickelt Technologien zur Erweiterung des Zugangs zu Krebsbehandlungen.",
+   "quelle": "Vietnam.vn",
+   "datum": "2026-12-31T00:45:24+00:00",
+   "o": "",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZlJHMFRXX2I2U1FXWDE0V3kxUnkxREFtZ05ISjdkS0xhemRmV3Qtb3Fza18tdW40T2hicUpPbVg2emxtNGV0TkdmR1ExSHNUb0hfbEkwc2NNdmFVNEw2eHBUNkI3YnFwb3pEc1lST3VWakVzR0lVcEZoSERZRjRtaEkwMkdGWTV2dVdubF9wX0E?oc=5",
+   "k": "Forschung"
+  },
+  {
+   "titel": "Rauchstopp wirkt stärker als Lungenkrebs-Screening",
+   "quelle": "JOURNAL ONKOLOGIE",
+   "datum": "2026-12-31T00:05:45+00:00",
+   "o": "",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNM083dlZMSm1EaUpHNkUwY1J1bU1KOTVBcDgwRkJmaDEtS0dlczBYMzJSNW0tSXBTWUpMYXUya2QzUnZrOG00R3UwV3pySm83ZDcySHBUQmJ4SlZ5Q0F6QWFNLXM1ekZEOXVUaFZtTEhCN210TGZSTllYTEVnYl84TVplM01uUjB4bWdPQTRCeVFYYUxiNUE?oc=5",
+   "k": "Forschung"
+  },
+  {
+   "titel": "Gefahr Fettleber? Leibniz-Preis für den Kampf gegen Krebs",
+   "quelle": "SWR",
+   "datum": "2026-12-30T23:03:00+00:00",
+   "o": "",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTnNnRTFDdW1rMmF1UEcyTlNSUDc0M2dvQkJFbU1yVU5iTlRyYUZqY3VneGFQYkdGc1BpSnZ6WkpsdWozVlhJN3VoX0kxcTE0T20yNFdzNjRnNVhUMjY4ZmppZjdyZk81LXM4LW9CdFFFUlhfaHBuenRMOUpXWnZJdjBhUlpKYnNYaDAxOXQ1T1I1ZWFFTE9SSWpKTWw0ZFRvWkR3RQ?oc=5",
+   "k": "Forschung"
+  },
+  {
+   "titel": "Krankenhausreform: Änderungen und Folgen im neuen Jahr",
+   "quelle": "NDR.de",
+   "datum": "2026-12-30T21:02:14+00:00",
+   "o": "",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQUHcyUlNUYm1xRm83NVUxb2RfT0F6OHhNV1k0alJHLXBrZHBpUzRPZjg3MDZESzFoQjhaM21YWC15S0VlYmZDYm9JQ2JXX2h3SDQwLVpYTXptQ3dUdmNfVy1mdlNMbVdnc05pamNTQ2lRSnVqQ2s1aV9aRWI1bjBUX2l4NTFEdzdKbjdqNU11elVTdGU2WTN6OG9IYmE0RmNzREJ1ejd6SXo2TkVudl92QjRBd0hzd3UxT3Z2bGlLUmNfazQtUzkyZjFaeWZ5MGk2dW80?oc=5",
+   "k": "Kliniken"
+  },
+  {
+   "titel": "Will Ramos versteigert Haare für die Krebsforschung",
+   "quelle": "KarloBag.eu",
+   "datum": "2026-12-30T20:06:43+00:00",
+   "o": "",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNYndteFJvcGx5UGo2VHFXLURyMTZ3R3JRUlhCXzQ2NU5pUTVod2Q1SjN3M2NBSHlNVzAyWmlUMk9fOWhDSm1PXzdNV3RXOTZ2TDlJYURqd0JEc1R5dF9Wam9wbURyU2tOVnVpYzlCYUFoWTRvdVVnYmFTOFVBdTVPd1dTTGMwcndiRUgzQ0wycFctNmZkVEZIUktQSl85Z08zQmVYS2ExMDZKS3BwZTE0Ny0yeVBoRXc?oc=5",
+   "k": "Forschung"
+  },
+  {
+   "titel": "Krankenhausreform in Ostholstein: Wer gewinnt – und wo es tiefe Einschnitte gibt",
+   "quelle": "shz",
+   "datum": "2026-12-30T16:29:00+00:00",
+   "o": "",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNal9ZTkpKcWRMWVNsYmxsUV9ZN1l5LTlITWsyQk5kWXlpcmRqaS0yWkI3dGFrQUZhUnc3dV9HWXZvTUQ4cTRNVzdiTzNiZ0xsbjhwck16d0xBREtkcXdITDBmejNVdVZHRkVCMEd1U05vbUNBRENrc1FIaHVOSy1VaWdmZ21LQTA2MWw3RmVrdnl6Yk1KZWpEZV9pZDc1eUtvLXkxbDQ1aFJhOUUzdHh1V3hUZWN3a3RqdUw3dTFCdXdPNlpDWUow?oc=5",
+   "k": "Kliniken"
+  },
+  {
+   "titel": "Krankenhausreform: Klage der Kliniken Südostbayern als „reine Formsache“",
+   "quelle": "Pnp.de",
+   "datum": "2026-12-30T16:10:08+00:00",
+   "o": "",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQVTV3d2VDNjJCcGdKUkFsNm5LamJNa2c3cU9kWDMwbmlpYlZXcTBtbVo0bzg5UDNWdnRyQmg1bWE4dlJuMUhUekhyMkR0M3RNbTRjM0RJeWhqU1dWSVc2c19hOHFOMDdVUGY5VldQR01fby1BVlBlcTYzbzJaSjFndXc3eEZkeEVZMktqLWM1MnFVcURrbEFsbVB1UjhHMXk5OUdQN3FKRTNKSnptRGdZSTNTQUlPY0cyU3lkRERhUUU3ZU53U3c?oc=5",
+   "k": "Kliniken"
+  },
+  {
+   "titel": "Hausarzt in Frankfurt (Oder): Neue Hoffnung bei der Arztsuche",
+   "quelle": "MOZ.de",
+   "datum": "2026-12-30T16:00:00+00:00",
+   "o": "Frankfurt",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMTV3eGc5MDNXVVR4enRyWE11RVVmSUEzX011d1RmTjRGVXFqY0hxdTdoeUpOS0lXVW1ERW1idzd1bjdPX0Z2RG82dDZHSldEdlpHN0hpZkVjVnNkbnZZekQ3dTE4dVlOa2RYb0RJS1RNekxIWXZvQWsyTE5UUmNOXzFUS0RNNS15TUpBNlJxZjJYZ2FjdGUxN3lBLU9MNnBiM0E3VlBNTk5vZ0EyY2dWM0NpM3M?oc=5",
+   "k": "Ärzte"
+  },
+  {
+   "titel": "Kein Bussi-Bussi an Silvester: Nürnberger Gesundheitsamt warnt vor Grippewelle",
+   "quelle": "NN.de",
+   "datum": "2026-12-30T15:55:00+00:00",
+   "o": "Nürnberg",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSUl0eDNaRjcxZUdSVURjSUViUXZ0RG9CMFc0RS1Ka3NZTlpid256Nkc5aDlIZGFSTkVrTFRYX2hkRFhYSGY4Zng1WHd6VmYtclBRRHloTDlhWENjeVBoUTgzVkxyOExNamxfVkVfanVIQklhbi1nbWt0ZzNEMFhzTkNGVm1vcEZjbHFQSkozaXdHYjRlV1NCbEJoVk9oUjMtTmJTMmtYRlJxcnhlU3lsa2Zucw?oc=5",
+   "k": "Grippe"
+  },
+  {
+   "titel": "Grippewelle in Brandenburg, 1.380 Fälle und 233 Klinikaufenthalte",
+   "quelle": "NIEDERLAUSITZ aktuell",
+   "datum": "2026-12-30T15:30:00+00:00",
+   "o": "",
+   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOVXM0QXBySzRNYldEV0VlSGphWEM4UnpFRkNfeGJZeGFGTW9BMk4xRTdrTklQYTl2cEZROHgxbDBDbWZhaF83R2djVlBIbEk0VlVXMERGdG8tdU1VdVB1V05LVE5zRUFha2R4OVJzNkplZkZEUXVkSGlnZU5Tc21YdEpxUk5WZ3BkVDIyaHc3ZzJMd0FhUWR4LWp3QzR0dzhDWnJXbS1GQml2WHFSaTlwMTZTcU9MUldiUTBuTzJnT2NBdDM1R3pyb1NDS2xKV3dQX1hhZDVYblotTm1fRGJyYVRtN19TV1BwY0VrOVFJOXdmdlhlcVFZZ0RVc1Zxcmc?oc=5",
+   "k": "Grippe"
+  },
+  {
+   "titel": "Krankenhausreform in MV: Aus Rostock kommt scharfe Kritik – und Zustimmung",
+   "quelle": "Nordkurier",
+   "datum": "2026-12-30T15:25:00+00:00",
+   "o": "",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNQWY0RlR3VkFza09VZVZQSVQ3LTF0bVgxZnJBMnpzLUxCc0c5ZEo3Y3hQN0M3Qnd0VkxsendxWHJkYWNWWjc2bWd6YkFNVXZyVTg1S28zek9vZk9ZeFBJaXFXWUtWblU2OE9MdjR3a0o4eXdJeGpxaWZUZzh4TE5xU1RmZnR6Vkw1T3JLbmhuVnpKTktpUFBSUVdoVkF1LVVqUGpSdlBVN04zbkVzaXdXcS1vclFMQ2ZOdVNhUjVjUkdvNWhKay1NbVF3?oc=5",
+   "k": "Kliniken"
+  },
+  {
+   "titel": "Kliniklandschaft in Schleswig-Holstein: So wird sie zum Jahreswechsel neu geordnet",
+   "quelle": "shz",
+   "datum": "2026-12-30T13:15:00+00:00",
+   "o": "",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPazFrQlVRN0pyZ2I2ejZOREJLdENUeWE1ekU5bnRZTFA4eTR1dFZRRUdfUlRHRE5zaTRTS0JGSkYxS3k2ZUxyVHN6eU82cWxUVU5UaHQ4bzB0SnNEeGM2ZU5sRG43RDUzTW80X0R4OXJobW54LWJDcHVKYmk2emFLb19UM1FLWFdTZl9EaGZIdzJ2bVVCU0ZScDBqUVIwN2tuaFFMT29XNGNpd1NtWlYzVFFjOXp4U1lCSDh3LVExRWlMSVZJaU5zWlc0VnhBQXFRRHc?oc=5",
+   "k": "Ärzte"
+  },
+  {
+   "titel": "Neues Spargesetz ab Januar: Mescheder Ärzte warnen vor Engpässen für Kassenpatienten",
+   "quelle": "Westfalenpost",
+   "datum": "2026-12-30T09:25:25+00:00",
+   "o": "",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNZ1RNZkFzbUNqUmgzTTRQUlU2WWUySWNDMmJoN21UZ3hyZkJoNUNYOWh6Z2JfZDQ5elA3VnRaUGJnZC0teF9WUFBnaE5nYlJIWkIyczJLRVFycjRGd0d1MW9TNXpVa0ZXWVNlUjNTeGhSVnA4MkFRMUdMVi1fODJKRXNBMkhlOGdpb0ZrXzdqMXh0WG82RzhnWE1ZY2RPRHc2OGRjei1YVTU0SG1EWGl4U1Y4NURuQUZoM3NVNGhMWnUwQklxc01fcTltMGFVaEFtME1DSFFQR1pQN2xTQWI2bTg5ZnRTZ25vRXc?oc=5",
+   "k": "Ärzte"
+  },
+  {
+   "titel": "Rettung aus Brandhaus: Mutter und Kinder kommen nach Brand in Klinik",
+   "quelle": "Neue Presse Coburg",
+   "datum": "2026-12-30T09:05:33+00:00",
+   "o": "",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNWkhJQmF4WjVrQ3BPZEdiaEY1aTQzaWphNlpWWVFBc2Iyb2ozYkp6UnprdGxYTjJxTzFLTGxBLThoYzREbzNCOXFHeG5CQVBZaG5NdzNBUU9tT3Jaa3RwMnpYQmZ3YnMxNW5uN0gteURnMWVpclpJRzViMzhkV295U1lpRlJCZTNGS1dqMVU5U3RJWnVONDMwWEU0Tkl5NlV2Ml80QnNIVHdjdUNPM094R3Y5OThyZFIzYnM1YlBDdzNUWkpUby13WkI5OG1teXNneXREN1hDdE4?oc=5",
+   "k": "Kliniken"
+  },
+  {
+   "titel": "Bayern: Hochbetrieb in Kliniken: Ärzte warnen vor Böller-Folgen",
+   "quelle": "n-tv.de",
+   "datum": "2026-12-30T03:31:23+00:00",
+   "o": "",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbFVfT3EwVmVUaEhaWXFNTzljS2tlZ0V1eFpYd2ZNTFU2U3JzbHc0a1lROTI1TGpuVUZKZlgyVmdaRHowWHAyWlB3RjhtWlBQVExrQkZUR1hMbWtIZ3VfR3ZrY0J6Z0dFRU1tM3AtRVVvWEZpVDB1RGJENkV2T1kyN19CWXh2U2xiWWhkNlhVYW5OSUFfdk4zVV81Q0RWdDBrZk5EdUJfb3FSTXZ4NlVF?oc=5",
+   "k": "Kliniken"
+  },
+  {
+   "titel": "Brustkrebs: Physik erklärt, wie Tumoren entstehen",
+   "quelle": "JOURNAL ONKOLOGIE",
+   "datum": "2026-12-30T03:26:22+00:00",
+   "o": "",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZ1oyZ1NQM1V0enN0Zm1yUHNxc0RWbUhUYkQ1Qk1lVnJ1TXBYOTlPRHVTZnMzbjdlT1VoT1pMZi1BVU5iNm9QMm9ZRm5HOWtZUWtnT1JyMzU3MUcwMVJuTzZabWE4MlVNaTZzeVh1RzM4cHVHakdWRmRXeGhJSGZKODRlNjN0LUh5YnV1QVQwQVFwUQ?oc=5",
+   "k": "Kliniken"
+  },
+  {
+   "titel": "Supplementation von Vitamin D bei Krebspatienten",
+   "quelle": "Deutsche Apotheker Zeitung, DAZ",
+   "datum": "2026-12-30T00:00:00+00:00",
+   "o": "",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQb1BKbjQ0emU3UG1MeXN3MHVYbnFXRV9xOFVEQW9PV3VyWi1jVWJzWGRTZF9vWUlFUk5nbjB1MlJQc0RNQnJ1b0t3WkZkY0ctVkJja2cxWmlaR2t5aTlaQTdvOWM5VllxcXN0Z3gxZUo4UWdtMUg1N211azRRejBmN25pLVpNTmpzcmVZZmIySlQ1YldIdGFHT1M0djJIMFE?oc=5",
+   "k": "Forschung"
+  },
+  {
+   "titel": "Grippe-Welle steht an: Aber warum lassen sich so wenige Menschen dagegen impfen?",
+   "quelle": "SWR",
+   "datum": "2026-12-29T23:00:00+00:00",
+   "o": "",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdnlwbVc3ODgtOGFfTldEUmFhOXNhZEowY2pUUzVhZEotMHhuZ3YxbzFsMWZJSHN0d0o5ZEtfRm1ubmhHT1FETEUwNHJjeTVXb052cUVKOXdjd25CWjVPNTA0LWV0eTY5QUc1ZkZtVXBSamlYU2ZQZFZKTlQxWllGWUhnT2lScDJxNEFtVnhFcHhLc2F0LWU0WQ?oc=5",
+   "k": "Grippe"
+  },
+  {
+   "titel": "Schlagendes Herz bestrahlen: So wollen Mediziner gegen Herzrasen vorgehen",
+   "quelle": "SWR",
+   "datum": "2026-12-29T23:00:00+00:00",
+   "o": "",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQcXppeVdBZUVXSTdaWDBZTTgyeWVOX3pkRnZPa2dENVVPQkt3QUdvMHJyb0U2dlBMZmxGOWlsaWhxelppcEE3T1pHNXpRVFUzcnV4RWZ0UHU3Ylp2SmN1bHU1M2s5OHQ5M0ZXVFJEM3hlSzdxay16MnhuYm96d2E4RlNocXRxQUltVlRyQmxNY1VPTDNzT1ZXc3ZGTUVMOWVneGxtb0JCV2EwTHZYS1FjRDhyQkY3U1JSN3lTdWZvR3VhQl9uRl9YN1lxLTV3am9vc05IaVFR?oc=5",
+   "k": "Kliniken"
+  },
+  {
+   "titel": "Neues Hausarzt-Modell ab Januar: Warum eine Ärztin sagt: \"Das kriegen wir hin!\"",
+   "quelle": "SWR",
+   "datum": "2026-12-29T23:00:00+00:00",
+   "o": "",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVmdxMTFOZG5VU0c3bmIzM2htNTRMSWJSTFpXaG9ORXBEWUpER09PMWNyMk1QSXhMUTJTZkFPOEJSbFJZbWNYWEJKdDBjQnI4ajFIVEtWRlIwSENURUdxZkJYODRXSTQ1c3M2RU9aUDhaMXhOcDl0ZVB4bGVSVmZPUk5odjhBYXZ4akF3ZjRLV0FyMlJSOUhUVExMRlhaeUlub2tuVk5qcUg?oc=5",
+   "k": "Ärzte"
+  },
+  {
+   "titel": "Vier Eisbachsurfer schwer erkrankt: Forscher finden Bakterien-Spuren – und raten zu Surf-Pausen",
+   "quelle": "Merkur.de",
+   "datum": "2026-12-29T19:57:39+00:00",
+   "o": "",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQemJvQTZlb1ZrbG9xMkdsYUNkeWJPZFdrVS11TXhMQ0RTMlA2cGVIQ2pwYmhyTHJnaHpWbmtaU3RQWVp1a2VZOUt6UXdTTk8yUi0zSEJ0QzdxODljUUgxQWlUeWoyUC05UlhYaXlZSTZmNFM2a21mMmZMT0JieG9aQk55ZEJDbTl0VVFQR0RKZGdoakxPTXN5UHBvRW9zSDFuajJiRWVndzE2eUdIN2dJTmVCdjdobUtJSUloRFhnQVRpeUs2Y0prd2R3N1hLUFhXWWZaRHA4SEVld3lIN0dLMWhYMXpQQQ?oc=5",
+   "k": "Kliniken"
+  },
+  {
+   "titel": "Klinikum Ludwigsburg: Darmchirurgie auf hohem medizinischen Niveau",
+   "quelle": "Ludwigsburger Kreiszeitung",
+   "datum": "2026-12-29T16:15:00+00:00",
+   "o": "",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNeDBEQlhxQ2lRVzhQZDF1aVdaSERHemZqbWdsckZvTzRCWUE2RVg3Sy1NcTlaTllKdFRUMmc2T2pFc3VDaXBwRUxKOGlGZ2lTTG1GRDNpamFVOU03VGp0ZEwyM1FYYllCUllpT01LcnlMS3FpT3RETkkwVWRtMnRrcjZwdlltd0h0X1c2Ny1TckhRNWlyekdVUHUzNDR2aElwdUVxMkhYZ2Jldzh5TVdIeTlFLXY0RjVhVDl1ZERXU2JNT2JPM2I0eEZ3amUtaGhhSHFz?oc=5",
+   "k": "Kliniken"
+  },
+  {
+   "titel": "Ist die Grippewelle im Anmarsch? Fälle nehmen zu - Menschen gehen teils in Notaufnahmen",
+   "quelle": "SWR",
+   "datum": "2026-12-29T15:40:33+00:00",
+   "o": "",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOWTRRVjI1enlMYUhyc0hMQUVZWDhYWW9ocHpyWXFuOHhVWldBaXZKWVlBN2NpcVZ5VjRHTUFhM0NqMmRmbzh6TGlIZG9zc29ieDJKVXdSbDFlejA5SW9vcF9RRHpYTExONmZhQzFBdkNGcEVuZDM0Z081NDRrOUgxcVV5VnRqNnd0WEpveTZRRzVwWjBabElicTRDaHY3OUtLRklJ?oc=5",
+   "k": "Grippe"
+  },
+  {
+   "titel": "Böller-Gefahr an Silvester: Klinikum München warnt vor abgerissenen Fingern und Erblindung",
+   "quelle": "TZ",
+   "datum": "2026-12-29T12:19:21+00:00",
+   "o": "München",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMDNrRjRvcTB6VHNfenlRelh1QWV5dUJvSWJ1SmVDNS1ybFR1U1FmSEp4NkJSUmkxeGhwUXhrQ1ozRXRDaXpfSlNzZW9RRjV3RDhmQlN4VlNIaVZQSFVWZFBGMXhTZUd6cFo2amhhczVDTS1veEdsTFJCc2VmY3c5ZEFhVUxRdjQ1a0RXNFhLYnFWWFlCMnhZTUxFT0FnZzRnclQ5SlZoZThWVFJVNUNDS013?oc=5",
+   "k": "Kliniken"
+  },
+  {
+   "titel": "Nordrhein: 1100 erfolgreiche Impfschulungen",
+   "quelle": "Apotheke Adhoc",
+   "datum": "2026-12-29T12:11:00+00:00",
+   "o": "",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObkJxRDVtd2ZJNEdKTURBMkVBX200NmZsUnBOQlVmTEhkZDJNWGJfM3JIMUZBNWwtWjFobzVrcHVOZjJxUmZza1VqSTlRWTg0UlkxaU40YjBKeUpqampoRmZaRXBGRW1teWlNVjlwbURILW5TTldjRlhpWXJqMGZEeW16OHE3dGhqcjdPLW5QdHJLamsyYl9KRW95NXRjRk9KblE?oc=5",
+   "k": "Grippe"
+  },
+  {
+   "titel": "Gesundheitsreform: Schwerpunkte für Kliniken festgelegt - Erste Klagen",
+   "quelle": "Neue Presse Coburg",
+   "datum": "2026-12-29T09:00:33+00:00",
+   "o": "",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNR2o1SngxVHY2RUNUY2VtaU5yZmQyYjd2M1FhdXBpNEhwTXYtbkFYLUdkWlVmbk9FLU5RR0Juc0xxbUNFMm9MSTVoVzVGYUszVjFrc0NYRjRiR0NsVkpKbXRmdmRjQWZlSHU0Z0x1ckNYRlpPdnl2LW96SWlyUjZZRENfVXRKVExwdjZ2azl1OGdsRjNWdWM4TW92SEc0V0l2S0cxaF9nRHpNX3V4eEtJZEhHd1A1SXkycnJ2RHZuMy1wRGdVMFR2MTF0VU5UempBeV9JWEZpcTNUUQ?oc=5",
+   "k": "Kliniken"
+  },
+  {
+   "titel": "„Tankeschön!“: UKL-Blutbank startet mit 70 Tankgutscheinen ins neue Jahr, Universitätsklinikum Leipzig AöR, Story",
+   "quelle": "lifePR",
+   "datum": "2026-12-29T08:41:00+00:00",
+   "o": "Leipzig",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQVlpNbndqQ3RqVjMxWFRLa2lpcURTb29RU1I0VS1uWmxXVFVOYTY4NU5aVFNWRmQ2R0ZMMEJnQ3BBZ2lZUlJHdmFrS2czUzZNWnpUaHBoOGN0MlhFejBkcjBnZ01oMkNmRDlJd0ZRVno3a242NTFWbXNLeWpEYUpJcDMxcFAySTIxNzNMTkpDS3B3Tnc2Z0lRZUE0VE1aVzBtWFNzOGg2TFZWRnFBOG9RRHQ5WEhYYTBkSnlBeEh1aUJKRUp2c0tjdlU0dnE1Y1ZOMFVROXU1TDgwVzBVWkdN?oc=5",
+   "k": "Kliniken"
+  },
+  {
+   "titel": "Vom Gehirn inspiriert: Forschende bringen Robotern \"menschliches Sehen\" bei",
+   "quelle": "SWR",
+   "datum": "2026-12-29T05:00:00+00:00",
+   "o": "",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPYWtGUDV5OUI3eXY3NnVROUg4R3M4VDZ2RG5wQUtjSVlObmxTYnl2YW9HdGdwc3JfRDM3ZjNfRUhZUl9jRGszVThQNklnQkpudGp3UUo2cU5oR3A1M3pRRk1wUENuLWVWcjJYdk9Ga3ZidjVHY1V0a1lEMnZ5eThuSGxrUDI?oc=5",
+   "k": "Forschung"
+  },
+  {
+   "titel": "Neue Studie zeigt: KI generiert erstmals bessere Gedichte als Menschen",
+   "quelle": "SWR",
+   "datum": "2026-12-29T05:00:00+00:00",
+   "o": "",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPV1dKQUNHaGJzaXpGVGJLMG1ITXJRYUozN0l1Q0w0cnBIUFA2cXlFc21LTzAweE1GOXhkMzc3RG1YTGswQ3JRcjRDNHRnbFUtUDhMMmNTMHlXRlhVS0xIZXlIbWswS1g2QzF2aFU1YW5GOVpXR1hqNEszTjBEU1dBdjFzc09TZDg?oc=5",
+   "k": "Forschung"
+  },
+  {
+   "titel": "Gefahr für Unbeteiligte! Hamburger UKE-Arzt warnt vor Silvester-Knallerei",
+   "quelle": "MOPO",
+   "datum": "2026-12-28T19:19:31+00:00",
+   "o": "Hamburg",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVTI0V2U2UjEzeHpSNHlBSkt0QV9oajdUNjJwcGdTdlhlNjIzUjc3TDQ0YTl3SkJyb1d0M1dvRU5sZ0lvV21fYXNlWm9OdUZ5NzkxRlVhYkt3ODI4c2VVUG9sbVpvRllsaUJXSk5CSW5JTEx2emEtd3ZTNTB2YjM1Y3g3UGY5aTVSa0U2dmZSNVc2ejVuVFJoX1gyMHlQLVdNWjlsTEtEQTJxWmIzV0xtdWhxbWNDQQ?oc=5",
+   "k": "Kliniken"
+  },
+  {
+   "titel": "Krebsversorgung im Waldviertel: Horn wird Therapiezentrum",
+   "quelle": "Guten Tag Österreich",
+   "datum": "2026-12-28T14:42:21+00:00",
+   "o": "",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcS1nNVRCYjV2RHJXdjVHTGpGSldGV0ZBcG51d3E2N1lOeE4xY3pVWnhiTFpXLVM3cENBdE5HQ2xLWU5BdWY1TGYxR0s3VG1TWGR6UWc0S1pBX1oxNTBid01DYWx0OUFyMXlBZHpGa3J6VXNXQkNkSXdOWmZNcDNYUG1OdDZGaWR0RGdDeGwwZU4?oc=5",
+   "k": "Kliniken"
+  },
+  {
+   "titel": "Neuer Tarif für Gesundheitsfachberufe tritt Anfang Januar in Kraft",
+   "quelle": "Wohlfahrt Intern",
+   "datum": "2026-12-28T11:16:44+00:00",
+   "o": "",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNV2FyTy1RQzFEVkMwWGZWQkFoaFhNLWVwUUlYbVJZam50bDBjNmFsalN3TE81Z0MyQ1BJTzZjS2VfM3UxWlhYX3VCb2VqbU9kZmZLdjZzRnV1S0FUVllBeS1vSjNJN2JOUW5ZOEk4WU9IRUxTejd2SFJLaFNwWEtpTG81RWt3V0kyaDU0S1VuclBibTN5dTN4QURJaUU4OG4wLWt0a3h2aTU?oc=5",
+   "k": "Kliniken"
+  },
+  {
+   "titel": "Wenn der Augapfel aufplatzt: UKE-Arzt warnt vor Feuerwerk und gibt Tipps",
+   "quelle": "Hamburger Abendblatt",
+   "datum": "2026-12-28T11:06:18+00:00",
+   "o": "Hamburg",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPdVVqczBHcHhfQVpOTDU5S0FVdG5XLU9wcGtfWDNoNmNXLVVqSnNiV0xXdnZUVlJabDVmczFsdE1nY3BnUzk3YXRWa3JwUUFOOUp1SFdNQmtVS3RRZUlsTGNlTkR6d01xWmJvOHItY2E3NmVnNk9JQmVScjVZajBBZUE5XzcweFF0TmlNbW9KVF9qWm9xQmtHWXg2ZEVHQnlmV25Dd0drc01XMG9UTmJUNzktVTFfRTdFbURwSXlsZTFKNUZMNFpZcFkwelRmTnhHdGFVa1I4UllIUEtoNXlNQUVkRW9TS1dPcjlsajdvVQ?oc=5",
+   "k": "Kliniken"
+  },
+  {
+   "titel": "Ihr habt „Charité“ durch? Diese 7 Krankenhausserien halten Euch bis zur nächsten Staffel wach",
+   "quelle": "Serienjunkies.de",
+   "datum": "2026-12-28T10:43:10+00:00",
+   "o": "",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbzNjdWZzbnNUSlQxS0NWZjNTcF9FXzRON1BXeC1kMlE0M3hpSS1WbERmQmxZUFlVU05yZTQzWjVnS1VlV01zNFE2N0NhdE1mLXEzQzRBUTAzWS1QM0FlbWlkbktDR2E3cmp4UXQ0MjRvMm9GRW9HVW5hT3B5MEx0Rk5LdURzRm5VaGhfZFh0VnkydnRFblBFem5MdURwWkwtVDU0NF9NeVp6cTA?oc=5",
+   "k": "Kliniken"
+  },
+  {
+   "titel": "Europa-Premiere: neues Augenimplantat am Kepler Uniklinikum eingesetzt",
+   "quelle": "Tips.at",
+   "datum": "2026-12-28T09:05:00+00:00",
+   "o": "",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRzdkaTh6V1RJN01xeVpkYS1zcHdPSUJQZ1M4TXJncXJHcVhNeTRuRHpzTkthd25Ia2tKYVlqRzQtME1XUEZnelEyd3NFZzZsSlBRZkZzMEthVDVCSzVjai04ejBxalJON3Z0a2t1Ty1qYTVESklVQkpKUkxBeVNKOTI3LTVvdWxjV2Z4R0p3b0VrMW5sSVphY200ZXpYLTBldTlXQkVmSzZhTm1OLVR4WDFjT3R4VURHWVBfSHU0bUcwZw?oc=5",
+   "k": "Kliniken"
+  },
+  {
+   "titel": "Charité-Arzt: Diese Gewohnheiten halten das Gehirn langfristig gesund",
+   "quelle": "WELT",
+   "datum": "2026-12-28T08:00:00+00:00",
+   "o": "",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNSW5XSEtLMVVwNE9EcTNKQ0ZFZ0ZjM2ZDUUhLdmZKWXVNVTBJc09uUGl5N19SRFdTMHB1TWhZVzJDendyMUdybE9sS2hJRDh5MjhENHlVRHpWMk9yZGdtcTdaemNrdHI5VWVVYVBLcjh1YlVtdDViRTFuTTJ3akluYUc2Y2RTYV85MVlOSG00OVRzUS03elBKQkxoLWNISzBJcm02WnJtSmJXT2QyNHpzQURpVGtCY3EwazR6dXhzekNoM0ZHU2hUS0Y2dXpkeEJHZTA3Sg?oc=5",
+   "k": "Kliniken"
+  },
+  {
+   "titel": "Kassen kritisieren Krankenhausreform „Alle Ziele zur Verbesserung der Patientenversorgung werden verfehlt“",
+   "quelle": "Der Tagesspiegel",
+   "datum": "2026-12-28T07:53:18+00:00",
+   "o": "",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOTWxSWHJqUXRsSXE4TFRSRG5xN3RuUzVGQ3BkelY3M1EyQm9Xb1ZEMVR5Q2JyR3Z2SmdsYWwwWEhJcVQzQWNHbE02MTd0QmVwc2JkVWc4S05VampETzJjQ21LYkJqVG82SGJkZjRTcDFYWGk5Qi14YnpaNWRTMEVxLTJQX2wyNGpOTE9qN2Q1TXRnY2RsZWRlZDdMQnVlbUEteVVXSXB6LXJTaHNUNlRvUVBOaEdTc0psRXpyMUp0QnIwQnZNYmI0SUpvcWY4TXcxNlRzRy1QUnRPQWxiWE5yR095VEFETzhuUEE?oc=5",
+   "k": "Kliniken"
+  },
+  {
+   "titel": "UKE Hamburg: Neue OP-Technik bei jungen Herz-Patienten",
+   "quelle": "Hamburger Abendblatt",
+   "datum": "2026-12-28T07:40:00+00:00",
+   "o": "Hamburg",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQck80aEItS3p1RTV4NG83VkI1d0xvbEd6elVray05RzdIemwzbW1OaEd6M0MxYUhOeU1sUGpGOUlfZzBQLXZ6SnVLT0Q4dlBvOXhtYlp0TXNoQ0FsbGRPTGlRTWtJMmpLSWNNa3FNOUpNZVE1eUJDVVVlazZtSFkwTzEyZ3RwZm5vRnR1ZkdqNklESDZ1NllWOWo1RTdnRGxFUVhyT2xUeHhwNzVEOTJXcEFBVktWRkV2cHpvWFJ1aDZSTW8yc1NEczZQUUFmV2xSZk8yRDJoWXk?oc=5",
+   "k": "Kliniken"
+  },
+  {
+   "titel": "Neuer Chefarzt am UKE: Wie ein Herzchirurg die Behandlung revolutioniert",
+   "quelle": "Hamburger Abendblatt",
+   "datum": "2026-12-28T07:27:00+00:00",
+   "o": "Hamburg",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQei1YVWVkdUFvUzVPX2xwX0lYbjM3RE9MQ25jeUl4Zm9ROEd4bzFQU0ZiSm5XX2E2THNtcGN0YWlja1hqZnViUkdfalZQN01MX0NHUmxYb0VIbzRqYVFlZFUySWF1RE92bnhDNmMxS1ZZeXJzWnhPSXhLRGY4VnpYN0pkSnRTRUNGTDVzTlRseDdWVFNZZmpUWnU3TGd1ZDJIcWJTN3FjaUREWEtxQ193dW4tSzJXLXhrdU05Y3lQZzhxTFJKeTlTVGptZE43TXAwX004TVI4Vk11d1VMa3pteQ?oc=5",
+   "k": "Kliniken"
+  },
+  {
+   "titel": "St. Pölten: Klinik setzt mit CAR-T-Zelltherapie neue Maßstäbe im Kampf gegen Krebs",
+   "quelle": "MeinBezirk.at",
+   "datum": "2026-12-28T07:00:06+00:00",
+   "o": "",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQS01yUm5melY3NzBtYzItbW9QTDQyeXRUcjhFdEZsRFdVaTNNNjFfbjVudGlIeXo3azZLM0hWQVcydlZZVWlIMFNNZGxITTRCR0lid1E3dE9CeHRkb0F4RWxCU2NOQWhxbW5HZ1NrOE84SzIxWXVWRkRQU2E5WmVwaDBPZU1OS3hUR2lYamFBMEVpczlQRVItRlRydHNFd2R5eWxBNE9wOHEydVVuRVZtU281OWppRHF0ZHluSmpLYUpDLXJZTDNLX1BJTQ?oc=5",
+   "k": "Kliniken"
+  },
+  {
+   "titel": "Verwaltung online gut unterwegs + Kieler Weihnachtsbabys + Herzchirurg wird Hausarzt",
+   "quelle": "Kieler Nachrichten",
+   "datum": "2026-12-28T03:55:34+00:00",
+   "o": "",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxONXZscXl2cDd6WmNXc0NDTUhBd2NVdndzS3kwUW1fdkZ1QXNKcUZBanNlQWw1d3BxaTdlS2VRamMzSVA5dlJJbHY5RldJWkZzRTczR3d6Tl8tN0plQ3JZcFZ1VTNoUEVGZUJROEtKSS0yMWY3aHJJYUU3SjZUOTh1MzNpQTg0Y2hVM3kzTmNEVTU0czZSRVRvVVZleW1fMkVWQ0dreTd6TVdMYi1Sb3paalJEVmZmVi1VRGJyYlZPZWt4U1VYanZxaEViZGhHRVRQMzd3aVZXelFQZXBRdEE2b0FXOU3SAYACQVVfeXFMUHFjWFk0SUIxVUpvN2RmMEZpcmFldG9EZjB4VFRrTmVnUXRvVEM4cDREVVhJVkdSV0xfRnBSd3NXdGppTUZhR1FpRDhBcGJ4czlwclQzRjdWaWRKLXA1WXg1ck9neU9VZGhzQkpRR2R0XzF5UkJ0dVg0U1U1QUVKYkJ1U1h3VVk5ODhQbUZUOV9DdGFKY3pfOUZzdndBbGE2NWhwbzhWWXRPTFBlWlpaX1I2WUxIcjJrRHRSVW8zTjl0LTg3ZEg1YXpQTERBekwyREVISTg5b1ZqNEx6d0stZXFERGJiVU9JU2hUblFrNUJ1TFV6Z2xnZGR0d3EzLUFabQ?oc=5",
+   "k": "Ärzte"
+  },
+  {
+   "titel": "Prostatakrebs: Bildgebung und Liquid Biopsy ergänzen sich",
+   "quelle": "JOURNAL ONKOLOGIE",
+   "datum": "2026-12-27T00:05:12+00:00",
+   "o": "",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUWVxZHV5NXBJTkFrdkxTVGJ1N0t5c0VWSmthQm5wRUtkcC1hcVFkSkE2ZFVmS3Jua1FGWnE3ZEFIcF8tUnhfdWJZUVU0dVpzZXRBZ0w0VE5BRWVJOG82Z3lHQ2cxWDNKZmlBQTdRS3ZCQWx3cDhfVVZUdXlZSktKX21Ybjk4a0Vkc0ZyY1dXS0ZwbWxuMHNCdXV5Y2VGQzdZOFYycmphX2h2UzlUQm0yQzAtbWdBUQ?oc=5",
+   "k": "Forschung"
+  },
+  {
+   "titel": "Claude-Hypothese 163: Harvard- und Stanford-Forscher widersprechen",
+   "quelle": "Around Prague",
+   "datum": "2026-12-26T16:52:05+00:00",
+   "o": "",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTUU1OWNydWFfSWhIWHQ1TllGdGFOeFpXUVIzWUc1MHY0T1VnQnV4TEdib3QxRGk4MTNLS3NBT0ppdzAtX2RzRkRnSS0xa3lYRWRVbDB3TmJqaXB3N3huc0lJSlVlaHhreVpSRERWREVISnVsYzYtbGJjZm5hU1NUbzFyejMtT0pwQWJkU20xUmVrMFNlTUlpZEkxOFZjSDA?oc=5",
+   "k": "Forschung"
+  }
+ ]
+}
