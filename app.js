@@ -148,6 +148,7 @@ async function sucheArzt(kartenausschnitt) {
     let l = null; if (!kartenausschnitt && STAEDTE.includes(wo.slice(3))) { const d = await holen("aerzte/" + slug(wo.slice(3))); if (d) l = d.praxen.filter(p => hatFach(p)); }
     if (!l) l = (await kacheln(bb))?.filter(p => hatFach(p));
     if (!l) l = (await overpass(fachFilter(fach), bb)).filter(p => fach !== "tierklinik" || hatFach(p));
+    if (!l.length && !kartenausschnitt) for (const r of [.15, .3]) { const c = mitte(wo.replace(/^in /, "")); l = (await kacheln([c[0] - r, c[1] - r * 1.65, c[0] + r, c[1] + r * 1.65].map(x => x.toFixed(4)).join(",")))?.filter(p => hatFach(p)) || []; if (l.length) { wo = "in der Umgebung von " + wo.slice(3); break; } }
     l = l.filter(p => p.t.name).sort((a, b) => (a.t["addr:postcode"] || "99999").localeCompare(b.t["addr:postcode"] || "99999") || a.t.name.localeCompare(b.t.name, "de"));
     m(l.length ? `${l.length} Praxen ${wo}, Fachrichtung ${fName()}.` : `Für ${fName()} ist ${wo} nichts eingetragen. ${TIER.some(x => x[0] === fach) ? "Versuchen Sie es im Kartenausschnitt einer größeren Stadt in der Nähe." : "Versuchen Sie es bei 116117.de."}`);
     const g = new Map(); l.forEach(p => { const z = p.t["addr:postcode"] || ""; g.set(z, [...(g.get(z) || []), p]); });
