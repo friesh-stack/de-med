@@ -7,6 +7,7 @@
 {"lat":53.1748,"lon":8.61315,"t":{"name":"Catherine Ruth","amenity":"doctors","healthcare:speciality":"gynaecology","website":"https://www.praxis-dr-ruth.de/"}},
 {"lat":53.17457,"lon":8.61421,"t":{"name":"Praxis für Radiologie","amenity":"doctors","healthcare:speciality":"radiology"}},
 {"lat":53.17024,"lon":8.6242,"t":{"name":"Wolfgang Braun","amenity":"doctors","healthcare:speciality":"dermatology"}},
+{"lat":53.17254,"lon":8.61928,"t":{"name":"Hausarztpraxis Vegesack","amenity":"doctors","healthcare:speciality":"ophthalmology;gynaecology;general","opening_hours":"Mo,Tu,Th 07:30-18:00; We,Fr 07:30-15:00"}},
 {"lat":53.17253,"lon":8.6193,"t":{"name":"Nataliya Nehus","amenity":"doctors","healthcare:speciality":"ophthalmology","opening_hours":"Mo,Fr 08:30-15:30; Tu,Th 08:30-14:30; We 08:30-12:30"}},
 {"lat":53.17252,"lon":8.61932,"t":{"name":"Christa Goecke","amenity":"doctors","healthcare:speciality":"gynaecology","opening_hours":"Mo-Fr 08:00-13:00, Mo 15:00-18:00, Th 08:00-18:00"}},
 {"lat":53.11227,"lon":8.90269,"t":{"name":"Dr. Stefaniak-Brzuchalski","amenity":"dentist","addr:street":"Upper Borg","addr:housenumber":"216","addr:postcode":"28357","addr:city":"Bremen","contact:phone":"+49 421 74909","contact:website":"http://drstefaniak.de/","opening_hours":"Mo,Tu,Th,Fr 08:00-13:00; Mo,Tu,Th 14:00-18:30; We 08:00-14:00; Sa \"on appointment\""}},
