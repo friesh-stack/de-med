@@ -1,0 +1,46 @@
+{
+ "max_alter_tage": 5,
+ "max_pro_suche": 6,
+ "suchen": [
+  {
+   "suche": "Grippewelle OR Influenza RKI",
+   "k": "Grippe"
+  },
+  {
+   "suche": "Künstliche Intelligenz Krebs Forschung",
+   "k": "Forschung"
+  },
+  {
+   "suche": "Proteine KI Wirkstoff OR AlphaFold",
+   "k": "Forschung"
+  },
+  {
+   "suche": "DKFZ OR \"Helmholtz Munich\" OR \"Max Delbrück Center\" Studie",
+   "k": "Forschung"
+  },
+  {
+   "suche": "Universitätsklinikum neue Therapie",
+   "k": "Kliniken"
+  },
+  {
+   "suche": "Krankenhausreform Klinik",
+   "k": "Kliniken"
+  },
+  {
+   "suche": "Hausarzt OR Facharzt Versorgung",
+   "k": "Ärzte"
+  },
+  {
+   "suche": "Charité Berlin",
+   "k": "Kliniken"
+  },
+  {
+   "suche": "UKE Hamburg Klinik",
+   "k": "Kliniken"
+  },
+  {
+   "suche": "Klinikum München",
+   "k": "Kliniken"
+  }
+ ]
+}

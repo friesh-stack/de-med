@@ -1,0 +1,37 @@
+name: Medizin-Daten aktualisieren
+on:
+  schedule:
+    - cron: "23 4 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["scripts/**", "quellen.json"]
+permissions:
+  contents: write
+jobs:
+  holen:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python scripts/news_holen.py
+        continue-on-error: true
+      - run: python scripts/grippe_holen.py
+        continue-on-error: true
+      - name: Praxen und Abteilungen (montags, von Hand oder nach Änderungen)
+        continue-on-error: true
+        run: |
+          if [ "$(date +%u)" = "1" ] || [ "${{ github.event_name }}" != "schedule" ]; then
+            pip install -q openpyxl
+            python scripts/abteilungen_holen.py || true
+            python scripts/aerzte_holen.py || true
+          fi
+      - run: python scripts/statisch.py
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add "*.json" "*.html" aerzte
+          git diff --cached --quiet || git commit -m "Medizin-Daten $(date +%F)"
+          git pull --rebase -q && git push

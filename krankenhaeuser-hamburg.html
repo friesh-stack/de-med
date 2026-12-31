@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Krankenhäuser und Ärzte in Hamburg</title>
+<link rel="canonical" href="https://de-med.de/krankenhaeuser-hamburg.html">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<meta name="claude:search" content="Deutsches Medizin-Portal mit 984 Krankenhäusern nach Städten und Größe, Universitätskliniken mit ihren Fachgebieten, Arztsuche nach Fachrichtung, OpenStreetMap-Karte, animierter Grippewelle und Berichten zur KI-Forschung. Besucher wählen eine Stadt, filtern Kliniken und spielen die Grippewochen ab. Petrol und Koralle mit drehender DNA. Auch: Klinikfinder, Gesundheitsportal.">
+<meta name="description" content="17 Krankenhäuser in Hamburg nach Größe mit Notfallstufe und Karte, dazu Hausärzte und Fachärzte und die aktuelle Grippewelle.">
+<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="stylesheet" href="stil.css">
+</head>
+<body data-stadt="Hamburg">
+<style>
+.not{background:var(--accent);color:#2a0502;font-weight:600;font-size:15px;padding:8px max(5vw,16px);display:flex;flex-wrap:wrap;gap:2px 22px}
+.not a{color:inherit}
+.hwrap{position:relative;isolation:isolate;overflow:hidden;background:radial-gradient(90% 120% at 82% 40%,#0b6674,#063b45 62%)}
+#dna{position:absolute;inset:0;width:100%;height:100%;z-index:-1}
+.hero{min-height:clamp(460px,64vh,640px);display:grid;align-items:center;padding:clamp(28px,5vw,64px) max(5vw,16px);max-width:1340px;margin:0 auto}
+.hero>div{max-width:600px}.hero h1{font-size:clamp(36px,5.4vw,60px);line-height:1.04;margin-bottom:16px}.hero p{font-size:17px;color:#d3e9e9;margin:0 0 20px}
+.stats{display:flex;gap:14px 28px;flex-wrap:wrap;margin-top:26px}.stats b{display:block;font:700 32px "Playfair Display",serif;color:#ff9c94}.stats span{font-size:14px;color:#d3e9e9}
+@media(max-width:700px){.hero{align-items:end;padding-top:250px}}
+.lands{position:sticky;top:0;z-index:1001;background:var(--bg);border-bottom:1px solid var(--line)}
+.lands .row{display:flex;gap:8px;padding:9px max(5vw,16px);max-width:1340px;margin:0 auto}
+</style>
+<header class="top">
+  <div class="not"><span>Lebensgefahr: <a href="tel:112">112</a></span><span>Ärztlicher Bereitschaftsdienst: <a href="tel:116117">116117</a></span></div>
+  <nav class="nav" aria-label="Hauptmenü">
+    <a class="logo" href="#kliniken"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M24 6h16v18h18v16H40v18H24V40H6V24h18z" fill="#d8382d"/></svg><span><span class="dm">de-<b>med</b></span><small>Ärzte und Kliniken</small></span></a>
+    <div class="scroll"><a href="#kliniken">Krankenhäuser</a><a href="#karte">Karte</a><a href="#uni">Unikliniken</a><a href="#aerzte">Ärzte</a><a href="#grippe">Grippewelle</a><a href="#forschung">KI-Forschung</a><a href="#heute">Heute</a><a href="#anbieter">Für Praxen</a><a href="#mitmachen">Mitmachen</a></div>
+  </nav>
+  <div class="hwrap">
+    <canvas id="dna" aria-hidden="true"></canvas>
+    <div class="hero"><div>
+      <h1 id="h1">Krankenhäuser und Ärzte in Hamburg</h1>
+      <p id="heroP">17 Krankenhäuser mit zusammen 9.832 Betten, dazu Hausärzte und Fachärzte auf der Karte.</p>
+      <div class="acts"><a class="btn rot" href="#kliniken">Krankenhaus finden</a><a class="btn" href="#aerzte">Arzt finden</a><button class="btn" id="ruhe" type="button" aria-pressed="false">Bewegung anhalten</button></div>
+      <div class="stats"><div><b id="stK">984</b><span>Krankenhäuser mit Notaufnahme</span></div><div><b id="stU">45</b><span>Standorte von Unikliniken</span></div><div><b id="stG">12.590</b><span id="stGt">Grippefälle in einer Woche</span></div></div>
+    </div></div>
+  </div>
+</header>
+<div class="lands"><div class="row scroll" id="stadtBar" role="toolbar" aria-label="Stadt wählen"></div></div>
+<main>
+<style>
+.filter{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:22px}.filter input{flex:1 1 240px}.filter select{flex:1 1 170px}
+.grp{margin-top:28px}.grp:first-child{margin-top:0}.bhead{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:4px 16px;margin:0 0 12px}.bhead h3{font-size:24px}
+.rl{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,370px),1fr));gap:10px 20px;list-style:none;margin:0;padding:0}
+.r{all:unset;box-sizing:border-box;cursor:pointer;display:grid;grid-template-columns:58px minmax(0,1fr) auto;gap:12px;align-items:center;width:100%;height:100%;padding:12px 14px;border-radius:14px;background:var(--bg);border:1px solid var(--line)}
+.r:hover{border-color:var(--link)}.r:focus-visible{outline:3px solid var(--accent);outline-offset:2px}.r.uni{border-color:var(--accent)}
+.r .nr{text-align:center;font:700 21px/1 "Playfair Display",serif;color:var(--link)}.r .nr small{display:block;font:500 13px Inter,sans-serif;color:var(--muted);margin-top:3px}
+.r b{display:block;font:700 17px/1.25 "Playfair Display",serif;overflow-wrap:anywhere}.r span span{font-size:14px;color:var(--muted)}.r .go{font-size:13px;font-weight:600;color:var(--link)}.r .hw{display:block;color:var(--accent-t)!important;font-weight:600}
+.more{margin-top:14px}
+</style>
+<section class="band alt" id="kliniken"><div class="wrap">
+  <div class="head"><div><h2 id="rH">Krankenhäuser in Deutschland</h2><p class="muted">Sortiert nach Größe. Tippen Sie auf ein Haus für Abteilungen, Notfallstufe und Route.</p></div></div>
+  <div class="kats scroll" id="aBar" role="toolbar" aria-label="Art des Hauses wählen"></div>
+  <div class="filter"><input id="rq" type="search" placeholder="Name oder Ort suchen" aria-label="Krankenhäuser durchsuchen"><select id="rl" aria-label="Bundesland"></select><select id="ro" aria-label="Ort"></select><select id="rs" aria-label="Sortierung"><option value="g">Nach Größe</option><option value="o">Nach Ort, A bis Z</option><option value="l">Nach Bundesland</option></select></div>
+  <div id="rOut"><!--LISTE--><ul><li><b>Universitätsklinikum Hamburg-Eppendorf (UKE)</b>, Hamburg: 1731 Betten</li><li><b>Asklepios Klinikum Harburg</b>, Hamburg: 842 Betten</li><li><b>Schön Klinik Hamburg Eilbek</b>, Hamburg: 727 Betten</li><li><b>Albertinen Krankenhaus- Albertinen Haus</b>, Hamburg: 709 Betten</li><li><b>Asklepios Klinik Nord - Heidberg</b>, Hamburg: 692 Betten</li><li><b>Asklepios Klinik Barmbek</b>, Hamburg: 645 Betten</li><li><b>Asklepios Klinik Altona</b>, Hamburg: 611 Betten</li><li><b>Asklepios Klinik St. Georg</b>, Hamburg: 592 Betten</li><li><b>Kath. Marienkrankenhaus Hamburg</b>, Hamburg: 578 Betten</li><li><b>Asklepios Westklinikum</b>, Hamburg: 553 Betten</li><li><b>Asklepios Klinik Wandsbek</b>, Hamburg: 515 Betten</li><li><b>AGAPLESION DIAKONIEKLINIKUM HAMBURG</b>, Hamburg: 402 Betten</li><li><b>Bethesda Krankenhaus Bergedorf</b>, Hamburg: 357 Betten</li><li><b>Evangelisches Amalie Sieveking-Krankenhaus, Standort Hamburg Volksdorf</b>, Hamburg: 345 Betten</li><li><b>Helios Mariahilf Klinikum Hamburg</b>, Hamburg: 198 Betten</li><li><b>Wilhelmsburger Krankenhaus Groß-Sand</b>, Hamburg: 185 Betten</li><li><b>Bundeswehrkrankenhaus Hamburg</b>, Hamburg: 150 Betten</li></ul><!--/LISTE--></div>
+  <p class="note">Quelle: Krankenhausverzeichnis der Statistischen Ämter des Bundes und der Länder, © Statistisches Bundesamt (Destatis), 2026, Stand 31. Dezember 2025, in der aufbereiteten Fassung von <a href="https://github.com/bhav1212/if-it-closes">if-it-closes</a>. Enthalten sind Häuser mit Notfallstufe sowie Betten in Innerer Medizin und Chirurgie. Reine Fachkliniken, etwa für Augen oder Kinder, fehlen noch.</p>
+  <p class="note" id="stadtLinks"></p>
+</div></section>
+
+<link rel="stylesheet" href="vendor/leaflet.css">
+<style>
+.mbar{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}.dot{width:13px;height:13px;border-radius:50%;display:inline-block;border:2px solid #fff;box-shadow:0 0 0 1px #0004}
+.mbar .chip[aria-pressed=false]{opacity:.55}
+.mapwrap{position:relative;border-radius:14px;overflow:hidden;border:1px solid var(--line)}#map{height:min(74vh,640px);min-height:420px;background:#cfe3e6;isolation:isolate}
+.mst{position:absolute;left:10px;bottom:26px;z-index:900;max-width:80%;padding:7px 12px;border-radius:10px;background:#052a32e6;color:#fff;font-size:13.5px}.mst:empty{display:none}
+.leaflet-popup-content{font:14px/1.45 Inter,sans-serif;margin:12px 14px}.leaflet-popup-content b{font:700 17px/1.2 "Playfair Display",serif}.leaflet-popup-content button{all:unset;cursor:pointer;color:#07606e;font-weight:600;text-decoration:underline;padding:6px 0}
+.ort{background:none;border:0;box-shadow:none;font:600 13px Inter,sans-serif;color:#33555a}.ort::before{display:none}
+.near{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px;align-items:center}
+.um{display:grid;place-items:center}.um i{grid-area:1/1;width:18px;height:18px;border-radius:50%;background:#e8382c;border:2px solid #fff;box-shadow:0 1px 4px #0006}.um::before{content:"";grid-area:1/1;width:18px;height:18px;border-radius:50%;background:#e8382c;animation:puls 2.4s ease-out infinite}
+@keyframes puls{from{transform:scale(1);opacity:.65}to{transform:scale(3);opacity:0}}
+</style>
+<section class="band" id="karte"><div class="wrap">
+  <div class="head"><div><h2>Die Medizinkarte</h2><p class="muted">Alle Kliniken auf OpenStreetMap. Universitätskliniken leuchten rot, je größer ein Punkt, desto größer das Haus.</p></div><button class="btn" id="meBtn" type="button">Mein Standort</button></div>
+  <div class="mbar" id="mBar" role="toolbar" aria-label="Kartenebenen"></div>
+  <div class="mapwrap"><div id="map" role="region" aria-label="Karte der Krankenhäuser und Praxen"></div><div class="mst" id="mSt" role="status"></div></div>
+  <div class="near"><b>Im Kartenausschnitt suchen:</b><span id="nBar" style="display:contents"></span></div>
+  <p class="note">Kartendaten © OpenStreetMap-Mitwirkende (ODbL). Praxen, Apotheken und Defibrillatoren werden live geladen, sobald Sie nah genug an einem Ort sind.</p>
+</div></section>
+
+<style>
+.u{cursor:pointer;text-align:left;font:inherit;color:inherit;width:100%}.u h3{font-size:21px}.u:hover{border-color:var(--accent)}
+.bar{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 10px;font-size:14px}.bar i{grid-column:1/-1;height:7px;border-radius:9px;background:var(--brand-2);overflow:hidden}.bar i::after{content:"";display:block;height:100%;width:var(--w);border-radius:9px;background:var(--accent);transform-origin:left;animation:wachs 1s ease-out both}
+@keyframes wachs{from{transform:scaleX(0)}}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+</style>
+<section class="band alt" id="uni"><div class="wrap">
+  <div class="head"><div><h2>Universitätskliniken und ihre Stärken</h2><p class="muted">Wofür ein Haus ausgezeichnet ist: Weltrang im Fachgebiet, Zahl der ausgezeichneten Fachbereiche und das Siegel „Onkologisches Spitzenzentrum“.</p></div></div>
+  <div class="kats scroll" id="uBar" role="toolbar" aria-label="Fachgebiet wählen"></div>
+  <div class="grid" id="uGrid"></div><p class="more" id="uMehr"></p>
+  <p class="note">Gezeigt werden 30 Häuser, zu denen wir Auszeichnungen gefunden haben. Alle Unikliniken stehen oben in der Liste der Krankenhäuser. Weltrang: Newsweek und Statista, „World’s Best Specialized Hospitals 2027“, nach Berichten von t-online und Deutscher Gesellschaft für Endokrinologie. Nur Ränge, die wir dort gefunden haben, deshalb sind nicht alle Fächer vollständig. Ranglisten beruhen stark auf Umfragen unter Ärzten und messen nicht den Erfolg einer einzelnen Behandlung. Fachbereiche: Stern-Klinikranking 2026/27 nach praktischArzt. Spitzenzentren: Deutsche Krebshilfe, Stand August 2026.</p>
+</div></section>
+
+<style>
+.fach{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:10px;margin-bottom:22px}
+.f1{all:unset;box-sizing:border-box;cursor:pointer;padding:12px 14px;border-radius:14px;border:1px solid var(--line);background:var(--bg)}.f1 b{display:block;font:700 17px/1.25 "Playfair Display",serif}.f1 span{font-size:14px;color:var(--muted)}
+.f1[aria-pressed=true]{background:var(--brand);border-color:var(--brand);color:#fff}.f1[aria-pressed=true] span{color:#cfe6e8}.f1:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.az{display:grid;gap:4px;padding:12px 14px;border-radius:14px;border:1px solid var(--line);background:var(--bg);font-size:15px}.az b{font:700 17px/1.25 "Playfair Display",serif}
+</style>
+<section class="band" id="aerzte"><div class="wrap">
+  <div class="head"><div><h2>Hausärzte und Fachärzte finden</h2><p class="muted">Erst die Fachrichtung wählen, dann den Ort. Die Praxen erscheinen nach Postleitzahl geordnet und auf der Karte.</p></div></div>
+  <h3 style="margin-bottom:10px">Die erste Anlaufstelle</h3><div class="fach" id="fH"></div>
+  <h3 style="margin-bottom:10px">Fachärzte</h3><div class="fach" id="fF"></div>
+  <form class="filter" id="aForm" style="all:unset;display:flex;flex-wrap:wrap;gap:10px"><input id="aOrt" list="orte" placeholder="Ort, zum Beispiel Oldenburg" aria-label="Ort für die Arztsuche" style="flex:1 1 220px"><datalist id="orte"></datalist><button class="btn rot" type="submit">Praxen suchen</button><button class="btn" type="button" id="aKarte">Im Kartenausschnitt suchen</button></form>
+  <p role="status" id="aMsg" class="muted" style="margin:14px 0"></p><div id="aOut"></div>
+  <p class="note">Die Praxen stammen aus OpenStreetMap, das Freiwillige pflegen. Die Liste ist nicht vollständig und keine Empfehlung. Termine und alle Kassenärzte: <a href="https://www.116117.de/" target="_blank" rel="noopener">116117.de</a>.</p>
+</div></section>
+
+<style>
+.gr{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:clamp(20px,3vw,40px);align-items:start}@media(max-width:900px){.gr{grid-template-columns:minmax(0,1fr)}}
+.kpi{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:12px;margin-bottom:26px}.kpi div{padding:16px;border-radius:14px;background:#ffffff10}.kpi b{display:block;font:700 34px/1.1 "Playfair Display",serif;color:#ff9c94}.kpi span{font-size:14px;color:#d3e9e9}
+#kurve{display:block;width:100%;height:320px}#kurve text{font:13px Inter,sans-serif;fill:#d3e9e9}
+#kurve .l{fill:none;stroke-width:2;stroke:#7fb2b8;stroke-linejoin:round}#kurve .neu{stroke:#ff6a5f;stroke-width:4}
+#kurve .zieh{stroke-dasharray:1;stroke-dashoffset:1;animation:zieh 2.6s ease-out .2s forwards}@keyframes zieh{to{stroke-dashoffset:0}}
+@media(prefers-reduced-motion:reduce){#kurve .zieh{stroke-dashoffset:0}}
+#gKarte{display:block;width:100%;max-height:430px}#gKarte path{stroke:#063b45;stroke-width:1.4;transition:fill .45s}
+.play{display:flex;gap:12px;align-items:center;margin:10px 0}.play input{flex:1;padding:0;min-height:44px;accent-color:var(--accent);background:none;border:0}
+.leg{display:flex;height:12px;border-radius:9px;overflow:hidden}.leg i{flex:1}.legt{display:flex;justify-content:space-between;font-size:13px;color:#b3d0d2;margin-top:3px}
+.leute{display:grid;grid-template-columns:repeat(20,1fr);gap:5px;max-width:560px}.leute i{aspect-ratio:1;border-radius:50%;background:#3d7078}.leute i.k{background:#ff6a5f;animation:husten 1.8s ease-in-out infinite;animation-delay:var(--d)}@keyframes husten{50%{transform:scale(1.28)}}
+.alt5{display:grid;gap:9px;margin-top:12px}.alt5 div{display:grid;grid-template-columns:104px minmax(0,1fr) 66px;gap:10px;align-items:center;font-size:14px}.alt5 i{height:14px;border-radius:9px;background:#ff6a5f;width:var(--w)}.alt5 span:last-child{text-align:right}
+</style>
+<section class="band deep" id="grippe"><div class="wrap">
+  <div class="head"><div><h2 id="gH">Die Grippewelle läuft</h2><p class="muted" id="gP">Sie begann nach Angaben des Robert Koch-Instituts in der Woche ab dem 7. Dezember 2026.</p></div></div>
+  <div class="kpi" id="gKpi"></div>
+  <div class="gr">
+    <div><h3>Atemwegsinfekte: dieser Winter im Vergleich</h3><p class="muted small" style="margin:4px 0 8px">Neue Erkrankungen je 100.000 Einwohner und Woche, alle Erreger zusammen</p><svg id="kurve" role="img" aria-label="Verlauf der Atemwegserkrankungen in drei Wintern"></svg>
+      <h3 style="margin-top:26px" id="lH">Von 100 Menschen neu erkrankt</h3><p class="muted small" style="margin:4px 0 10px" id="lP"></p><div class="leute" id="leute" aria-hidden="true"></div>
+      <h3 style="margin-top:26px">Wen es am häufigsten trifft</h3><div class="alt5" id="alter"></div></div>
+    <div><h3>So breitet sich die Grippe aus</h3><p class="muted small" style="margin:4px 0 8px">Im Labor bestätigte Grippefälle je 100.000 Einwohner</p>
+      <svg id="gKarte" role="img" aria-label="Grippefälle nach Bundesland"></svg>
+      <div class="play"><button class="btn rot" id="gPlay" type="button">Abspielen</button><input type="range" id="gW" min="0" max="0" value="0" aria-label="Kalenderwoche"></div>
+      <p style="margin:0 0 10px" id="gWt" role="status"></p><div class="leg" id="gLeg"></div><div class="legt" id="gLegT"></div></div>
+  </div>
+  <p class="note">Daten: Robert Koch-Institut, GrippeWeb und Influenzafälle in Deutschland, CC BY 4.0, eigene Darstellung. Die jüngste Woche steigt durch Nachmeldungen meist noch etwas. Was jetzt schützt und wem die Impfung empfohlen wird, steht beim <a href="https://www.rki.de/" target="_blank" rel="noopener">Robert Koch-Institut</a>. Bei Atemnot, Brustschmerzen oder Verwirrtheit rufen Sie die 112.</p>
+</div></section>
+
+<style>
+.film{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px;margin-bottom:34px}.film figure{margin:0;border-radius:14px;overflow:hidden;background:#052a32;color:#eaf6f5}.film canvas{display:block;width:100%;aspect-ratio:4/3}.film figcaption{padding:14px 16px 18px;font-size:15px;color:#d3e9e9}.film h3{color:#fff;margin-bottom:5px}
+.welt{position:relative;margin-bottom:24px;border-radius:14px;overflow:hidden;background:#063b45}.welt svg{display:block;width:100%}.welt path{fill:#15606c}.welt .p{cursor:pointer}.welt .p circle{fill:#ff6a5f}.welt .p .w{animation:ring 2.6s ease-out infinite;transform-box:fill-box;transform-origin:center;opacity:.6}@keyframes ring{from{transform:scale(.6);opacity:.7}to{transform:scale(3.4);opacity:0}}
+.welt text{font:600 15px Inter,sans-serif;fill:#fff}@media(max-width:700px){.welt text{display:none}}
+</style>
+<section class="band" id="forschung"><div class="wrap">
+  <div class="head"><div><h2>Künstliche Intelligenz gegen Krebs und Keime</h2><p class="muted">Berichte aus Forschungseinrichtungen weltweit. Bei jedem steht, wie weit die Sache wirklich ist.</p></div></div>
+  <div class="film">
+    <figure><canvas id="cFalt" role="img" aria-label="Animation: Eine Eiweißkette faltet sich"></canvas><figcaption><h3>Ein Protein faltet sich</h3>Aus einer langen Kette wird eine feste Form. Erst die Form entscheidet, was das Eiweiß kann. KI sagt sie voraus und entwirft neue.</figcaption></figure>
+    <figure><canvas id="cKrebs" role="img" aria-label="Animation: Abwehrzellen greifen eine Krebszelle an"></canvas><figcaption><h3>Abwehrzellen gegen Krebs</h3>Maßgeschneiderte Eiweiße markieren die Krebszelle. Danach erkennen die Abwehrzellen ihr Ziel und greifen an.</figcaption></figure>
+    <figure><canvas id="cScan" role="img" aria-label="Animation: KI durchsucht eine Gewebeprobe"></canvas><figcaption><h3>KI liest eine Gewebeprobe</h3>Das Programm prüft Zelle für Zelle und zeigt auffällige Stellen. Die Diagnose stellt der Arzt.</figcaption></figure>
+  </div>
+  <div class="welt" id="welt"></div>
+  <div class="kats scroll" id="kBar" role="toolbar" aria-label="Thema wählen"></div>
+  <div class="grid" id="kGrid"></div>
+  <p class="note">Die drei Animationen sind vereinfacht. „Labor“ heißt: Es gibt noch keine Behandlung für Patienten. Ausgewählt und zusammengefasst am 31. Dezember 2026.</p>
+</div></section>
+
+<section class="band alt" id="heute"><div class="wrap">
+  <div class="head"><div><h2 id="nH">Neues aus der Medizin</h2><p class="muted">Überschrift, Quelle und Link. Den ganzen Artikel lesen Sie beim Original.</p></div></div>
+  <div class="kats scroll" id="nKat" role="toolbar" aria-label="Rubrik wählen"></div>
+  <div class="grid" id="nGrid"></div><p class="note" id="nNote"></p>
+</div></section>
+
+<style>.plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:16px}.plan{display:flex;flex-direction:column;gap:10px;padding:22px;border-radius:14px;background:var(--paper);border:1px solid var(--line)}.plan p{margin:0}.plan .btn{margin-top:auto;align-self:flex-start}.plan h3{font-size:22px}</style>
+<section class="band" id="anbieter"><div class="wrap">
+  <div class="head"><div><h2>Für Praxen, Kliniken und Forscher</h2><p class="muted">Werden Sie hier gefunden.</p></div></div>
+  <div class="plans">
+    <div class="plan"><h3>Praxis eintragen</h3><p class="muted">Name, Fachrichtung, Adresse und Sprechzeiten. Wir prüfen die Angaben und nehmen Ihre Praxis dann auf.</p><a class="btn" href="#mitmachen" data-art="Arztpraxis">Praxis melden</a></div>
+    <div class="plan"><h3>Klinik ergänzen</h3><p class="muted">Abteilungen, Schwerpunkte und Zertifikate Ihres Hauses, am besten mit einem Link zum Nachweis.</p><a class="btn" href="#mitmachen" data-art="Krankenhaus">Klinik melden</a></div>
+    <div class="plan"><h3>Forschung vorstellen</h3><p class="muted">Ihr Institut hat etwas Neues veröffentlicht? Schicken Sie uns den Link und zwei Sätze in einfacher Sprache.</p><a class="btn" href="#mitmachen" data-art="Forschungsbericht">Bericht senden</a></div>
+  </div>
+</div></section>
+
+<style>
+.join{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(20px,4vw,48px);align-items:start}@media(max-width:860px){.join{grid-template-columns:minmax(0,1fr)}}
+#form{display:grid;gap:14px;padding:clamp(18px,3vw,28px);border-radius:14px;background:var(--bg);border:1px solid var(--line)}label.f{display:grid;gap:6px;font-weight:600;font-size:15px}label.f :is(input,select,textarea){width:100%;font-weight:400}textarea{padding:12px 14px;min-height:130px;resize:vertical}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:14px}.ck{display:grid;grid-template-columns:22px minmax(0,1fr);gap:10px;font-size:14.5px}.ck input{width:20px;height:20px;min-height:0;accent-color:var(--brand)}#fMsg{margin:0;min-height:1.4em;font-size:15px}
+.join ul{padding-left:20px;display:grid;gap:8px}
+</style>
+<section class="band alt" id="mitmachen"><div class="wrap join">
+  <div><h2>Machen Sie mit</h2><p>Eine Praxis fehlt oder eine Angabe stimmt nicht mehr? Schreiben Sie uns.</p>
+  <ul><li>Füllen Sie das Formular aus und tippen Sie auf den Knopf.</li><li>Wir prüfen den Beitrag und stellen ihn dann auf die Seite.</li><li>Bitte schicken Sie keine Angaben zu Ihrer eigenen Gesundheit.</li></ul></div>
+  <form id="form" novalidate>
+    <div class="two"><label class="f">Worum geht es?<select id="fArt"><option>Arztpraxis</option><option>Krankenhaus</option><option>Forschungsbericht</option><option>Korrektur</option></select></label><label class="f">Titel oder Name<input id="fTitel" maxlength="140"></label></div>
+    <div class="two"><label class="f">Ort<input id="fOrt" maxlength="80"></label><label class="f">Link (freiwillig)<input id="fLink" type="url" placeholder="https://" maxlength="300"></label></div>
+    <label class="f">Beschreibung<textarea id="fText" maxlength="3000"></textarea></label>
+    <label class="f">Ihr Name<input id="fName" autocomplete="name" maxlength="80"></label>
+    <label class="ck"><input type="checkbox" id="fOk"><span>Die Angaben stimmen, und sie dürfen auf dieser Seite erscheinen.</span></label>
+    <div class="acts"><button class="btn rot" type="submit" id="fS" hidden>E-Mail vorbereiten</button><button class="btn" type="button" id="fC">Text kopieren</button></div><p id="fMsg" role="status"></p>
+  </form>
+</div></section>
+
+<style>.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:20px}.step{border-top:4px solid var(--accent);padding-top:14px}.step p{margin:6px 0 0;color:var(--muted)}</style>
+<section class="band" id="technik"><div class="wrap">
+  <div class="head"><h2>Woher die Angaben kommen</h2></div>
+  <div class="steps"><div class="step"><h3>Kliniken</h3><p>Aus dem amtlichen Krankenhausverzeichnis. Es erscheint einmal im Jahr.</p></div><div class="step"><h3>Grippewelle</h3><p>Direkt vom Robert Koch-Institut, jede Woche neu.</p></div><div class="step"><h3>Praxen</h3><p>Aus OpenStreetMap. Fehlt eine, kann sie dort jeder eintragen.</p></div><div class="step"><h3>Kein Arztersatz</h3><p>Diese Seite informiert. Sie stellt keine Diagnosen und ersetzt keine Beratung durch Ärzte oder Apotheker.</p></div></div>
+</div></section>
+</main>
+<style>
+dialog{width:min(760px,94vw);max-height:90vh;border:0;border-radius:14px;padding:0;background:var(--bg);color:var(--ink);box-shadow:0 30px 80px -20px #000a}dialog::backdrop{background:#052a32c0}
+.x{position:absolute;top:10px;right:10px;width:44px;height:44px;border-radius:50%;border:0;background:var(--paper);color:var(--ink);font-size:24px;cursor:pointer;z-index:2}
+.din{padding:24px;display:grid;gap:16px}.din h3{font-size:clamp(23px,5vw,31px);padding-right:44px;overflow-wrap:anywhere}.din h4{font-size:20px}.din p{margin:0}
+dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 18px;margin:0}dt{color:var(--muted)}dd{margin:0;overflow-wrap:anywhere}
+</style>
+<dialog id="dlg" aria-labelledby="dT"><button class="x" id="dX" aria-label="Schließen">×</button><div id="dIn"></div></dialog>
+<footer class="band"><div class="wrap">
+  <div><span class="dm">de-<b>med</b></span><br>Ärzte und Kliniken<br>Ein friesh-stack Projekt<br><a href="rechtliches.html#impressum">Impressum</a> · <a href="rechtliches.html#datenschutz">Datenschutz</a> · <a href="rechtliches.html#quellen">Quellen</a></div>
+  <nav aria-label="Schwester-Seiten"><a href="https://d-end.de">Eat and Drink</a><a href="https://db2r.de">Literarisches Trio</a><a href="https://ostseebnb.de">Ferien an der Ostsee</a><a href="https://myburano.com">Auch in Italien: Burano</a></nav>
+</div></footer>
+<script src="vendor/leaflet.js"></script>
+<script src="anim.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

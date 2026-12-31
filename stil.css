@@ -1,0 +1,43 @@
+/* IDEE: Medizin-Schwester von d-end.de: gleiche Bauform, eigene Farben Petrol, Nebelweiß und Koralle */
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0b1a1e);--paper:light-dark(#eef6f5,#10252a);--ink:light-dark(#0d2428,#e6f1f0);--muted:light-dark(#4d666a,#9fb8ba);
+--brand:#07505c;--brand-deep:light-dark(#063b45,#052a32);--brand-2:light-dark(#d5ebe9,#1a3b41);--link:light-dark(#07606e,#7fd6dd);--accent:#ff5a4f;--accent-t:light-dark(#c42a20,#ff8f86);--line:light-dark(#cfe0df,#24434a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+[hidden]{display:none!important}.nb{white-space:nowrap}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{font-family:"Playfair Display",Georgia,serif;line-height:1.12;text-wrap:balance;margin:0}
+h2{font-size:clamp(28px,4vw,40px)}h3{font-size:20px}
+a{color:inherit}.wrap{max-width:1240px;margin:0 auto}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}.alt{background:var(--paper)}.deep{background:var(--brand-deep);color:#eaf6f5}.deep .muted,.deep .note{color:#b3d0d2}
+.muted{color:var(--muted)}.small{font-size:14px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:44px;padding:0 18px;border-radius:14px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:600 15px Inter,sans-serif;text-decoration:none;cursor:pointer}
+.btn.rot{background:var(--accent);border-color:var(--accent);color:#2a0502}
+:is(.btn,.chip,.x,input,select,textarea,a,button,summary):focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.scroll{overflow-x:auto;scrollbar-width:thin}.scroll>*{flex:none}html{scroll-padding-top:76px;scroll-behavior:smooth}
+input,select,textarea{font:16px Inter,sans-serif;min-height:44px;padding:0 14px;border-radius:14px;border:1px solid var(--line);background:var(--bg);color:var(--ink);max-width:100%}
+.head{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:end;justify-content:space-between;margin-bottom:22px}.head p{margin:6px 0 0;max-width:42em}
+.acts{display:flex;flex-wrap:wrap;gap:10px}
+.chip{min-height:44px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:500 14px Inter,sans-serif;cursor:pointer;display:inline-flex;align-items:center;gap:7px;text-decoration:none}
+.chip[aria-pressed=true]{background:var(--brand);border-color:var(--brand);color:#fff}.chip small{opacity:.75}
+.kats{display:flex;gap:8px;margin-bottom:18px;padding-bottom:4px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:16px}
+.card{display:flex;flex-direction:column;gap:10px;padding:18px;border-radius:14px;background:var(--bg);border:1px solid var(--line);text-decoration:none;color:inherit}
+.card h3{font-size:19px;line-height:1.25}.card p{margin:0;font-size:15px}.card .src{margin-top:auto;font-size:14px;font-weight:600;color:var(--link)}
+.meta{display:flex;flex-wrap:wrap;gap:6px 10px;font-size:13px;color:var(--muted);align-items:center}
+.tag{padding:2px 9px;border-radius:999px;background:var(--brand-2);color:var(--ink);font-weight:600;font-size:13px}
+.note{font-size:13.5px;color:var(--muted);margin:14px 0 0;max-width:80em}
+.empty{padding:28px;border:1px dashed var(--line);border-radius:14px;text-align:center;color:var(--muted)}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+.ruhe *,.ruhe *::before,.ruhe *::after{animation-play-state:paused!important}
+.ruhe #kurve .zieh{animation:none!important;stroke-dashoffset:0}.ruhe .bar i::after{animation:none!important}
+.top{background:var(--brand-deep);color:#eaf6f5}
+.top .nav{background:#fff}.nav{display:flex;gap:4px 10px;align-items:center;flex-wrap:wrap;padding:10px max(5vw,16px)}
+.logo{font:700 27px/1 "Playfair Display",serif;margin-right:auto;text-decoration:none;display:flex;gap:10px;align-items:center;color:#0d2428}
+.logo svg{width:30px;height:30px}.dm b{color:#d8382d;font-weight:700}
+.logo small{display:block;font:600 14px/1.2 Inter,sans-serif;color:#0d2428;margin-top:5px}
+.nav .scroll{display:flex;gap:2px;scrollbar-width:none}.nav .scroll a{padding:11px;border-radius:10px;text-decoration:none;font-size:15px;color:#0d2428}.nav .scroll a:hover{background:#ffe7e4}
+@media(max-width:1100px){.nav .scroll{flex:1 1 100%;margin:0 -8px}}
+footer{background:var(--brand-deep);color:#b3d0d2;font-size:14px}footer .wrap{display:flex;flex-wrap:wrap;gap:18px 32px;justify-content:space-between}
+footer a{color:#fff}footer nav{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center}
+footer .dm{display:inline-block;background:#fff;color:#0d2428;font:700 22px/1 "Playfair Display",serif;padding:8px 12px 10px;border-radius:10px;margin-bottom:6px}
