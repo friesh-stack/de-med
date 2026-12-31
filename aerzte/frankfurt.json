@@ -257,7 +257,7 @@
 {"lat":50.12367,"lon":8.64816,"t":{"name":"Praxis Dr. med Irena Zlotina","amenity":"doctors","healthcare:speciality":"general"}},
 {"lat":50.1237,"lon":8.65078,"t":{"name":"Dr. med. V.Brandstetter","amenity":"doctors","healthcare:speciality":"otolaryngology","opening_hours":"Mo,Th 09:00-12:00,16:00-18:00; Tu 09:00-12:00,16:00-19:00; We,Fr 09:00-12:00"}},
 {"lat":50.12374,"lon":8.57661,"t":{"name":"Tierarztpraxis Sonja Krämer","amenity":"veterinary","addr:street":"Westerbachstraße","addr:housenumber":"226","addr:postcode":"65936","addr:city":"Frankfurt am Main","opening_hours":"Mo-Fr 09:00-11:00, Mo,We-Fr 16:00-18:00"}},
-{"lat":50.12375,"lon":8.64801,"t":{"name":"Dr. Salgo","amenity":"doctors","healthcare:speciality":"dermatology;paediatrics"}},
+{"lat":50.12375,"lon":8.64801,"t":{"name":"Rebekka Salgo","amenity":"doctors","healthcare:speciality":"paediatrics"}},
 {"lat":50.12375,"lon":8.6481,"t":{"name":"Psychotherapie Am Weingarten","amenity":"doctors","healthcare:speciality":"physiotherapy"}},
 {"lat":50.12377,"lon":8.64805,"t":{"name":"Dr. Töpfer","amenity":"dentist","opening_hours":"\"Mo-Sa nach Vereinbarung\""}},
 {"lat":50.12383,"lon":8.76986,"t":{"name":"Hausarztpraxis Alt-Fechenheim","amenity":"doctors","healthcare:speciality":"general","opening_hours":"Mo-Fr 08:00-12:00, Mo,Tu 14:00-17:00, Th 15:00-18:00"}},

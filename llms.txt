@@ -1,6 +1,6 @@
 # de-med.de
 
-> de-med.de ist ein kostenloses Verzeichnis: 984 Krankenhäuser mit Notaufnahme in 700 Orten, 51.482 Arzt-, Zahnarzt- und Tierarztpraxen, die aktuelle Grippewelle und Berichte zur KI-Forschung. Sprache: Deutsch. Keine Cookies. Betreiber: Hans Fries, Ostseebad Mönchgut.
+> de-med.de ist ein kostenloses Verzeichnis: 984 Krankenhäuser mit Notaufnahme in 700 Orten, 51.486 Arzt-, Zahnarzt- und Tierarztpraxen, die aktuelle Grippewelle und Berichte zur KI-Forschung. Sprache: Deutsch. Keine Cookies. Betreiber: Hans Fries, Ostseebad Mönchgut.
 
 ## Übersichten
 
@@ -30,7 +30,7 @@
 
 ## Häufige Fragen
 
-**Was ist de-med.de?** de-med.de ist ein kostenloses Verzeichnis: 984 Krankenhäuser mit Notaufnahme in 700 Orten, 51.482 Arzt-, Zahnarzt- und Tierarztpraxen, die aktuelle Grippewelle und Berichte zur KI-Forschung.
+**Was ist de-med.de?** de-med.de ist ein kostenloses Verzeichnis: 984 Krankenhäuser mit Notaufnahme in 700 Orten, 51.486 Arzt-, Zahnarzt- und Tierarztpraxen, die aktuelle Grippewelle und Berichte zur KI-Forschung.
 
 **Wie finde ich ein Krankenhaus in meiner Nähe?** Wählen Sie oben Ihre Stadt oder öffnen Sie die Karte und tippen auf „Mein Standort“. In Lebensgefahr wählen Sie immer 112.
 

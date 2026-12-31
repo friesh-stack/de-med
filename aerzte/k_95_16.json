@@ -13,7 +13,7 @@
 {"lat":47.60837,"lon":8.1721,"t":{"name":"MKG Hochrhein","amenity":"dentist","addr:street":"Hauptstraße","addr:housenumber":"25"}},
 {"lat":47.61535,"lon":8.24166,"t":{"name":"Juran","amenity":"doctors","healthcare:speciality":"orthopaedics"}},
 {"lat":47.61895,"lon":8.24082,"t":{"name":"Augenärzte Waldshut","amenity":"doctors","healthcare:speciality":"ophthalmology","addr:street":"Kupferschmidstraße","addr:housenumber":"34","addr:postcode":"79761","addr:city":"Waldshut-Tiengen","phone":"+49 7751 917500","website":"https://www.augenaerzte-wt.de/","opening_hours":"Mo-Fr 08:00-18:00; PH off"}},
-{"lat":47.62201,"lon":8.21355,"t":{"name":"Dr. Tobias Jüdt","amenity":"dentist","healthcare:speciality":"orthodontics;CMD","addr:street":"Rheinstraße","addr:housenumber":"1","addr:postcode":"79761","addr:city":"Waldshut-Tiengen"}},
+{"lat":47.62201,"lon":8.21355,"t":{"name":"Dr. Tobias Jüdt","amenity":"dentist","healthcare:speciality":"orthodontics;CMD","addr:street":"Rheinstraße","addr:housenumber":"1","addr:postcode":"79761","addr:city":"Waldshut-Tiengen","opening_hours":"\"Sprechstunden nach Vereinbarung\""}},
 {"lat":47.62282,"lon":8.21034,"t":{"name":"Zahnolinoo","amenity":"dentist","website":"https://www.zahnolinoo.com/"}},
 {"lat":47.62291,"lon":8.21056,"t":{"name":"Schönfeld","amenity":"dentist"}},
 {"lat":47.62343,"lon":8.21846,"t":{"name":"Dorow Clinic","amenity":"clinic","healthcare:speciality":"plastic_surgery","phone":"+49 7751 802970","website":"https://dorow-clinic.de/","opening_hours":"Mo-Th 07:30-20:00; Fr 07:30-17:30; Sa 07:30-14:30"}},
