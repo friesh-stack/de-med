@@ -256,5 +256,6 @@ $("#fC").onclick = e => { if (fGut()) kopiere(fText(), e.target); };
   $("#stK").textContent = K.length; $("#stU").textContent = K.filter(x => x.u).length; auswahlen(); waehleStadt(S.stadt, false); mBar();
   $("#stadtLinks").innerHTML = "Eigene Seiten: " + STAEDTE.map(s => `<a href="krankenhaeuser-${slug(s)}.html">${s}</a>`).join(" · ");
   const io = new IntersectionObserver(es => { if (es.some(e => e.isIntersecting)) { karteStart(); io.disconnect(); } }, { rootMargin: "400px" }); io.observe($("#karte"));
+  if (/^#[a-z]+$/.test(location.hash)) $(location.hash)?.scrollIntoView({ behavior: "instant" });
 })();
 }

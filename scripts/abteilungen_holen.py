@@ -5,6 +5,7 @@ B = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 QUELLE = "https://www.statistikportal.de/sites/default/files/2026-12/Krankenhausverzeichnis_31122025.xlsx"
 LAND = ["Schleswig-Holstein", "Hamburg", "Niedersachsen", "Bremen", "Nordrhein-Westfalen", "Hessen", "Rheinland-Pfalz", "Baden-Württemberg", "Bayern", "Saarland", "Berlin", "Brandenburg", "Mecklenburg-Vorpommern", "Sachsen", "Sachsen-Anhalt", "Thüringen"]
 FA = {"01": "Innere Medizin", "02": "Geriatrie", "03": "Kardiologie", "04": "Nephrologie", "05": "Hämatologie und Onkologie", "06": "Endokrinologie", "07": "Gastroenterologie", "08": "Pneumologie", "09": "Rheumatologie", "10": "Kinderheilkunde", "11": "Kinderkardiologie", "12": "Neonatologie", "13": "Kinderchirurgie", "14": "Lungenheilkunde", "15": "Allgemeine Chirurgie", "16": "Unfallchirurgie", "17": "Neurochirurgie", "18": "Gefäßchirurgie", "19": "Plastische Chirurgie", "20": "Thoraxchirurgie", "21": "Herzchirurgie", "22": "Urologie", "23": "Orthopädie", "24": "Frauenheilkunde und Geburtshilfe", "25": "Geburtshilfe", "26": "Hals-Nasen-Ohrenheilkunde", "27": "Augenheilkunde", "28": "Neurologie", "29": "Psychiatrie", "30": "Kinder- und Jugendpsychiatrie", "31": "Psychosomatik", "32": "Nuklearmedizin", "33": "Strahlenheilkunde", "34": "Dermatologie", "35": "Mund- und Kieferheilkunde", "36": "Intensivmedizin"}
+ORT = {"Freiburg": "Freiburg im Breisgau", "Koblenz am Rhein": "Koblenz", "Mainz am Rhein": "Mainz"}  # zwei Schreibweisen desselben Ortes
 def zahl(v):
     try: return int(float(v))
     except (TypeError, ValueError): return 0
@@ -25,7 +26,7 @@ def main():
     for w in zeilen:
         z = dict(zip(kopf, w))
         if not z.get("KH_Name") or not zahl(z.get("Stufe_Notfall")): continue
-        o = re.sub(r"\s*(\((?!Oder)|[,/]).*", "", z["Ort"]); orte.setdefault((LAND[int(z["Land"]) - 1], o), []).append((zahl(z["Betten"]), f'{z["KH_Name"]} {z.get("Standortname") or ""}'.lower(), abteilungen(z)))
+        o = re.sub(r"\s*(\((?!Oder)|[,/]).*", "", z["Ort"]); o = ORT.get(o, o); orte.setdefault((LAND[int(z["Land"]) - 1], o), []).append((zahl(z["Betten"]), f'{z["KH_Name"]} {z.get("Standortname") or ""}'.lower(), abteilungen(z)))
     p = f"{B}/kliniken.json"; d = json.load(open(p, encoding="utf-8")); n = 0
     for k in d["kliniken"]:
         c = orte.get((k["l"], k["o"]), []); gut = lambda x: difflib.SequenceMatcher(None, k["n"].lower(), x[1]).ratio()
