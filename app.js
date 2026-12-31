@@ -16,19 +16,19 @@ const slug = s => s.toLowerCase().replace(/ä/g, "ae").replace(/ö/g, "oe").repl
 const STUFE = { 3: ["Umfassende Notfallversorgung", "#07505c"], 2: ["Erweiterte Notfallversorgung", "#1f8a96"], 1: ["Basisnotfallversorgung", "#5fa8a0"] };
 const GR = [["Sehr große Häuser", 800, 1e9, "800 Betten und mehr"], ["Große Häuser", 500, 800, "500 bis 799 Betten"], ["Mittlere Häuser", 200, 500, "200 bis 499 Betten"], ["Kleine Häuser", 0, 200, "unter 200 Betten"]];
 let K = [], U = [], N = [], F = [], G = null, UMR = null;
-const S = { stadt: document.body.dataset.stadt || "", land: "", art: "", q: "", sort: "g", auf: {} };
+const S = { stadt: document.body.dataset.stadt || "", land: "", abt: "", art: "", q: "", sort: "g", auf: {} };
 let merkliste = lies("dm_merk", []); const id = k => k.n + "|" + k.o;
 
 /* Krankenhäuser */
 const ART = { "": () => true, u: k => k.u, 3: k => k.s === 3, 2: k => k.s === 2, 1: k => k.s === 1, m: k => merkliste.includes(id(k)) };
-const treffer = ohneArt => { const q = norm(S.q.trim()); return K.filter(k => (!S.stadt || k.o === S.stadt) && (!S.land || k.l === S.land) && (ohneArt || ART[S.art](k)) && (!q || norm(k.n + " " + k.o + " " + k.l).includes(q))); };
-const zeile = k => `<li><button class="r${k.u ? " uni" : ""}" type="button" data-r="${k.i}"><span class="nr">${zahl(k.b)}<small>Betten</small></span><span><b>${esc(k.n)}</b><span>${esc(k.o)} · ${STUFE[k.s][0]}</span>${k.u ? `<span class="hw">Universitätsklinik</span>` : ""}</span><span class="go">Details ›</span></button></li>`;
+const treffer = ohneArt => { const q = norm(S.q.trim()); return K.filter(k => (!S.stadt || k.o === S.stadt) && (!S.land || k.l === S.land) && (!S.abt || (k.a || []).some(x => x[0] === S.abt)) && (ohneArt || ART[S.art](k)) && (!q || norm(k.n + " " + k.o + " " + k.l).includes(q))); };
+const zeile = k => `<li><button class="r${k.u ? " uni" : ""}" type="button" data-r="${k.i}"><span class="nr">${zahl(k.b)}<small>Betten</small></span><span><b>${esc(k.n)}</b><span>${esc(k.o)} · ${S.abt ? zahl(k.a.find(x => x[0] === S.abt)[1]) + " Betten in dieser Abteilung" : STUFE[k.s][0]}</span>${k.u ? `<span class="hw">Universitätsklinik</span>` : ""}</span><span class="go">Details ›</span></button></li>`;
 function zeigeStadtBar() { $("#stadtBar").innerHTML = `<button class="chip" data-s="" aria-pressed="${!S.stadt}">Deutschland <small>${K.length}</small></button>` + STAEDTE.map(s => `<button class="chip" data-s="${s}" aria-pressed="${S.stadt === s}">${s} <small>${K.filter(k => k.o === s).length}</small></button>`).join(""); }
 function zeigeK() {
-  $("#rH").textContent = "Krankenhäuser in " + (S.stadt || S.land || "Deutschland");
+  $("#rH").textContent = (S.abt ? S.abt + ": " : "") + "Krankenhäuser in " + (S.stadt || S.land || "Deutschland");
   const basis = treffer(true), n = a => basis.filter(ART[a]).length;
   $("#aBar").innerHTML = [["", "Alle"], ["u", "Universitätskliniken"], ["3", "Umfassende Notfallversorgung"], ["2", "Erweiterte"], ["1", "Basis"], ["m", "♥ Merkliste"]].map(([a, t]) => `<button class="chip" data-a="${a}" aria-pressed="${S.art === a}">${t} <small>${n(a)}</small></button>`).join("");
-  const l = treffer(), eng = S.stadt || S.land || S.q || S.art; let g = [];
+  const l = treffer(), eng = S.stadt || S.land || S.q || S.art || S.abt; let g = [];
   if (S.sort === "g") g = GR.map(([t, a, b, u]) => [t, u, l.filter(k => k.b >= a && k.b < b)]);
   else { const f = S.sort === "o" ? "o" : "l", m = new Map(); [...l].sort((a, b) => a[f].localeCompare(b[f], "de") || b.b - a.b).forEach(k => m.set(k[f], [...(m.get(k[f]) || []), k])); g = [...m].map(([t, x]) => [t, zahl(x.reduce((s, k) => s + k.b, 0)) + " Betten zusammen", x]); }
   g = g.filter(x => x[2].length); const alleG = S.auf.gruppen ? g : g.slice(0, S.sort === "o" ? 12 : 16), max = S.sort === "o" ? 99 : eng ? 24 : 6;
@@ -37,6 +37,7 @@ function zeigeK() {
 }
 function auswahlen() {
   const ls = [...new Set(K.map(k => k.l))].sort((a, b) => a.localeCompare(b, "de")); $("#rl").innerHTML = `<option value="">Alle Bundesländer</option>` + ls.map(l => `<option>${l}</option>`).join(""); orteListe();
+  const as = [...new Set(K.flatMap(k => (k.a || []).map(x => x[0])))].sort((a, b) => a.localeCompare(b, "de")); $("#ra").hidden = !as.length; $("#ra").innerHTML = `<option value="">Alle Abteilungen</option>` + as.map(a => `<option>${esc(a)}</option>`).join("");
   $("#orte").innerHTML = [...new Set(K.map(k => k.o))].sort((a, b) => a.localeCompare(b, "de")).map(o => `<option value="${esc(o)}">`).join("");
 }
 function orteListe() { const os = [...new Set(K.filter(k => !S.land || k.l === S.land).map(k => k.o))].sort((a, b) => a.localeCompare(b, "de")); $("#ro").innerHTML = `<option value="">Alle Orte</option>` + os.map(o => `<option>${esc(o)}</option>`).join(""); $("#ro").value = S.stadt; }
@@ -226,7 +227,7 @@ document.addEventListener("click", ev => {
 });
 document.addEventListener("keydown", e => { if (e.key === "Enter" && e.target.dataset?.w) e.target.dispatchEvent(new MouseEvent("click", { bubbles: true })); });
 $("#dX").onclick = () => dlg.close(); dlg.addEventListener("click", e => { if (e.target === dlg) dlg.close(); });
-$("#rq").oninput = e => { S.q = e.target.value; zeigeK(); }; $("#rs").onchange = e => { S.sort = e.target.value; S.auf = {}; zeigeK(); }; $("#ro").onchange = e => waehleStadt(e.target.value);
+$("#rq").oninput = e => { S.q = e.target.value; zeigeK(); }; $("#ra").onchange = e => { S.abt = e.target.value; S.auf = {}; zeigeK(); }; $("#rs").onchange = e => { S.sort = e.target.value; S.auf = {}; zeigeK(); }; $("#ro").onchange = e => waehleStadt(e.target.value);
 $("#rl").onchange = e => { S.land = e.target.value; const k = K.find(x => x.o === S.stadt); if (S.stadt && S.land && k?.l !== S.land) S.stadt = ""; waehleStadt(S.stadt); };
 $("#aForm").onsubmit = e => { e.preventDefault(); sucheArzt(false); }; $("#aKarte").onclick = () => sucheArzt(true);
 $("#gPlay").onclick = () => gUhr ? gStop() : G && gStart(); $("#gW").oninput = e => { gStop(); woche(+e.target.value); };

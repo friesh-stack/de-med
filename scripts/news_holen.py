@@ -6,13 +6,14 @@ from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 B = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 STAEDTE = ["Berlin", "Hamburg", "München", "Köln", "Frankfurt", "Essen", "Hannover", "Stuttgart", "Düsseldorf", "Leipzig", "Nürnberg", "Dresden", "Bremen", "Heidelberg", "Oldenburg"]
-PASST = re.compile(r"klinik|krankenh|\bärzt|\barzt|praxis|medizin|patient|krebs|tumor|protein|therapie|impf|grippe|influenza|virus|\brki\b|charité|dkfz|forsch|studie|wirkstoff|medikament|gesundheit|diagnos|operation|herz|zell", re.I)
+PASST = re.compile(r"klinik|krankenh|\bärzt|\barzt|praxis|medizin|patient|krebs|tumor|protein|therapie|impf|grippe|influenza|virus|\brki\b|charité|dkfz|wirkstoff|medikament|gesundheit|diagnos|operation|herz|zell", re.I)
 # Straftaten, Unfälle, Werbung und Heilsversprechen bleiben draußen
-NICHT = re.compile(r"messer|attacke|mord|getötet|tödlich|missbrauch|vergewalt|razzia|überfall|festgenommen|staatsanwalt|unfall|verletzt|suizid|tierarzt|tierklinik|horoskop|aktie|börse|kurs(ziel|sprung)|wunder(mittel|pille)|abnehm|gewinnspiel|anzeige:", re.I)
+NICHT = re.compile(r"messer|attacke|mord|getötet|tödlich|missbrauch|vergewalt|razzia|überfall|festgenommen|staatsanwalt|unfall|verletzt|suizid|tierarzt|tierklinik|horoskop|böller|silvester|feuerwerk|\bbrand(?!enburg)|baugebiet|versteiger|gedicht|tankgut|surfer|aktie|börse|kurs(ziel|sprung)|wunder(mittel|pille)|abnehm|gewinnspiel|anzeige:", re.I)
 def ort_von(t, q):
+    t, q = (x.replace("Frankfurt (Oder)", "").replace("Frankfurter Allgemeine", "") for x in (t, q))
     return next((o for text in (t, q) for o in STAEDTE if re.search(r"\b" + o, text)), "")
 def passt(t, q):
-    return bool(PASST.search(t)) and not NICHT.search(t)
+    return q not in ("Vietnam.vn", "KarloBag.eu") and bool(PASST.search(t)) and not NICHT.search(t)
 def parse(xml, grenze):
     out = []
     for i in ET.fromstring(xml).findall(".//item"):
