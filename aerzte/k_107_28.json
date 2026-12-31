@@ -1,12 +1,16 @@
 {"praxen":[
 {"lat":53.5765,"lon":14.06114,"t":{"name":"Truppenarzt","amenity":"doctors","healthcare:speciality":"general"}},
+{"lat":53.63027,"lon":14.02572,"t":{"name":"Tierarztpraxis Denise Kutsch","amenity":"veterinary","addr:street":"Ukranenstraße","addr:housenumber":"2","addr:postcode":"17358","addr:city":"Torgelow"}},
 {"lat":53.67915,"lon":14.07678,"t":{"name":"Fleischer","amenity":"dentist","addr:street":"Lindenstraße","addr:housenumber":"5","addr:postcode":"17367","addr:city":"Eggesin","opening_hours":"Mo-Fr 08:00-12:00; Tu 14:00-18:00"}},
+{"lat":53.87226,"lon":14.10756,"t":{"name":"Dr. med. vet. Monika Wenzel Detlef Wenzel","amenity":"veterinary","addr:street":"Haffbergstraße","addr:housenumber":"14","addr:postcode":"17419","addr:city":"Dargen"}},
 {"lat":53.93501,"lon":14.19537,"t":{"name":"Praxis Zschüttig","amenity":"dentist"}},
 {"lat":53.94459,"lon":14.18195,"t":{"name":"Dr. Jörg Krohn","amenity":"dentist","addr:street":"Saarstraße","addr:housenumber":"5","addr:postcode":"17419","addr:city":"Heringsdorf","contact:phone":"+49 38378 2630","contact:website":"https://www.zahnarzt-krohn.de/","opening_hours":"Mo,Tu,Th 08:00-12:00,14:00-18:00; We,Fr 08:00-13:00; PH off"}},
 {"lat":53.94462,"lon":14.1819,"t":{"name":"Nils Krohn","amenity":"doctors","healthcare:speciality":"general","addr:street":"Saarstraße","addr:housenumber":"5","addr:postcode":"17419","addr:city":"Heringsdorf","contact:phone":"+49 38378 301 56","opening_hours":"Mo 08:00-12:00,15:00-18:00; Tu 08:00-12:00,15:00-18:00; We 08:00-12:00; Th 08:00-12:00,15:00-18:00; Fr 08:00-12:00; PH off"}},
+{"lat":53.94737,"lon":14.17704,"t":{"name":"Dipl.-Vet.-Med. Angela Huhn","amenity":"veterinary","addr:street":"Delbrückstraße","addr:housenumber":"36","addr:postcode":"17424","addr:city":"Heringsdorf","opening_hours":"Mo,Tu,Th 10:00-12:00,16:00-18:00; We,Fr 10:00-12:00; PH off"}},
 {"lat":53.95087,"lon":14.16633,"t":{"name":"Dr Günther","amenity":"doctors","healthcare:speciality":"ophthalmology"}},
 {"lat":53.95225,"lon":14.1681,"t":{"name":"Zahnarztpraxis Susanne Radke","amenity":"dentist"}},
 {"lat":53.95232,"lon":14.16826,"t":{"name":"Zahnarztpraxis Anne Rahn","amenity":"dentist","opening_hours":"Mo 08:00-12:00,14:00-18:00; Tu,Fr 08:00-13:00; We,Th 08:00-12:00,13:00-16:00"}},
+{"lat":53.95437,"lon":14.16427,"t":{"name":"Tierärztliche Praxis Dr. Muschkowitz","amenity":"veterinary","addr:street":"Seestraße","addr:housenumber":"17","addr:postcode":"17424","addr:city":"Heringsdorf","contact:phone":"+49 38378 333 23","contact:website":"http://www.tierarzt-usedom.net/","opening_hours":"Mo-Fr 10:00-13:00,16:00-18:00; Tu off"}},
 {"lat":53.97006,"lon":14.14147,"t":{"name":"Sebastian Proll","amenity":"dentist","addr:street":"Seestraße","addr:housenumber":"12","opening_hours":"Mo-Tu,Th 08:30-12:00,14:00-17:30; We 08:30-12:00; Fr \"nach Vereinbarung\"; Sa-Su,PH off"}},
 {"lat":53.97171,"lon":14.14493,"t":{"name":"Zahnarztpraxis Karsten Lüder","amenity":"dentist","addr:street":"Bergstraße","addr:housenumber":"6","addr:postcode":"17429","addr:city":"Heringsdorf","contact:phone":"+49 38378 294 85","opening_hours":"Mo 08:00-12:00,13:00-17:00; Tu 08:00-12:00,13:00-18:00; We 08:00-12:00; Th 08:00-12:00,13:00-17:00; Fr 08:00-12:00; PH closed"}}
 ]}

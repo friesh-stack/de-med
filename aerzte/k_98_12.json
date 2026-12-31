@@ -1,3 +1,4 @@
 {"praxen":[
-{"lat":49.47205,"lon":6.38433,"t":{"name":"A. Alhamad","amenity":"dentist","opening_hours":"\"Termine nach Vereinbarung\""}}
+{"lat":49.47205,"lon":6.38433,"t":{"name":"A. Alhamad","amenity":"dentist","opening_hours":"\"Termine nach Vereinbarung\""}},
+{"lat":49.48276,"lon":6.39945,"t":{"name":"Gusarov","amenity":"veterinary"}}
 ]}

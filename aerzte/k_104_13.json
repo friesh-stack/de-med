@@ -1,4 +1,5 @@
 {"praxen":[
+{"lat":52.49247,"lon":6.88014,"t":{"name":"Tierarztpraxis Bartelt","amenity":"veterinary","addr:street":"Linnenbachweg","addr:housenumber":"6","addr:postcode":"49843","addr:city":"Uelsen","phone":"+49 5942 989455","contact:phone":"+49 5942 988827","website":"https://tierarztpraxis-bartelt.de/"}},
 {"lat":52.49754,"lon":6.9638,"t":{"name":"Dr. Dirk Schlieper","amenity":"dentist","addr:street":"Hauptstraße","addr:housenumber":"21","addr:postcode":"49828","addr:city":"Neuenhaus","opening_hours":"Mo-Tu 08:30-12:00,14:30-18:00; We 08:00-14:00; Th 08:30-12:00,14:30-18:00; Fr 08:00-14:00"}},
 {"lat":52.02843,"lon":6.82332,"t":{"name":"drs. Alink und Kollegen","amenity":"dentist","healthcare:speciality":"orthodontics","addr:street":"Stadtlohner Straße","addr:housenumber":"8","addr:postcode":"48691","addr:city":"Vreden"}},
 {"lat":52.02844,"lon":6.82311,"t":{"name":"Dr. Sabine Küpers","amenity":"dentist","addr:street":"Stadtlohner Straße","addr:housenumber":"8","addr:postcode":"48691","addr:city":"Vreden","website":"https://www.vredens.de/"}},
@@ -6,7 +7,12 @@
 {"lat":52.03562,"lon":6.82388,"t":{"name":"Kemper","amenity":"dentist","addr:housenumber":"4","addr:postcode":"48691","addr:city":"Vreden","website":"https://www.zahnarzt-kemper.net/"}},
 {"lat":52.03639,"lon":6.82725,"t":{"name":"Waskönig & Partner","amenity":"dentist","addr:street":"Twicklerstraße","addr:housenumber":"24","addr:postcode":"48691","addr:city":"Vreden","website":"https://www.praxis-waskoenig.de/"}},
 {"lat":52.03739,"lon":6.82539,"t":{"name":"Dr. Carsten Kovermann, Dr. Johanna Lupfer und Dr. Daniel Leifkes","amenity":"dentist","website":"http://www.drkovermann.de/"}},
+{"lat":52.06209,"lon":6.97261,"t":{"name":"Uesbeck, praktischer Tierarzt","amenity":"veterinary"}},
 {"lat":52.07112,"lon":6.97435,"t":{"name":"Dr. med. Grütter","amenity":"doctors","healthcare:speciality":"abortion","addr:street":"Ludgerusweg","addr:housenumber":"3","addr:postcode":"48683","addr:city":"Ahaus","phone":"+49 2561 961663"}},
 {"lat":52.07254,"lon":6.91663,"t":{"name":"Gemeinschaftspraxis Dr. Philips und Dr. Krämer","amenity":"dentist","phone":"+49 2561 81136","website":"https://www.philips-kraemer.de/","opening_hours":"Mo 07:00-12:00,13:00-20:00; Tu-Th 08:00-12:00; Tu 14:00-20:00; We 14:00-18:00; Th 14:00-19:00; Fr 07:00-12:00,13:00-17:00"}},
-{"lat":52.07509,"lon":6.91777,"t":{"name":"Dr. med. Barbara Tielkes","amenity":"doctors","healthcare:speciality":"general","addr:street":"Burgstraße","addr:housenumber":"9","addr:postcode":"48683","addr:city":"Ahaus","phone":"+49 2561 987333","opening_hours":"Mo-Th 08:30-12:00, Mo 14:00-16:00; Tu 15:30-18:30; Th 15:30-18:30; Fr 08:30-14:00"}}
+{"lat":52.07509,"lon":6.91777,"t":{"name":"Dr. med. Barbara Tielkes","amenity":"doctors","healthcare:speciality":"general","addr:street":"Burgstraße","addr:housenumber":"9","addr:postcode":"48683","addr:city":"Ahaus","phone":"+49 2561 987333","opening_hours":"Mo-Th 08:30-12:00, Mo 14:00-16:00; Tu 15:30-18:30; Th 15:30-18:30; Fr 08:30-14:00"}},
+{"lat":52.09194,"lon":6.96929,"t":{"name":"Dr. Maneke","amenity":"veterinary"}},
+{"lat":52.13052,"lon":6.9155,"t":{"name":"Dr. med. vet. Bernhard Woltering","amenity":"veterinary","addr:street":"Aastraße","addr:housenumber":"5","addr:postcode":"48683","addr:city":"Ahaus","opening_hours":"Mo-Fr 08:00-12:00,14:00-18:00; We 08:00-12:00; Sa 09:00-12:00"}},
+{"lat":52.13244,"lon":6.91456,"t":{"name":"Tierärztin Dr. Menzler","amenity":"veterinary","addr:street":"Bocholder Esch","addr:housenumber":"19","addr:postcode":"48683","addr:city":"Ahaus"}},
+{"lat":52.134,"lon":6.91588,"t":{"name":"Tierärztin Dr. Stefan","amenity":"veterinary","addr:street":"Enscheder Straße","addr:housenumber":"35","addr:postcode":"48683","addr:city":"Ahaus","website":"https://www.gisela-stefan.de/"}}
 ]}

@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-31T14:30:13.538910+00:00",
+ "aktualisiert": "2026-12-31T14:36:20.346410+00:00",
  "meldungen": [
   {
    "titel": "Neue Empfehlungen zu Hodenkrebs: Schonendere Therapien rücken in den Fokus",
@@ -146,14 +146,6 @@
    "k": "Kliniken"
   },
   {
-   "titel": "Hybridpraxis und Neubau: Wie ein Eifelort seine medizinische Versorgung sichert",
-   "quelle": "SWR",
-   "datum": "2026-12-29T23:00:00+00:00",
-   "o": "",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVkYxTVNQRDVMcXN6cGlYbnVuSGcyNUVyVVh6Wm5IQkcwVW1Oc2ItYmRvZW0xcjBmWWd2ODlnU1hXNENnVVIyVU13c3dhSTNUaE1zRHpWc0hTTVloal9qUGpaajI4MUxpbEh6M24xNmg4bGtmRk9veVVwODB6dERmSFNlMkttWFhTVGZDZ0N2N21pNmQ5UjlTb0RyRkhJREVOUVFWanFsR1Jpc1lRV3RWSmJlTWlCZDg?oc=5",
-   "k": "Ärzte"
-  },
-  {
    "titel": "Neues Hausarzt-Modell ab Januar: Warum eine Ärztin sagt: \"Das kriegen wir hin!\"",
    "quelle": "SWR",
    "datum": "2026-12-29T23:00:00+00:00",
@@ -192,6 +184,14 @@
    "o": "Hamburg",
    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMXVjcHNtWkRZbGNURThiWExoTnlybmw3RF9feUlTSVNWYUxUZXlzaFRtUnJVUTNrdDVYdEpYRnZiSU5UcHAwWnRDeHNoTjJCdjNQTXZXd0Ftc1d6UzVxSmdMRFhEN0Vocmtwa0lDMzN5VWtPbkc2RmNpbnNucFFHZTJ0YUstcmdacGs1cnNRVmE1a0l3YlprSWc3T3BVbjRmOFcyTno1eTFHZVl1NUdhRWpZNkIwQWtEa1pWdWV5Qi1pVTkzXzBSdg?oc=5",
    "k": "Grippe"
+  },
+  {
+   "titel": "Gesundheitsreform: Schwerpunkte für Kliniken festgelegt - Erste Klagen",
+   "quelle": "Neue Presse Coburg",
+   "datum": "2026-12-29T09:00:33+00:00",
+   "o": "",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNR2o1SngxVHY2RUNUY2VtaU5yZmQyYjd2M1FhdXBpNEhwTXYtbkFYLUdkWlVmbk9FLU5RR0Juc0xxbUNFMm9MSTVoVzVGYUszVjFrc0NYRjRiR0NsVkpKbXRmdmRjQWZlSHU0Z0x1ckNYRlpPdnl2LW96SWlyUjZZRENfVXRKVExwdjZ2azl1OGdsRjNWdWM4TW92SEc0V0l2S0cxaF9nRHpNX3V4eEtJZEhHd1A1SXkycnJ2RHZuMy1wRGdVMFR2MTF0VU5UempBeV9JWEZpcTNUUQ?oc=5",
+   "k": "Kliniken"
   },
   {
    "titel": "Hilft Ingwer gegen Krebs?",
@@ -306,6 +306,14 @@
    "k": "Ärzte"
   },
   {
+   "titel": "Von Telemedizin bis Terminal: Buxtehuder Apotheker will Versorgungslücken schließen",
+   "quelle": "Kreiszeitung Wochenblatt",
+   "datum": "2026-12-28T03:00:13+00:00",
+   "o": "",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUXNLYk9DMmN3ekI2X3R1UUdPY2hrMkRfRVFnWUZBVk9JZTk3TDJITlpxdFVzalVLSWpLSmtabzlVaW9DTXE2aktpVEtockJIVUlwZ2lqbUdfTEJEU3p2VGhKTDR5aVVlSHFQYTIwUl9Va1FvUlBVdUtGYUwwei02ODIwa1lUQURibXRuT0dOam5pSnhZZEg1ZEYyVmJIVnptc0RIczg0ZUZCd2tKY2lyVkRTcFg5ZjdBVms3Q1VUMlNELVBC?oc=5",
+   "k": "Ärzte"
+  },
+  {
    "titel": "Weltklasse-Kinderneurochirurg muss Schön-Klinik Vogtareuth verlassen – „So etwas noch nie erlebt“",
    "quelle": "Rosenheim24",
    "datum": "2026-12-27T16:30:00+00:00",
@@ -327,6 +335,14 @@
    "datum": "2026-12-27T00:05:12+00:00",
    "o": "",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUWVxZHV5NXBJTkFrdkxTVGJ1N0t5c0VWSmthQm5wRUtkcC1hcVFkSkE2ZFVmS3Jua1FGWnE3ZEFIcF8tUnhfdWJZUVU0dVpzZXRBZ0w0VE5BRWVJOG82Z3lHQ2cxWDNKZmlBQTdRS3ZCQWx3cDhfVVZUdXlZSktKX21Ybjk4a0Vkc0ZyY1dXS0ZwbWxuMHNCdXV5Y2VGQzdZOFYycmphX2h2UzlUQm0yQzAtbWdBUQ?oc=5",
+   "k": "Forschung"
+  },
+  {
+   "titel": "MIT-Präsident unter Verdacht wissenschaftlicher Fälschung – Soll KI alle weltweiten Krebsforschungsarbeiten vollständig durchprüfen?",
+   "quelle": "36Kr",
+   "datum": "2026-12-26T19:10:00+00:00",
+   "o": "",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE45ZlhSTFJWdkp1ZDJrZjN6QVBkUFI5Q2JkWWRWc05QSTMtcGQzYTFXWWNNbG9nYXVDaVpzVkVranZOTElXYXNzNEl4Yl93alFheWo0?oc=5",
    "k": "Forschung"
   }
  ]

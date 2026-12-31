@@ -1,7 +1,10 @@
 {"praxen":[
 {"lat":53.05349,"lon":12.29186,"t":{"name":"Dr. Evelyn Jannasch","amenity":"doctors","healthcare:speciality":"depth","website":"http://jannasch.com"}},
+{"lat":53.14864,"lon":12.18494,"t":{"name":"Tierarztpraxis","amenity":"veterinary"}},
+{"lat":53.31488,"lon":12.24156,"t":{"name":"Tierärztliche Gemeinschaftspraxis Dr. Antje und Anjum Khan","amenity":"veterinary","opening_hours":"Mo-Sa 10:00-11:00, Mo-Fr 17:00-18:00"}},
 {"lat":53.35317,"lon":12.358,"t":{"name":"Praxis Ingolf Müller Facharzt für Allgemeinmedizin","amenity":"doctors","healthcare:speciality":"general","addr:street":"Freyensteiner Chaussee","addr:housenumber":"28","addr:postcode":"17209","addr:city":"Altenhof"}},
 {"lat":53.44658,"lon":12.28287,"t":{"name":"Dr. med. Jan Wilde","amenity":"doctors","healthcare:speciality":"general;ultraschalldiagnostik"}},
+{"lat":53.45384,"lon":12.2688,"t":{"name":"Dr. med. vet. Märker","amenity":"veterinary","addr:street":"Ziegeleiweg","addr:housenumber":"1","addr:postcode":"19395","addr:city":"Plau am See","website":"https://www.tierdoktors.de/"}},
 {"lat":53.45697,"lon":12.04472,"t":{"name":"Rudolf Retzlaff","amenity":"doctors","healthcare:speciality":"general","contact:phone":"+49 38731 22950"}},
 {"lat":53.45891,"lon":12.26148,"t":{"name":"Dental Manufaktur Prüßner","amenity":"dentist","opening_hours":"Mo-Fr 07:30-12:30,13:30-17:00"}},
 {"lat":53.45927,"lon":12.03699,"t":{"name":"Dr. Herling","amenity":"doctors","healthcare:speciality":"internal","contact:phone":"+49 38731 22774","opening_hours":"Mo,Tu,Th 07:30-11:30,15:00-17:00; We,Fr 07:30-11:30; Sa,Su,PH off"}},
@@ -16,5 +19,6 @@
 {"lat":53.46601,"lon":12.04011,"t":{"name":"Jens Küchler","amenity":"doctors","healthcare:speciality":"internal","contact:phone":"+49 38731 23325"}},
 {"lat":53.46607,"lon":12.03987,"t":{"name":"Olaf Mews","amenity":"dentist","contact:phone":"+4938731 23361","opening_hours":"Mo 08:00-12:00,13:00-16:00, Tu 08:00-12:00,13:00-17:00; Th 08:00-12:00,13:00-17:00; Fr 08:00-12:00; Sa,Su,PH off"}},
 {"lat":53.4661,"lon":12.03957,"t":{"name":"HNO Kirsten Schöler","amenity":"doctors","healthcare:speciality":"otolaryngology","contact:phone":"+49 38731 564445","contact:website":"https://hnopraxis-schoeler.de/"}},
-{"lat":53.47443,"lon":12.42072,"t":{"name":"Jacqueline Thamm","amenity":"doctors","healthcare:speciality":"gynaecology","addr:street":"Clara-Zetkin-Ring","addr:housenumber":"24","addr:postcode":"17213","addr:city":"Malchow"}}
+{"lat":53.47443,"lon":12.42072,"t":{"name":"Jacqueline Thamm","amenity":"doctors","healthcare:speciality":"gynaecology","addr:street":"Clara-Zetkin-Ring","addr:housenumber":"24","addr:postcode":"17213","addr:city":"Malchow"}},
+{"lat":53.47803,"lon":12.42589,"t":{"name":"Nietz","amenity":"veterinary","website":"https://www.müritz-tierklinik.de/"}}
 ]}

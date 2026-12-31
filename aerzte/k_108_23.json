@@ -1,7 +1,9 @@
 {"praxen":[
 {"lat":54.03051,"lon":11.67639,"t":{"name":"Zahnarztpraxis","amenity":"dentist","addr:street":"Keneser Straße","addr:housenumber":"30","addr:postcode":"18233","addr:city":"Neubukow","contact:phone":"+49 38 294 78 571","opening_hours":"Mo, Tu, Th, Fr 07:00-11:30, 14:30-18:00; We 07:00-11:30; \"und nach Vereinbarung\""}},
+{"lat":54.05303,"lon":11.8904,"t":{"name":"Tierarztpraxis Schoppmeyer","amenity":"veterinary","addr:street":"Fulgenweg","addr:housenumber":"27","addr:postcode":"18211","addr:city":"Retschow"}},
 {"lat":54.07165,"lon":11.79175,"t":{"name":"Dr. Torsten Banhardt","amenity":"dentist","addr:street":"Wismarsche Straße","addr:housenumber":"4","addr:postcode":"18236","addr:city":"Kröpelin"}},
 {"lat":54.07902,"lon":11.97533,"t":{"name":"Zahnarztpraxis Steinfeldt","amenity":"dentist","addr:street":"Doberaner Straße","addr:housenumber":"29a","addr:postcode":"18209","addr:city":"Bartenshagen-Parkentin"}},
+{"lat":54.09576,"lon":11.91211,"t":{"name":"Dr. A. Schubert-Schoppmeyer","amenity":"veterinary","addr:street":"Clara-Zetkin-Straße","addr:housenumber":"22b","addr:postcode":"18209","addr:city":"Bad Doberan","phone":"+49 38203 733117","opening_hours":"Mo 10:00-12:00, 14:00-16:00; Tu, Th 10:00-12:00; We, Fr 14:00-16:00"}},
 {"lat":54.10206,"lon":11.91906,"t":{"name":"Dr. Frauke Maeß","amenity":"dentist","opening_hours":"Mo 08:00-11:00,15:00-17:30; Tu,Fr 08:00-11:00; We 08:00-11:00,15:00-17:00; Th 08:00-13:30"}},
 {"lat":54.10584,"lon":11.90117,"t":{"name":"Gemeinschaftspraxis Sellschopp/Berg","amenity":"dentist","opening_hours":"Mo 09:00-18:00; Tu 10:30-18:00; We-Fr 08:00-13:00"}},
 {"lat":54.10735,"lon":11.61844,"t":{"name":"Dipl.-Med. Wahls","amenity":"doctors","healthcare:speciality":"general","addr:street":"Am Parkplatz","addr:housenumber":"6","addr:postcode":"18230","addr:city":"Rerik","phone":"+49 38296 78509","opening_hours":"Mo-Fr 08:00-12:00, Mo,Tu 16:00-18:00, Th 17:00-19:00"}},
@@ -15,6 +17,7 @@
 {"lat":54.11293,"lon":11.90019,"t":{"name":"Dr. med. Klüter","amenity":"doctors","healthcare:speciality":"internal","addr:street":"Dammchaussee","addr:housenumber":"32","addr:postcode":"18209","addr:city":"Bad Doberan","opening_hours":"Mo 07:45-12:00,15:00-16:30; Tu 07:45-12:00,15:30-18:00; We 07:45-12:00; Th 07:45-12:00,15:30-18:00; Fr 07:45-12:00"}},
 {"lat":54.14268,"lon":11.75391,"t":{"name":"MUDr. Ondrej Kovac","amenity":"doctors","healthcare:speciality":"allergology;paediatrics","contact:phone":"+49 38293 473933","contact:website":"https://kinderarzt-ostsee.de/","opening_hours":"Mo,We,Fr 08:00-12:00; Tu,Th 13:30-16:30; PH closed"}},
 {"lat":54.15057,"lon":11.73208,"t":{"name":"Dr. J. Baudisch","amenity":"dentist","opening_hours":"Tu 09:00-11:30,15:00-17:00, We-Fr 09:00-12:00, Th 14:00-16:00"}},
+{"lat":54.1515,"lon":11.75987,"t":{"name":"Dörthe Warncke","amenity":"veterinary"}},
 {"lat":54.162,"lon":11.95297,"t":{"name":"Heim","amenity":"dentist","website":"https://www.zahnarztpraxis-heim.de/"}},
 {"lat":54.16203,"lon":11.95296,"t":{"name":"Praxis für Allgemeinmedizin","amenity":"doctors","healthcare:speciality":"general","addr:street":"Hofstraße","addr:housenumber":"6","addr:postcode":"18211","addr:city":"Ostseebad Nienhagen","opening_hours":"Mo-Fr 08:00-11:30; Mo, Th 16:00-19:00"}}
 ]}

@@ -1,5 +1,6 @@
 {"praxen":[
 {"lat":54.51464,"lon":13.64945,"t":{"name":"ORTHODENTS - Praxis für Kieferorthopädie","amenity":"dentist","healthcare:speciality":"dental_oral_maxillo_facial_surgery;orthodontics","addr:street":"Hafenstraße","addr:housenumber":"12d","addr:postcode":"18546","addr:city":"Sassnitz","contact:phone":"+49 38392 568989","contact:website":"https://orthodents.de/ruegen/"}},
+{"lat":54.51526,"lon":13.60692,"t":{"name":"Tierarztpraxis Marco Nieburg","amenity":"veterinary","addr:street":"Dorfstraße","addr:housenumber":"9c","addr:postcode":"18546","addr:city":"Sassnitz","phone":"+4938392677191","website":"https://tierarztpraxis-nieburg.jimdofree.com/","opening_hours":"Mo-Fr 09:00-12:00,17:00-19:00; We 09:00-12:00"}},
 {"lat":54.5155,"lon":13.63919,"t":{"name":"Hausärztliche Praxis","amenity":"doctors","healthcare:speciality":"general","opening_hours":"Mo-Fr 07:30-12:00, Mo,Th 16:00-19:00, Tu 16:00-18:00"}},
 {"lat":54.51553,"lon":13.63927,"t":{"name":"Gynäkologisch Arztpraxis","amenity":"doctors","healthcare:speciality":"gynaecology","opening_hours":"Mo,Th 08:00-16:00; Tu 11:00-19:00; We,Fr 08:00-12:00"}},
 {"lat":54.51575,"lon":13.61989,"t":{"name":"Arztpraxis Piecha & Lilienthal","amenity":"doctors","healthcare:speciality":"general","addr:street":"Rügener Ring","addr:housenumber":"35","addr:postcode":"18546","addr:city":"Sassnitz"}},

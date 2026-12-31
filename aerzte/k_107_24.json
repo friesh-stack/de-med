@@ -1,8 +1,11 @@
 {"praxen":[
+{"lat":53.5072,"lon":12.05432,"t":{"name":"Tierarztpraxis Merker","amenity":"veterinary","contact:phone":"+49 38731 56234","contact:website":"https://www.tierdoktors.de/kontakt.html"}},
 {"lat":53.59218,"lon":12.09188,"t":{"name":"Zahnarzt","amenity":"dentist","addr:postcode":"19399"}},
+{"lat":53.59328,"lon":12.0917,"t":{"name":"Tierarztpraxis Petra Zosel","amenity":"veterinary","addr:street":"Müllerweg","addr:housenumber":"5","addr:postcode":"19399","contact:phone":"+49 38736 44283","opening_hours":"Mo 09:00-11:00,13:00-16:00, Tu 09:00-11:00, We 16:00-19:00, Fr 09:00-11:00,14:00-16:00"}},
 {"lat":53.6856,"lon":12.09281,"t":{"name":"Arzt für Allgemeinmedizin","amenity":"doctors","healthcare:speciality":"general"}},
 {"lat":53.75806,"lon":12.38451,"t":{"name":"Gundula Vogel","amenity":"dentist","addr:street":"Koppelweg","addr:housenumber":"1","addr:postcode":"18279","addr:city":"Lalendorf"}},
 {"lat":53.78056,"lon":12.17602,"t":{"name":"Kinder- und Jugendarzt Steffen Büchner","amenity":"doctors","healthcare:speciality":"paediatrics"}},
+{"lat":53.78474,"lon":12.18802,"t":{"name":"Dr. Linke","amenity":"veterinary","addr:street":"Plauer Chaussee","addr:housenumber":"1","addr:postcode":"18273","addr:city":"Güstrow","contact:phone":"+49 3843 843484","contact:website":"https://www.tierarzt-linke.de/","opening_hours":"Mo-Fr 07:00-16:00 \"nur mit Termin\", Mo-Fr 16:00-19:00; Sa 09:00-12:00 || \"Notfälle 24h\""}},
 {"lat":53.79101,"lon":12.17495,"t":{"name":"Veronika Ediger","amenity":"doctors","healthcare:speciality":"paediatrics","addr:street":"Franz-Parr-Platz","addr:housenumber":"6","addr:postcode":"18273","addr:city":"Güstrow","opening_hours":"Mo-Fr 08:00-12:00, Mo,Tu 14:00-16:30, Th 14:00-17:00"}},
 {"lat":53.79144,"lon":12.16893,"t":{"name":"Gemeinschaftspraxis für Innere Medizin, Nephrologie, Dialyse","amenity":"doctors","healthcare:speciality":"dialysis;internal;nephrology","addr:street":"Krückmannstraße","addr:housenumber":"4-5","addr:postcode":"18273","addr:city":"Güstrow","opening_hours":"Mo 08:30-11:30,14:00-17:00; Tu,Th,Fr 08:30-11:30"}},
 {"lat":53.79296,"lon":12.17615,"t":{"name":"Catrin Bloch","amenity":"doctors","healthcare:speciality":"general","addr:street":"Markt","addr:housenumber":"23","addr:postcode":"18273","addr:city":"Güstrow","opening_hours":"Mo 08:00-13:00; Tu 14:00-17:00; We,Fr 08:00-12:00; Th 08:00-12:00,14:00-16:00"}},
@@ -13,6 +16,7 @@
 {"lat":53.79342,"lon":12.17147,"t":{"name":"Zahnarztpraxis Düwel","amenity":"dentist"}},
 {"lat":53.79342,"lon":12.17152,"t":{"name":"Allgemeinmedizin Schwartz","amenity":"doctors","healthcare:speciality":"general"}},
 {"lat":53.79362,"lon":12.17688,"t":{"name":"Welldent Güstrow – Zahnarztpraxis","amenity":"dentist","opening_hours":"Mo-Th 08:00-18:00; Fr 08:00-12:00"}},
+{"lat":53.79424,"lon":12.16466,"t":{"name":"Tierarztpraxis Freudenberg","amenity":"veterinary","opening_hours":"Mo-Fr 10:00-12:00, Mo-Fr 15:00-18:00"}},
 {"lat":53.79434,"lon":12.17001,"t":{"name":"Zahnarzt R. Engel","amenity":"dentist"}},
 {"lat":53.79435,"lon":12.16998,"t":{"name":"Zahnarzt R. Noske","amenity":"dentist","opening_hours":"Mo-Fr 08:00-12:00, Mo,Tu,Th 14:00-18:00"}},
 {"lat":53.79437,"lon":12.17,"t":{"name":"Zahnarzt F. Noske","amenity":"dentist"}},
@@ -28,5 +32,6 @@
 {"lat":53.80473,"lon":12.17599,"t":{"name":"OrthoChirurgie am Petershof","amenity":"doctors","healthcare:speciality":"surgery;trauma;orthopaedics","addr:street":"Schwaaner Straße","addr:housenumber":"21","addr:postcode":"18273","addr:city":"Güstrow","phone":"+49 3843 68 25 36","website":"https://www.orthochirurgie-am-petershof.de","opening_hours":"Mo-Th 08:00-12:00,14:00-17:00; Fr 08:00-12:00,14:00-15:00; PH off"}},
 {"lat":53.80478,"lon":12.19383,"t":{"name":"Zahnarztpraxis S. Kopp","amenity":"dentist","addr:street":"Niklotstraße","addr:housenumber":"39","addr:postcode":"18273","addr:city":"Güstrow","phone":"+49 3843 214553","website":"https://www.dreskopp.de/","opening_hours":"Mo-Fr 08:00-13:00; Tu, Th 14:00-18:00"}},
 {"lat":53.83976,"lon":12.14538,"t":{"name":"Frank Stahlfast","amenity":"dentist","opening_hours":"Mo-Fr 08:00-12:00, Mo,Tu,Th 14:00-18:00"}},
+{"lat":53.9213,"lon":12.35176,"t":{"name":"Tierarztpraxis Dr. Claus Scheffler","amenity":"veterinary","phone":"+49 38459 36277","opening_hours":"Mo-Fr 11:00-12:00,16:00-19:00; Sa 10:00-12:00"}},
 {"lat":53.92794,"lon":12.34577,"t":{"name":"Zahnarztpraxis Kathrin Plautz","amenity":"dentist","phone":"+49 38459 32025"}}
 ]}

@@ -1,4 +1,6 @@
 {"praxen":[
+{"lat":53.01449,"lon":14.00214,"t":{"name":"Tierarztpraxis am Friedenspark","amenity":"veterinary","addr:street":"Am Friedenspark","addr:housenumber":"1","addr:postcode":"16278","addr:city":"Angermünde","contact:phone":"+49 3331 299876","contact:website":"https://tierarzt-friedenspark.de/","opening_hours":"Mo,Tu,Fr,Sa 09:00-11:00; Mo-We,Fr 16:00-18:00"}},
+{"lat":53.01456,"lon":14.01304,"t":{"name":"Tierarztpraxis Westphal","amenity":"veterinary","addr:street":"An der Umgehungsstraße","addr:housenumber":"1","addr:postcode":"16278","addr:city":"Angermünde","contact:phone":"+49 3331 33274","contact:website":"https://tierarzt-angermuende.de/","opening_hours":"Mo,Th 10:00-12:00,16:00-18:00; Tu,Fr 10:00-12:00,13:00-15:00; We,Sa,Su,PH off"}},
 {"lat":53.01479,"lon":14.00212,"t":{"name":"Orthopädin Ursel Jarchow","amenity":"doctors","healthcare:speciality":"orthopaedics","addr:street":"Am Friedenspark","addr:housenumber":"1","addr:postcode":"16278","addr:city":"Angermünde","phone":"+49 3331 298168"}},
 {"lat":53.0158,"lon":14.00292,"t":{"name":"Praxis Kochetkova","amenity":"doctors","healthcare:speciality":"general","addr:street":"Klosterstraße","addr:housenumber":"23","addr:postcode":"16278","addr:city":"Angermünde","phone":"+49 3331 3017500","website":"https://www.praxis-kochetkova.de","opening_hours":"Mo 13:00-17:00; We 07:30-12:30"}},
 {"lat":53.05583,"lon":14.28167,"t":{"name":"Gemeinschaftspraxis Bernd Blümke & Manuela Blümke","amenity":"dentist","addr:street":"Auguststraße","addr:housenumber":"15","opening_hours":"Mo-Tu, Th 07:30-12:00, 13:00-18:00; We, Fr 07:30-12:00"}},
@@ -19,5 +21,6 @@
 {"lat":53.06712,"lon":14.25589,"t":{"name":"Ljubov Saikov","amenity":"doctors","healthcare:speciality":"general","phone":"+49 3332 268464"}},
 {"lat":53.06713,"lon":14.25602,"t":{"name":"Dr. Anna Pikul","amenity":"doctors","healthcare:speciality":"internal","phone":"+49 3332 416530"}},
 {"lat":53.06715,"lon":14.25597,"t":{"name":"Dr. Joanna Jedrzychowska-Baraniak","amenity":"doctors","healthcare:speciality":"internal","phone":"+49 3332 416530"}},
-{"lat":53.06717,"lon":14.2559,"t":{"name":"Dr. med. Amin Ballouz","amenity":"doctors","healthcare:speciality":"general","phone":"+49 3332 268777","website":"https://www.dr-ballouz.eu","opening_hours":"Mo,Tu,Th 08:00-12:00,15:00-18:00; We,Fr 08:00-12:00; Sa,Su,PH off"}}
+{"lat":53.06717,"lon":14.2559,"t":{"name":"Dr. med. Amin Ballouz","amenity":"doctors","healthcare:speciality":"general","phone":"+49 3332 268777","website":"https://www.dr-ballouz.eu","opening_hours":"Mo,Tu,Th 08:00-12:00,15:00-18:00; We,Fr 08:00-12:00; Sa,Su,PH off"}},
+{"lat":53.46562,"lon":14.26757,"t":{"name":"Tierarztpraxis Carolin Ganske","amenity":"veterinary","addr:street":"Dorfstraße","addr:housenumber":"55","addr:postcode":"17321","addr:city":"Plöwen","phone":"+49 39754 515714","opening_hours":"Mo,Th 15:00-18:00; PH off"}}
 ]}

@@ -1,6 +1,8 @@
 {"praxen":[
+{"lat":49.60621,"lon":6.42572,"t":{"name":"Tierarztpraxis Peter Fus","amenity":"veterinary","phone":"+49 6583 99090","website":"https://www.tierarzt-fus.de/","opening_hours":"Mo,Tu,Fr 08:00-10:00,15:00-18:00; We,Th 08:00-10:00"}},
 {"lat":49.65236,"lon":6.44316,"t":{"name":"Tilmann Unger","amenity":"doctors","healthcare:speciality":"general","addr:street":"Gartenweg","addr:housenumber":"10","addr:postcode":"54453","addr:city":"Nittel","phone":"+49 6584 824","website":"https://www.hausarztpraxis-nittel.de/"}},
 {"lat":49.65415,"lon":6.44517,"t":{"name":"Frank Wels","amenity":"dentist","website":"https://www.zahnarzt-nittel-mosel.de/","opening_hours":"\"Termine nach Vereinbarung. Di und Do Abendsprechstunde\""}},
 {"lat":49.83181,"lon":6.45017,"t":{"name":"Praxis Dr. med. Doru Protopopescu und Valentina Fritzler","amenity":"doctors","healthcare:speciality":"general","addr:street":"Auf Zweikreuz","addr:housenumber":"2","addr:postcode":"54666","addr:city":"Irrel","phone":"+49 6525 93390","opening_hours":"Mo 07:30-14:30; Tu 07:30-14:00,18:00-20:00; We 07:30-12:00; Th 07:30-14:00,18:00-20:00; Fr 07:30-13:30"}},
+{"lat":49.84588,"lon":6.45604,"t":{"name":"Tierarzt Zehren","amenity":"veterinary","addr:street":"Hauptstraße","addr:housenumber":"14","addr:postcode":"54666","addr:city":"Irrel","phone":"+49 6526 934634","website":"https://www.tierarzt-irrel.de/"}},
 {"lat":49.94193,"lon":6.39919,"t":{"name":"Ärztehaus","amenity":"doctors","healthcare:speciality":"gynaecology;general","addr:street":"Frenkinger Platz","addr:housenumber":"1","addr:postcode":"54646","addr:city":"Bettingen","opening_hours":"Mo-Fr 08:00-18:00"}}
 ]}
