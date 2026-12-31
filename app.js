@@ -16,7 +16,7 @@ const slug = s => s.toLowerCase().replace(/ä/g, "ae").replace(/ö/g, "oe").repl
 const STUFE = { 3: ["Umfassende Notfallversorgung", "#07505c"], 2: ["Erweiterte Notfallversorgung", "#1f8a96"], 1: ["Basisnotfallversorgung", "#5fa8a0"] };
 const GR = [["Sehr große Häuser", 800, 1e9, "800 Betten und mehr"], ["Große Häuser", 500, 800, "500 bis 799 Betten"], ["Mittlere Häuser", 200, 500, "200 bis 499 Betten"], ["Kleine Häuser", 0, 200, "unter 200 Betten"]];
 let K = [], U = [], N = [], F = [], G = null, UMR = null;
-const S = { stadt: document.body.dataset.stadt || "", land: "", abt: "", art: "", q: "", sort: "g", auf: {} };
+const S = { stadt: document.body.dataset.stadt || new URLSearchParams(location.search).get("ort") || "", land: "", abt: "", art: "", q: "", sort: "g", auf: {} };
 let merkliste = lies("dm_merk", []); const id = k => k.n + "|" + k.o;
 
 /* Krankenhäuser */

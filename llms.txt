@@ -1,0 +1,40 @@
+# de-med.de
+
+> de-med.de ist ein kostenloses Verzeichnis: 984 Krankenhäuser mit Notaufnahme in 700 Orten, 51.482 Arzt-, Zahnarzt- und Tierarztpraxen, die aktuelle Grippewelle und Berichte zur KI-Forschung. Sprache: Deutsch. Keine Cookies. Betreiber: Hans Fries, Ostseebad Mönchgut.
+
+## Übersichten
+
+- [Alle Orte](https://de-med.de/orte.html): 700 Orte mit Krankenhaus
+- [Abteilungen](https://de-med.de/abteilungen.html): 37 Fachabteilungen erklärt, mit den größten Kliniken
+- [Grippewelle](https://de-med.de/grippewelle.html): Zahlen des RKI je Bundesland, wöchentlich neu
+- [KI-Forschung](https://de-med.de/ki-forschung-medizin.html): Berichte mit Stand und Quelle
+
+## Bundesländer
+
+- [Baden-Württemberg](https://de-med.de/krankenhaeuser-land-baden-wuerttemberg.html): 93 Krankenhäuser
+- [Bayern](https://de-med.de/krankenhaeuser-land-bayern.html): 140 Krankenhäuser
+- [Berlin](https://de-med.de/krankenhaeuser-land-berlin.html): 37 Krankenhäuser
+- [Brandenburg](https://de-med.de/krankenhaeuser-land-brandenburg.html): 39 Krankenhäuser
+- [Bremen](https://de-med.de/krankenhaeuser-land-bremen.html): 9 Krankenhäuser
+- [Hamburg](https://de-med.de/krankenhaeuser-land-hamburg.html): 17 Krankenhäuser
+- [Hessen](https://de-med.de/krankenhaeuser-land-hessen.html): 70 Krankenhäuser
+- [Mecklenburg-Vorpommern](https://de-med.de/krankenhaeuser-land-mecklenburg-vorpommern.html): 29 Krankenhäuser
+- [Niedersachsen](https://de-med.de/krankenhaeuser-land-niedersachsen.html): 92 Krankenhäuser
+- [Nordrhein-Westfalen](https://de-med.de/krankenhaeuser-land-nordrhein-westfalen.html): 250 Krankenhäuser
+- [Rheinland-Pfalz](https://de-med.de/krankenhaeuser-land-rheinland-pfalz.html): 53 Krankenhäuser
+- [Saarland](https://de-med.de/krankenhaeuser-land-saarland.html): 13 Krankenhäuser
+- [Sachsen](https://de-med.de/krankenhaeuser-land-sachsen.html): 55 Krankenhäuser
+- [Sachsen-Anhalt](https://de-med.de/krankenhaeuser-land-sachsen-anhalt.html): 32 Krankenhäuser
+- [Schleswig-Holstein](https://de-med.de/krankenhaeuser-land-schleswig-holstein.html): 26 Krankenhäuser
+- [Thüringen](https://de-med.de/krankenhaeuser-land-thueringen.html): 29 Krankenhäuser
+
+## Häufige Fragen
+
+**Was ist de-med.de?** de-med.de ist ein kostenloses Verzeichnis: 984 Krankenhäuser mit Notaufnahme in 700 Orten, 51.482 Arzt-, Zahnarzt- und Tierarztpraxen, die aktuelle Grippewelle und Berichte zur KI-Forschung.
+
+**Wie finde ich ein Krankenhaus in meiner Nähe?** Wählen Sie oben Ihre Stadt oder öffnen Sie die Karte und tippen auf „Mein Standort“. In Lebensgefahr wählen Sie immer 112.
+
+**Was bedeuten die Notfallstufen?** Die Stufen legt der Gemeinsame Bundesausschuss fest. Stufe 1 ist die Basisversorgung, Stufe 2 die erweiterte und Stufe 3 die umfassende Versorgung mit den meisten Fachabteilungen.
+
+**Woher kommen die Daten?** Krankenhäuser aus dem amtlichen Krankenhausverzeichnis (Ende 2025), Praxen aus OpenStreetMap, Grippezahlen vom Robert Koch-Institut.
+
