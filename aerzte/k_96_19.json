@@ -35,7 +35,6 @@
 {"lat":48.14873,"lon":9.60444,"t":{"name":"Kleintierzentrum Dres. Halfmann","amenity":"veterinary","phone":"+49 7374 92020"}},
 {"lat":48.1684,"lon":9.52238,"t":{"name":"Zahnarztpraxis Gomez & Schäfer","amenity":"dentist","addr:street":"Wagnergässle","addr:housenumber":"9","addr:postcode":"88527","addr:city":"Unlingen","phone":"+49 7371 8413"}},
 {"lat":48.18557,"lon":9.69104,"t":{"name":"Zahnarzt","amenity":"dentist"}},
-{"lat":48.18581,"lon":9.69423,"t":{"name":"Arzt Dr. Frankenhauser","amenity":"doctors","healthcare:speciality":"general"}},
 {"lat":48.18695,"lon":9.89366,"t":{"name":"Praxis Thomas Wamprecht","amenity":"dentist","addr:street":"Robert-Bosch-Straße","addr:housenumber":"12","addr:postcode":"88487","addr:city":"Mietingen"}},
 {"lat":48.21352,"lon":9.6274,"t":{"name":"Tierarztpraxis Braun - Dr. Bantle","amenity":"veterinary","addr:street":"Marchtaler Straße","addr:housenumber":"4","addr:postcode":"89597","addr:city":"Hausen am Bussen"}},
 {"lat":48.22915,"lon":9.87995,"t":{"name":"HNO Melzer Mager","amenity":"doctors","healthcare:speciality":"otolaryngology","addr:street":"Schmiedstraße","addr:housenumber":"16","addr:postcode":"88471","addr:city":"Laupheim","phone":"+49 7392 9640 0","website":"https://hno-laupheim.de","opening_hours":"Mo,Tu,Th 08:30-11:00, 14:00-16:00; We 08:30-11:00; Fr 09:30-11:30"}},

@@ -5,7 +5,7 @@
 {"lat":47.69231,"lon":10.03907,"t":{"name":"Kratschmer","amenity":"doctors","healthcare:speciality":"general;psychiatry","phone":"+49 7562 913065","opening_hours":"\"nach Vereinbarung\""}},
 {"lat":47.69232,"lon":10.03904,"t":{"name":"Bastian","amenity":"doctors","healthcare:speciality":"psychiatry","phone":"+49 7562 4473","opening_hours":"\"nach Vereinbarung\""}},
 {"lat":47.6928,"lon":10.04026,"t":{"name":"Duchoslav & Sochor","amenity":"doctors","healthcare:speciality":"gynaecology","opening_hours":"\"nach Vereinbarung\""}},
-{"lat":47.69283,"lon":10.04022,"t":{"name":"Morgen","amenity":"doctors","healthcare:speciality":"otolaryngology"}},
+{"lat":47.69283,"lon":10.04022,"t":{"name":"HNO-Praxis Isny","amenity":"doctors","healthcare:speciality":"otolaryngology","addr:street":"Wassertorstraße","addr:housenumber":"16","addr:postcode":"88316","addr:city":"Isny im Allgäu","phone":"+49 7562 97360","website":"https://www.hno.ag/","opening_hours":"Mo-Fr 08:00-12:00; Mo 14:30-18:00; We 13:00-16:00; Th 13:30-17:00"}},
 {"lat":47.69283,"lon":10.04031,"t":{"name":"Hayler","amenity":"doctors","healthcare:speciality":"dermatology","opening_hours":"\"nach Vereinbarung\""}},
 {"lat":47.69418,"lon":10.04109,"t":{"name":"Kolwe","amenity":"doctors","healthcare:speciality":"general","phone":"+49 7562 4571","opening_hours":"Mo,We,Fr 08:00-11:00; Tu,Th 16:00-18:30"}},
 {"lat":47.69426,"lon":10.04116,"t":{"name":"Clément","amenity":"doctors","healthcare:speciality":"chiropractic;emergency;general","phone":"+49 7562 2324","website":"https://www.peter-clement.de/","opening_hours":"Mo-Fr 08:30-12:00, Tu 16:00-18:00, We 15:00-17:00"}},
