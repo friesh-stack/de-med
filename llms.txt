@@ -10,6 +10,7 @@
 - [KI-Forschung](https://de-med.de/ki-forschung-medizin.html): Berichte mit Stand und Quelle
 - [Arzt online sprechen](https://de-med.de/arzt-online.html)
 - [Apotheke online bestellen](https://de-med.de/apotheke-online.html)
+- [Gesprächskreise für Betroffene](https://de-med.de/gespraechskreise.html)
 - [Die größten Krankenhäuser](https://de-med.de/groesste-krankenhaeuser-deutschland.html)
 - [Universitätskliniken](https://de-med.de/universitaetskliniken-deutschland.html)
 - [Kliniken der höchsten Notfallstufe](https://de-med.de/kliniken-umfassende-notfallversorgung.html)

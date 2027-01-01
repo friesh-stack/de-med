@@ -1,0 +1,23 @@
+name: Gesprächskreise - Hinweis an den Betreiber
+# Fragt alle zwei Stunden nur zwei Zahlen ab (wartende Kreise, Meldungen) und öffnet ein Issue, wenn etwas zu tun ist. GitHub schickt dazu eine E-Mail. Keine Inhalte, keine Namen.
+on:
+  schedule:
+    - cron: "17 */2 * * *"
+  workflow_dispatch:
+permissions:
+  issues: write
+jobs:
+  hinweis:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - run: |
+          s=$(curl -sf https://de-med-kreise.friesh.workers.dev/stand) || exit 0
+          w=$(echo "$s" | jq .wartend); m=$(echo "$s" | jq .meldungen); t="Gesprächskreise: $w warten auf Freigabe, $m Meldungen"
+          alt=$(gh issue list --state open --search "Gesprächskreise in:title" --json number,title -q '.[0]|"\(.number)|\(.title)"'); nr=${alt%%|*}
+          if [ "$w" = 0 ] && [ "$m" = 0 ]; then [ -n "$nr" ] && [ "$nr" != null ] && gh issue close "$nr" -c "Alles erledigt."; exit 0; fi
+          [ "${alt#*|}" = "$t" ] && exit 0
+          [ -n "$nr" ] && [ "$nr" != null ] && gh issue close "$nr"
+          gh issue create --title "$t" --assignee "$GITHUB_REPOSITORY_OWNER" --body "Bitte nachsehen: https://de-med.de/kreise-admin.html"

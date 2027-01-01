@@ -1,0 +1,61 @@
+<div class="hilfe"><b>In einer Krise? Sprechen Sie jetzt mit einem Menschen.</b><span>Lebensgefahr: <a href="tel:112">112</a></span><span>TelefonSeelsorge: <a href="tel:08001110111">0800 111 0 111</a>, kostenlos, Tag und Nacht</span></div>
+<div id="raum" hidden></div>
+<div id="vorne">
+<p class="lead">Mit Menschen sprechen, die dasselbe erleben: in kleinen Kreisen, nur mit Spitznamen, auf Wunsch mit fachlicher Begleitung. Die Teilnahme an anonymen Kreisen ist kostenlos.</p>
+<div class="wege"><a class="btn rot" href="#offene">Kreis finden</a><a class="btn" href="#gruenden">Kreis gründen</a></div>
+<section id="meine" hidden><h2>Meine Kreise</h2><div class="kreisl" id="mListe"></div></section>
+
+<h2>Wählen Sie, was zu Ihnen passt</h2>
+<div class="wahl">
+<div><h3>Anonymer Kreis</h3><p>Betroffene unter sich. Sie brauchen nur einen Spitznamen, keine E-Mail und keinen echten Namen. Eine Person aus der Runde leitet.</p></div>
+<div><h3>Begleiteter Kreis</h3><p>Eine Fachperson leitet das Gespräch, zum Beispiel aus Suchtberatung, Psychologie oder Pflege. Wir prüfen ihren Nachweis vorher. Kosten stehen beim Kreis.</p></div>
+<div><h3>Kreis für Angehörige</h3><p>Für alle, die jemanden pflegen oder mit einer Sucht in der Familie leben. Auch hier genügt ein Spitzname.</p></div>
+<div><h3>Gruppe vor Ort</h3><p>In vielen Städten treffen sich Selbsthilfegruppen. <a href="#bestehende">So finden Sie eine</a>.</p></div>
+</div>
+
+<h2 id="offene">Kreise mit freien Plätzen</h2>
+<div class="suche"><label>Thema<select id="oThema"><option value="">Alle Themen</option></select></label><label>Art<select id="oArt"><option value="">Alle Kreise</option><option value="anonym">Anonym</option><option value="begleitet">Mit Begleitung</option></select></label></div>
+<div class="kreisl" id="oListe"><p>Wird geladen …</p></div>
+
+<h2 id="gruenden">Einen Kreis gründen</h2>
+<p>Wir lesen jeden neuen Kreis und geben ihn dann frei. Danach können andere anfragen, und Sie entscheiden, wer dazukommt.</p>
+<form id="gForm">
+<div class="suche"><label>Name des Kreises<input name="name" required minlength="3" maxlength="70" placeholder="zum Beispiel: Ein Tag nach dem anderen"></label><label>Thema<select name="thema" required></select></label><label>Höchstens<select name="max"><option value="6">6 Personen</option><option value="8">8 Personen</option><option value="10" selected>10 Personen</option><option value="12">12 Personen</option><option value="15">15 Personen</option></select></label><label>Ihr Spitzname<input name="nick" required minlength="2" maxlength="30" autocomplete="off" placeholder="nicht Ihr echter Name"></label></div>
+<label>Für wen ist der Kreis, und worüber möchten Sie sprechen?<textarea name="text" rows="3" required minlength="20" maxlength="600" placeholder="Diese Beschreibung ist öffentlich. Bitte keine Namen nennen."></textarea></label>
+<label>Wann schreiben oder treffen Sie sich? (freiwillig)<input name="wann" maxlength="100" placeholder="zum Beispiel: jederzeit schriftlich, sonntags um 19 Uhr per Video"></label>
+<label>Begleiter-Code (nur für Fachpersonen)<input name="code" maxlength="40" autocomplete="off"></label>
+<label class="ja"><input type="checkbox" name="regeln" required><span>Ich halte mich an die <a href="#regeln">Regeln</a> und sorge dafür, dass sie in meinem Kreis gelten.</span></label>
+<label class="ja"><input type="checkbox" name="alter" required><span>Ich bin mindestens 18 Jahre alt und einverstanden, dass meine verschlüsselten Beiträge, auch zu meiner Gesundheit, für diesen Kreis gespeichert werden. Das kann ich jederzeit beenden. <a href="rechtliches.html#datenschutz">Datenschutz</a></span></label>
+<div class="wege"><button class="btn rot" type="submit">Kreis zur Prüfung schicken</button></div><p class="meld" id="gMsg" role="status"></p>
+</form>
+
+<h2 id="regeln">Regeln für alle Kreise</h2>
+<ol><li>Was im Kreis gesagt wird, bleibt im Kreis.</li><li>Spitznamen statt echter Namen. Keine Fotos, Adressen oder Arbeitgeber.</li><li>Sprechen Sie von sich. Geben Sie Rat nur, wenn jemand darum bittet.</li><li>Keine Diagnosen und keine Dosierungen. Setzen Sie Medikamente nie auf Rat aus dem Kreis ab.</li><li>Nichts verkaufen, nichts tauschen, kein Werben, kein Anwerben.</li><li>Keine Einzelheiten zu Selbstverletzung, Suizid, Hungern oder Konsum.</li><li>Hass und Druck haben hier keinen Platz. Die Leitung darf Personen entfernen.</li><li>Ist jemand in Gefahr, rufen Sie 112.</li></ol>
+
+<h2>So schützen wir Sie</h2>
+<p>Ihre Beiträge werden auf Ihrem Gerät verschlüsselt. Nur die Mitglieder des Kreises haben den Schlüssel, wir können nichts mitlesen. Nach 90 Tagen wird jede Nachricht gelöscht. Öffentlich sichtbar sind nur Name, Thema und Beschreibung des Kreises. Völlige Sicherheit gibt es im Internet nie: Andere Mitglieder könnten Texte weitergeben.</p>
+
+<h2 id="leitfaden">Vier Abläufe für ein gutes Gespräch</h2>
+<p>Für Treffen per Video, Telefon oder am Tisch. Wählen Sie einen Ablauf, die Uhr führt durch die Schritte.</p>
+<div id="lfUhr"></div><div class="wahl" id="lfListe"></div>
+
+<h2 id="bestehende">Bestehende Gruppen und Beratung</h2>
+<table class="links"><tr><th>Wer</th><th>Wofür</th><th>Kontakt</th></tr>
+<tr><td><b>NAKOS</b></td><td>Selbsthilfegruppen und Kontaktstellen in ganz Deutschland</td><td><a href="https://www.nakos.de/" target="_blank" rel="noopener">nakos.de</a>, <a href="tel:+493031018960">030 31 01 89 60</a></td></tr>
+<tr><td><b>Digitale Selbsthilfe</b></td><td>Datenbank der NAKOS für Gruppen, die sich online treffen</td><td><a href="https://digitale-selbsthilfe.de" target="_blank" rel="noopener">digitale-selbsthilfe.de</a></td></tr>
+<tr><td><b>Anonyme Alkoholiker</b></td><td>Treffen vor Ort und online</td><td><a href="https://www.anonyme-alkoholiker.de/" target="_blank" rel="noopener">anonyme-alkoholiker.de</a></td></tr>
+<tr><td><b>Sucht &amp; Drogen Hotline</b></td><td>Beratung für Betroffene und Angehörige, rund um die Uhr</td><td><a href="tel:+491806313031">01806 313031</a>, 20 Cent je Anruf aus dem Festnetz, mobil höchstens 60 Cent</td></tr>
+<tr><td><b>TelefonSeelsorge</b></td><td>Sorgen und Krisen, Tag und Nacht, kostenlos</td><td><a href="tel:08001110111">0800 111 0 111</a>, <a href="tel:08001110222">0800 111 0 222</a>, <a href="tel:116123">116 123</a></td></tr>
+<tr><td><b>Nummer gegen Kummer</b></td><td>Kinder und Jugendliche, Montag bis Samstag 14 bis 20 Uhr</td><td><a href="tel:116111">116 111</a></td></tr></table>
+<p class="note">Diese Stellen sind unabhängig und gehören nicht zu de-med.de. Die Anonymen Alkoholiker haben mit unseren Kreisen nichts zu tun.</p>
+
+{{fragen}}
+
+<h2 id="begleiten">Für Fachleute: einen Kreis begleiten</h2>
+<p>Sie arbeiten in Psychologie, Suchtberatung, Medizin, Pflege oder Sozialarbeit und möchten einen Kreis leiten? Wir prüfen Ihren Nachweis. Dann bekommen Sie einen Code, mit dem Sie oben einen begleiteten Kreis gründen.</p>
+<form class="mit" data-betreff="Gesprächskreis begleiten">
+<div class="suche"><label>Name<input name="Name" required autocomplete="name"></label><label>Beruf und Abschluss<input name="Beruf und Abschluss" required></label><label>Kammer oder Arbeitgeber<input name="Kammer oder Arbeitgeber" required></label><label>Thema<input name="Thema" required></label><label>Telefon<input name="Telefon" type="tel" required autocomplete="tel"></label><label>Website (freiwillig)<input name="Website" type="url" placeholder="https://"></label><label>Kosten für Teilnehmende<input name="Kosten" required placeholder="kostenlos oder Betrag je Treffen"></label><label>Mögliche Zeiten<input name="Zeiten"></label></div>
+<label class="ja"><input type="checkbox" required><span>Die Angaben stimmen. Name, Beruf und Kosten dürfen beim Kreis stehen.</span></label>
+<div class="wege"><button class="btn rot" type="submit">Anfrage per E-Mail senden</button></div><p role="status"></p>
+</form>
+</div>
