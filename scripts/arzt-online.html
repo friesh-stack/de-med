@@ -1,0 +1,48 @@
+<p class="lead">Per Telefon, WhatsApp oder Video: Hier erreichen Sie ärztliche Hilfe von zu Hause aus. Bei Lebensgefahr wählen Sie immer <a href="tel:112"><b>112</b></a>.</p>
+
+<h2>Sofort mit einem Arzt sprechen</h2>
+<div class="wahl">
+<div><h3>Telefon: 116117</h3><p>Ärztlicher Bereitschaftsdienst, wenn Ihre Praxis geschlossen hat. Kostenlos, rund um die Uhr, in ganz Deutschland.</p><a class="btn rot" href="tel:116117">116117 anrufen</a></div>
+<div><h3>Online: 116117.de</h3><p>Fragen zu Ihren Beschwerden beantworten und erfahren, wie dringend es ist. Auch Termine bei Haus- und Fachärzten.</p><a class="btn" href="https://www.116117.de/" target="_blank" rel="noopener">116117.de öffnen</a></div>
+<div><h3>Video in Baden-Württemberg</h3><p>docdirekt ist das Angebot der Kassenärztlichen Vereinigung. Es gilt für alle, die dort wohnen oder sich dort aufhalten.</p><a class="btn" href="https://www.docdirekt.de/" target="_blank" rel="noopener">docdirekt öffnen</a></div>
+<div><h3>Video in ganz Deutschland</h3><p>Zum Beispiel über <a href="https://www.doctolib.de/" target="_blank" rel="noopener">Doctolib</a>, <a href="https://www.jameda.de/" target="_blank" rel="noopener">jameda</a> oder <a href="https://www.teleclinic.com/" target="_blank" rel="noopener">TeleClinic</a>. Reihenfolge nach Alphabet. Wir bekommen dafür kein Geld. Fragen Sie auch Ihre Krankenkasse, viele haben ein eigenes Angebot.</p></div>
+</div>
+<div id="partner" data-art="aerzte" hidden></div>
+
+<h2 id="anfrage">Ihre Praxis anschreiben</h2>
+<p>Suchen Sie Ihre Praxis und füllen Sie die Anfrage aus. Den Text schicken Sie selbst ab. Wir bekommen ihn nicht.</p>
+<form id="dForm" data-art="arzt" autocomplete="on">
+<fieldset><legend>1. Praxis wählen</legend>
+<div class="suche"><label>Postleitzahl oder Ort<input id="dOrt" autocomplete="postal-code" placeholder="26121 oder Oldenburg"></label><label>Fachrichtung<select id="dFach"><option value="general">Hausarzt</option><option value="paediatrics">Kinderarzt</option><option value="dentist">Zahnarzt</option><option value="gynaecology">Frauenarzt</option><option value="dermatology">Hautarzt</option><option value="internal">Internist</option><option value="cardiology">Kardiologe</option><option value="orthopaedics">Orthopäde</option><option value="ophthalmology">Augenarzt</option><option value="otolaryngology">HNO-Arzt</option><option value="neurology">Neurologe</option><option value="urology">Urologe</option><option value="psychiatry">Psychiater</option><option value="veterinary">Tierarzt</option></select></label><button class="btn rot" type="button" id="dSuch">Praxen suchen</button><button class="btn" type="button" id="dHier">Mein Standort</button></div>
+<p id="dMsg" role="status"></p><div id="dListe" class="treffer"></div>
+<label>Gewählte Praxis<input id="dZiel" placeholder="Auswählen oder selbst eintragen"></label>
+</fieldset>
+<fieldset><legend>2. Anliegen</legend>
+<div class="suche"><label>Was brauchen Sie?<select id="dWas"><option>Termin in der Praxis</option><option>Videosprechstunde</option><option>Rückruf vom Arzt</option><option value="Folgerezept">Folgerezept für ein Dauermedikament</option><option>Überweisung</option><option>Krankschreibung</option><option>Frage zu einem Befund</option></select></label><label>Waren Sie schon einmal dort?<select id="dNeu"><option>Ja, ich bin dort Patient</option><option>Nein, ich bin neu</option></select></label></div>
+<div class="suche"><label>Name<input id="dName" autocomplete="name"></label><label>Geburtsdatum<input id="dGeb" placeholder="TT.MM.JJJJ" autocomplete="bday" inputmode="numeric"></label><label>Telefon für den Rückruf<input id="dTel" type="tel" autocomplete="tel"></label><label>Versicherung<select id="dVers"><option>gesetzlich versichert</option><option>privat versichert</option><option>Selbstzahler</option></select></label></div>
+<label>Wann passt es Ihnen?<input id="dWann" placeholder="zum Beispiel vormittags, ab Dienstag"></label>
+<label>Beschwerden oder Medikament (freiwillig)<textarea id="dText" rows="3" placeholder="Kurz in eigenen Worten"></textarea></label>
+<p class="note">Der Inhalt dieses Feldes kommt nur in den Text zum Vorlesen, Kopieren und Drucken. In die WhatsApp-Nachricht setzen wir ihn nicht ein.</p>
+</fieldset>
+<fieldset><legend>3. Weg wählen</legend>
+<div class="wege"><a class="btn rot" id="dCall" hidden>Anrufen</a><button class="btn" type="button" id="dWa">WhatsApp</button><a class="btn" id="dWeb" target="_blank" rel="noopener" hidden>Website der Praxis</a><button class="btn" type="button" id="dKop">Text kopieren</button><button class="btn" type="button" id="dDru">Drucken</button></div>
+<p id="dAus" role="status"></p><pre id="dVor" aria-label="Vorschau der Anfrage"></pre>
+</fieldset>
+</form>
+
+<h2>WhatsApp, Zoom oder Videosprechstunde?</h2>
+<table class="links"><tr><th>Weg</th><th>Gut für</th><th>Wichtig</th></tr>
+<tr><td><b>Telefon</b></td><td>Fast alles, auch dringende Fragen</td><td>Der einfachste Weg. Die Praxis kennt Sie.</td></tr>
+<tr><td><b>WhatsApp</b></td><td>Termin anfragen, Rückruf erbitten</td><td>Nur, wenn die Praxis es anbietet. Keine Befunde, Fotos oder Beschwerden schicken. Für eine Videosprechstunde auf Kassenkosten ist es nicht zugelassen.</td></tr>
+<tr><td><b>Zoom</b></td><td>Vorträge, Kurse, Selbsthilfegruppen</td><td>Steht nicht auf der Liste der zugelassenen Videodienste. Kassenärzte dürfen es für die Sprechstunde nicht nutzen.</td></tr>
+<tr><td><b>Zugelassener Videodienst</b></td><td>Das Gespräch mit dem Arzt</td><td>Die Praxis schickt Ihnen einen Link. Sie öffnen ihn am Handy, mehr brauchen Sie nicht.</td></tr></table>
+
+{{fragen}}
+
+<h2 id="arzt-werden">Für Ärztinnen und Ärzte: hier online erreichbar sein</h2>
+<p>Sie bieten Gespräche per Telefon, Video oder WhatsApp an? Dann tragen wir Ihre Praxis oben auf dieser Seite ein. Wir prüfen vorher Zulassung und Videodienst.</p>
+<form class="mit" data-betreff="Arzt online: Praxis eintragen">
+<div class="suche"><label>Praxis und Name<input name="Praxis und Name" required autocomplete="organization"></label><label>Fachrichtung<input name="Fachrichtung" required></label><label>Ort<input name="Ort" required autocomplete="address-level2"></label><label>Telefon<input name="Telefon" type="tel" required autocomplete="tel"></label><label>WhatsApp-Nummer (freiwillig)<input name="WhatsApp" type="tel"></label><label>Link zur Videosprechstunde<input name="Videosprechstunde" type="url" placeholder="https://"></label><label>Zugelassener Videodienst<input name="Videodienst"></label><label>Online-Zeiten<input name="Online-Zeiten" placeholder="Mo bis Fr, 9 bis 12 Uhr"></label><label>Zuständige Ärztekammer<input name="Ärztekammer" required></label></div>
+<label class="ja"><input type="checkbox" required><span>Ich bin approbiert, und die Angaben dürfen auf dieser Seite erscheinen.</span></label>
+<div class="wege"><button class="btn rot" type="submit">Eintrag per E-Mail senden</button></div><p role="status"></p>
+</form>

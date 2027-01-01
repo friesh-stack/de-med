@@ -1,0 +1,58 @@
+<p class="lead">Apotheke in der Nähe wählen, Bestellzettel ausfüllen, per WhatsApp, E-Mail oder Telefon vorbestellen. Die Apotheke bestätigt und liefert oder legt alles bereit.</p>
+<div class="wege"><a class="btn rot" href="#bestellen">Jetzt bestellen</a><a class="btn" href="#rezept">E-Rezept einlösen</a><a class="btn" href="#formulare">Formulare</a><a class="btn" href="https://www.aponet.de/notdienstsuche" target="_blank" rel="noopener">Notdienst-Apotheke</a></div>
+<div id="partner" data-art="apotheken" hidden></div>
+
+<h2 id="bestellen">Bestellen in Ihrer Apotheke</h2>
+<p>Die Bestellung schicken Sie selbst ab. Wir bekommen und speichern sie nicht. Sie gilt erst, wenn die Apotheke sie bestätigt.</p>
+<form id="dForm" data-art="apotheke" autocomplete="on">
+<fieldset><legend>1. Apotheke wählen</legend>
+<div class="suche"><label>Postleitzahl oder Ort<input id="dOrt" autocomplete="postal-code" placeholder="26121 oder Oldenburg"></label><button class="btn rot" type="button" id="dSuch">Apotheken suchen</button><button class="btn" type="button" id="dHier">Mein Standort</button></div>
+<p id="dMsg" role="status"></p><div id="dListe" class="treffer"></div>
+<label>Gewählte Apotheke<input id="dZiel" placeholder="Auswählen oder selbst eintragen"></label>
+</fieldset>
+<fieldset><legend>2. Was brauchen Sie?</legend>
+<div id="dZeilen"></div><button class="btn" type="button" id="dMehr">Weiteres Mittel</button>
+<p class="note">Die PZN ist die achtstellige Nummer auf der Packung. Damit findet die Apotheke genau das richtige Mittel.</p>
+</fieldset>
+<fieldset><legend>3. Abholen oder liefern lassen</legend>
+<div class="suche"><label>Wie soll es zu Ihnen kommen?<select id="dLief"><option value="ab">Ich hole es ab</option><option value="bo">Bitte liefern (Botendienst)</option></select></label><label>Name<input id="dName" autocomplete="name"></label><label>Telefon<input id="dTel" type="tel" autocomplete="tel"></label><label id="dAdrL" hidden>Lieferadresse<input id="dAdr" autocomplete="street-address"></label><label>Wunschzeit<input id="dWann" placeholder="zum Beispiel heute ab 16 Uhr"></label></div>
+<label>Hinweis für die Apotheke (freiwillig)<textarea id="dText" rows="2" placeholder="zum Beispiel: Allergie gegen Penicillin, schwanger, Medikament für ein Kind"></textarea></label>
+</fieldset>
+<fieldset><legend>4. Absenden</legend>
+<label class="ja"><input type="checkbox" id="dOk"><span>Ich weiß, dass WhatsApp und normale E-Mails nicht für Gesundheitsdaten gedacht sind, und möchte sie trotzdem nutzen. Ohne Haken bleiben Telefon und Ausdruck.</span></label>
+<div class="wege"><a class="btn rot" id="dCall" hidden>Anrufen</a><button class="btn" type="button" id="dWa">WhatsApp</button><button class="btn" type="button" id="dMail">E-Mail</button><a class="btn" id="dWeb" target="_blank" rel="noopener" hidden>Shop oder Website</a><button class="btn" type="button" id="dKop">Text kopieren</button><button class="btn" type="button" id="dDru">Bestellzettel drucken</button></div>
+<p id="dAus" role="status"></p><pre id="dVor" aria-label="Vorschau der Bestellung"></pre>
+</fieldset>
+</form>
+
+<h2 id="rezept">E-Rezept einlösen: vier Wege</h2>
+<div class="wahl"><div><h3>Gesundheitskarte</h3><p>In der Apotheke einstecken, fertig. Das klappt auch, wenn jemand anderes Ihre Karte mitbringt.</p></div><div><h3>E-Rezept-App</h3><p>Mit der App der gematik schicken Sie das Rezept an eine Apotheke vor Ort oder eine Versandapotheke.</p></div><div><h3>App der Apotheke</h3><p>Karte ans Handy halten (CardLink). Dafür brauchen Sie die sechsstellige Nummer vorn auf der Karte.</p></div><div><h3>Ausdruck</h3><p>Die Praxis druckt Ihnen den Rezeptcode aus. Die Apotheke scannt ihn.</p></div></div>
+<p><b>Schicken Sie den Rezeptcode nicht an Fremde.</b> Wer ihn hat, kann das Rezept einlösen.</p>
+
+<h3>Was muss ich zuzahlen?</h3>
+<p>Seit dem 1. Januar 2027 zahlen gesetzlich Versicherte 10 Prozent des Preises, mindestens 7,50 Euro und höchstens 15 Euro je Mittel. Nie mehr, als das Mittel kostet. Kinder und Jugendliche unter 18 Jahren zahlen nichts.</p>
+<div class="suche"><label>Preis der Packung in Euro<input id="zPreis" inputmode="decimal" placeholder="40"></label><p id="zAus" role="status"><b>Ihre Zuzahlung erscheint hier.</b></p></div>
+
+<h2 id="versand">Bei einer Versandapotheke bestellen</h2>
+<p>So erkennen Sie eine echte Apotheke:</p>
+<ol><li>Auf der Seite steht das EU-Sicherheitslogo mit der Flagge des Landes.</li><li>Tippen Sie darauf. Es muss sich das Register der Behörde öffnen, bei deutschen Apotheken beim BfArM.</li><li>Im Impressum stehen Name und Anschrift der Apotheke.</li></ol>
+<p><b>Finger weg</b>, wenn ein Shop rezeptpflichtige Mittel ohne Rezept verkauft. Das ist verboten, und oft sind es Fälschungen.</p>
+<div class="wege"><a class="btn" href="https://www.bfarm.de/DE/Arzneimittel/Arzneimittelinformationen/Versandhandels-Register/_node.html" target="_blank" rel="noopener">Register beim BfArM öffnen</a></div>
+
+<h2 id="formulare">Formulare zum Ausfüllen und Drucken</h2>
+<details><summary>Vollmacht: Jemand holt Medikamente für mich ab</summary><form class="druck" data-titel="Vollmacht zum Abholen von Medikamenten"><div class="suche"><label>Ich (Name)<input name="ich" autocomplete="name"></label><label>Geburtsdatum<input name="geb" placeholder="TT.MM.JJJJ"></label><label>Anschrift<input name="adr" autocomplete="street-address"></label><label>bevollmächtige (Name)<input name="wer"></label><label>Apotheke<input name="apo"></label><label>Gültig bis<input name="bis" placeholder="TT.MM.JJJJ"></label></div><div class="wege"><button class="btn rot" type="submit">Vollmacht drucken</button></div></form></details>
+<details><summary>Medikamentenplan: Was nehme ich wann?</summary><form class="druck" data-titel="Mein Medikamentenplan"><div class="suche"><label>Name<input name="ich" autocomplete="name"></label><label>Geburtsdatum<input name="geb" placeholder="TT.MM.JJJJ"></label></div><div id="pZeilen"></div><div class="wege"><button class="btn" type="button" id="pMehr">Weiteres Mittel</button><button class="btn rot" type="submit">Plan drucken</button></div><p class="note">Tragen Sie nur ein, was Ihr Arzt verordnet hat oder was Sie regelmäßig nehmen. Wer mindestens drei verordnete Medikamente nimmt, kann in der Praxis den amtlichen Medikationsplan verlangen.</p></form></details>
+<details><summary>Folgerezept bei der Praxis anfragen</summary><p>Ihr Dauermedikament geht zu Ende? <a href="arzt-online.html?was=Folgerezept#anfrage">Anfrage an die Praxis schreiben</a>. Das E-Rezept kommt dann direkt auf Ihre Gesundheitskarte.</p></details>
+
+<h2>Apotheken-Notdienst</h2>
+<p>Nachts und an Feiertagen: <a href="tel:08000022833">0800 00 22833</a> (kostenlos) oder die <a href="https://www.aponet.de/notdienstsuche" target="_blank" rel="noopener">Suche auf aponet.de</a>. Die Apotheke darf dann 2,50 Euro Notdienstgebühr berechnen.</p>
+
+{{fragen}}
+
+<h2 id="apotheke-werden">Für Apotheken: hier bestellbar sein</h2>
+<p>Sie nehmen Bestellungen per WhatsApp, E-Mail oder im eigenen Shop an? Dann tragen wir Sie oben auf dieser Seite ein. Der Eintrag kostet nichts, und wir nehmen keine Rezepte an.</p>
+<form class="mit" data-betreff="Apotheke online: Apotheke eintragen">
+<div class="suche"><label>Name der Apotheke<input name="Apotheke" required autocomplete="organization"></label><label>Inhaberin oder Inhaber<input name="Inhaber" required></label><label>Anschrift<input name="Anschrift" required autocomplete="street-address"></label><label>Telefon<input name="Telefon" type="tel" required autocomplete="tel"></label><label>WhatsApp-Nummer (freiwillig)<input name="WhatsApp" type="tel"></label><label>E-Mail für Bestellungen<input name="Bestell-E-Mail" type="email"></label><label>Shop (freiwillig)<input name="Shop" type="url" placeholder="https://"></label><label>Botendienst: Gebiet und Zeiten<input name="Botendienst"></label><label>Versandhandels-Register<select name="Versandhandel"><option>kein Versandhandel</option><option>im Register des BfArM eingetragen</option></select></label></div>
+<label class="ja"><input type="checkbox" required><span>Die Angaben stimmen und dürfen auf dieser Seite erscheinen.</span></label>
+<div class="wege"><button class="btn rot" type="submit">Eintrag per E-Mail senden</button></div><p role="status"></p>
+</form>

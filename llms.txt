@@ -8,6 +8,8 @@
 - [Abteilungen](https://de-med.de/abteilungen.html): 37 Fachabteilungen erklärt, mit den größten Kliniken
 - [Grippewelle](https://de-med.de/grippewelle.html): Zahlen des RKI je Bundesland, wöchentlich neu
 - [KI-Forschung](https://de-med.de/ki-forschung-medizin.html): Berichte mit Stand und Quelle
+- [Arzt online sprechen](https://de-med.de/arzt-online.html)
+- [Apotheke online bestellen](https://de-med.de/apotheke-online.html)
 - [Die größten Krankenhäuser](https://de-med.de/groesste-krankenhaeuser-deutschland.html)
 - [Universitätskliniken](https://de-med.de/universitaetskliniken-deutschland.html)
 - [Kliniken der höchsten Notfallstufe](https://de-med.de/kliniken-umfassende-notfallversorgung.html)
