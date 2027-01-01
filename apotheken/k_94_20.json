@@ -1,0 +1,6 @@
+{"praxen":[
+{"lat":47.40835,"lon":10.27624,"t":{"name":"Hubertus-Apotheke","addr:street":"Weststraße","addr:housenumber":"11","addr:postcode":"87561","addr:city":"Oberstdorf","contact:phone":"+49 8322 4644","opening_hours":"Mo-Fr 08:00-12:30,14:00-18:00; Sa 08:00-12:30"}},
+{"lat":47.40966,"lon":10.2779,"t":{"name":"Engel-Apotheke","addr:street":"Nebelhornstraße","addr:housenumber":"1","addr:postcode":"87561","addr:city":"Oberstdorf","phone":"+49 8322 2121","website":"https://www.engel-apotheke-oberstdorf.de/","opening_hours":"Mo-Sa 08:00-12:30; Mo-Fr 14:00-18:00"}},
+{"lat":47.41277,"lon":10.2764,"t":{"name":"Vallis Apotheke","addr:street":"Poststraße","addr:housenumber":"10","addr:postcode":"87561","addr:city":"Oberstdorf","phone":"+49 8322 940700","website":"https://www.vallis-apotheke.de","opening_hours":"Mo-Fr 08:00-18:30; Sa 08:00-13:00","email":"info@vallis-apotheke.de"}},
+{"lat":47.45872,"lon":10.27242,"t":{"name":"Kur Apotheke","opening_hours":"Mo-Fr 08:30-13:00,14:00-18:00; Sa 08:30-12:30"}}
+]}

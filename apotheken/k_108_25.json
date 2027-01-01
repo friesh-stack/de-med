@@ -1,0 +1,11 @@
+{"praxen":[
+{"lat":54.09496,"lon":12.75533,"t":{"name":"Rats-Apotheke","addr:street":"Karl-Marx-Straße","addr:housenumber":"31a","addr:postcode":"18465","addr:city":"Tribsees","phone":"+49 38320 618 0","website":"https://apotheke-grimmen.de/rats-apotheke/"}},
+{"lat":54.11013,"lon":12.66023,"t":{"name":"Recknitztal-Apotheke","phone":"+49 38229 7020","opening_hours":"Mo,Tu,Th,Fr 08:00-18:00; We 08:00-13:00; Sa 08:00-11:00"}},
+{"lat":54.15425,"lon":12.57318,"t":{"name":"Rats-Apotheke","addr:street":"Am Markt","addr:housenumber":"27","addr:postcode":"18337","addr:city":"Marlow"}},
+{"lat":54.20086,"lon":12.88599,"t":{"name":"Markt-Apotheke","addr:street":"Am Markt","addr:housenumber":"8","addr:postcode":"18461","addr:city":"Richtenberg","phone":"+49 38322 2 35","website":"https://www.markt-apotheke-richtenberg.de/","opening_hours":"Mo-Fr 08:00-18:00, Su 09:00-11:00","email":"apotheke.schiebol@t-online.de"}},
+{"lat":54.27105,"lon":12.80907,"t":{"name":"Apotheke Velgast","addr:street":"Straße der Jugend","addr:housenumber":"37","phone":"+49 38324 384"}},
+{"lat":54.35663,"lon":12.72046,"t":{"name":"Bodden-Apotheke","addr:street":"Blaue Wiese","addr:housenumber":"4","addr:postcode":"18356","addr:city":"Barth","contact:phone":"+49 3823 189036","contact:website":"https://www.bodden-apotheke-barth.de","opening_hours":"Mo-Fr 08:00-18:00; Sa 08:00-12:00; Su,PH off","contact:email":"bodden-apotheke@t-online.de"}},
+{"lat":54.36528,"lon":12.72683,"t":{"name":"Ostsee-Apotheke","addr:street":"Reifergang","addr:housenumber":"5","addr:postcode":"18356","addr:city":"Barth","contact:phone":"+49 38231 3833","contact:website":"https://www.ostsee-apotheke.com","opening_hours":"Mo,Tu,Th,Fr 08:00-18:00; We 08:00-13:00; Sa 08:00-12:00; Su,PH off","contact:email":"info@ostseeapotheke-barth.de"}},
+{"lat":54.43717,"lon":12.68348,"t":{"name":"Strand-Apotheke","addr:street":"Strandstraße","addr:housenumber":"44","addr:postcode":"18374","addr:city":"Zingst","phone":"+49 38232 15201","website":"https://www.strandapotheke-zingst.de/","opening_hours":"Mo-Fr 08:00-18:00; Sa 09:00-12:00"}},
+{"lat":54.44424,"lon":12.57691,"t":{"name":"Adler-Apotheke","addr:street":"Strandstraße","addr:housenumber":"17","addr:postcode":"18375","addr:city":"Prerow","phone":"+49 38233 60192","opening_hours":"Mo,Tu,Th,Fr 08:00-12:00, 14:00-18:00; We 08:00-15:00"}}
+]}

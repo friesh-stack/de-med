@@ -1,0 +1,8 @@
+{"praxen":[
+{"lat":49.65111,"lon":6.4412,"t":{"name":"Moselapotheke","addr:street":"Wiesenstraße","addr:housenumber":"4","addr:postcode":"54453","addr:city":"Nittel","phone":"+49658491550","website":"http://www.mosel-apotheke-nittel.de/","opening_hours":"Mo,Tu,Th,Fr 08:30-13:00,14:00-18:00; We 08:30-13:00; Sa 09:00-13:00","email":"info@mosel-apotheke-nittel.de"}},
+{"lat":49.84589,"lon":6.45629,"t":{"name":"Erlenapotheke"}},
+{"lat":49.84656,"lon":6.45442,"t":{"name":"Elisabeth Apotheke","addr:street":"Prümzurlayer Straße","addr:housenumber":"13","addr:postcode":"54666","addr:city":"Irrel","phone":"+49 6525 9 27 70","website":"https://www.elisabeth-apotheke-irrel.de/","opening_hours":"Mo-Tu 08:30-18:00; We 08:30-13:00; Th-Fr 08:30-18:00; Sa 09:00-12:00","email":"eliapo@web.de"}},
+{"lat":49.85234,"lon":6.35794,"t":{"name":"Kur-Apotheke","addr:street":"Neuerburger Straße","addr:housenumber":"18","addr:postcode":"54669","addr:city":"Bollendorf","contact:phone":"+49 6526 300","contact:website":"http://www.kur-apo-bollendorf.de/","opening_hours":"Mo,Tu 08:00-19:00; We 08:00-14:00; Th,Fr 08:00-18:30; Sa 08:00-13:00"}},
+{"lat":49.94516,"lon":6.33317,"t":{"name":"Marien Apotheke Mettendorf","addr:street":"Enztalstraße","addr:housenumber":"17","addr:postcode":"54675","addr:city":"Mettendorf"}},
+{"lat":49.53161,"lon":6.38196,"t":{"name":"Römer Apotheke","contact:phone":"+49 6866 262","contact:website":"http://www.roemer-apotheke-nennig.de/","opening_hours":"Mo-Fr 08:30-12:30,14:30-18:30; Sa 08:30-12:30","contact:email":"info@roemer-apotheke-nennig.de"}}
+]}

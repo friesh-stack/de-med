@@ -1,0 +1,5 @@
+{"praxen":[
+{"lat":51.01433,"lon":5.89917,"t":{"name":"West Apotheke","addr:street":"Sittarder Straße","addr:housenumber":"30","addr:postcode":"52538","addr:city":"Selfkant","phone":"+49 2456 823","website":"https://www.westapotheke-selfkant.de/"}},
+{"lat":51.02773,"lon":5.98989,"t":{"name":"Ginko Apotheke","addr:street":"Waldfeuchter Straße","addr:housenumber":"4-6","addr:postcode":"52538","addr:city":"Gangelt","phone":"+49 2454 937200"}},
+{"lat":51.06408,"lon":5.99172,"t":{"name":"Rosen Apotheke","addr:street":"Brabanter Straße","addr:housenumber":"27","addr:postcode":"52525","addr:city":"Waldfeucht","phone":"+49 2455 2008","opening_hours":"Mo-Fr 08:30-13:00,14:00-18:30"}}
+]}

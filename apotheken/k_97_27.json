@@ -1,0 +1,16 @@
+{"praxen":[
+{"lat":48.55488,"lon":13.63485,"t":{"name":"Hafner","opening_hours":"Sa 08:00-12:30; Mo-Fr 07:45-12:45,13:30-18:30"}},
+{"lat":48.57293,"lon":13.67388,"t":{"name":"Apotheke am Berg","addr:street":"Marktstraße","addr:housenumber":"40","addr:postcode":"94107","addr:city":"Untergriesbach","contact:phone":"+49 8593 246"}},
+{"lat":48.57362,"lon":13.66835,"t":{"name":"Apotheke am hohen Markt"}},
+{"lat":48.6014,"lon":13.78946,"t":{"name":"Arnika-Apotheke"}},
+{"lat":48.66766,"lon":13.51019,"t":{"name":"St.-Ulrich-Apotheke"}},
+{"lat":48.7022,"lon":13.79195,"t":{"name":"Heilig-Geist-Apotheke","addr:street":"Passauer Straße","addr:housenumber":"8","addr:postcode":"94139","addr:city":"Breitenberg","opening_hours":"Mo-Fr 08:00-12:00,14:00-18:00; Sa 08:00-12:00; Su off"}},
+{"lat":48.73017,"lon":13.60093,"t":{"name":"Marien-Apotheke","addr:street":"Marktplatz","addr:housenumber":"20","addr:postcode":"94065","addr:city":"Waldkirchen","phone":"+49 8581 8617","opening_hours":"Mo-Fr 10:00-13:00,14:00-18:00; Sa 10:00-13:00"}},
+{"lat":48.73033,"lon":13.60134,"t":{"name":"Apotheke Goldener Steig","addr:street":"Marktplatz","addr:housenumber":"23","addr:postcode":"94065","addr:city":"Waldkirchen","phone":"+49 8581 96210","website":"https://www.apotheke-waldkirchen.de/"}},
+{"lat":48.73148,"lon":13.60045,"t":{"name":"Neue Apotheke"}},
+{"lat":48.74707,"lon":13.7481,"t":{"name":"Dreisessel Apotheke","addr:street":"Dreisesselstraße","addr:housenumber":"41","addr:postcode":"94089","addr:city":"Neureichenau","contact:phone":"+49 8583 96090","website":"https://dreisesselapotheke.de/","opening_hours":"Mo-Fr 08:00-13:00,14:00-18:00; We 08:00-13:00,14:00-19:00; Sa 08:00-12:00"}},
+{"lat":48.80639,"lon":13.54708,"t":{"name":"Marien Apotheke","addr:street":"Bahnhofstraße","addr:housenumber":"8","addr:postcode":"94078","addr:city":"Freyung","opening_hours":"Mo-Fr 08:00-18:00; Sa 08:00-12:00; PH off"}},
+{"lat":48.80772,"lon":13.54653,"t":{"name":"Neue Apotheke","addr:street":"Schulgasse","addr:housenumber":"5","addr:postcode":"94078","addr:city":"Freyung","opening_hours":"Mo-Fr 08:00-18:30; Sa 08:00-12:30; PH off"}},
+{"lat":48.80804,"lon":13.54764,"t":{"name":"Stadt-Apotheke Freyung","opening_hours":"Mo-Fr 08:00-18:30; Sa 08:00-12:30; PH off"}},
+{"lat":48.887,"lon":13.58368,"t":{"name":"Lusen-Apotheke","website":"https://apotheke-mauth.de/","opening_hours":"Mo,Tu 08:00-13:00,14:00-18:00; We 08:00-13:00; Th,Fr 08:00-13:00,14:00-18:00; Sa 08:00-12:00"}}
+]}

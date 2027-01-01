@@ -1,0 +1,18 @@
+{"praxen":[
+{"lat":51.61848,"lon":14.59343,"t":{"name":"Post-Apotheke","addr:street":"Forster Straße","addr:housenumber":"18","addr:postcode":"03159","addr:city":"Döbern","phone":"+49 35600 30430","website":"http://www.post-apotheke-doebern.de/","opening_hours":"Mo-Fr 08:00-18:00;Sa 09:00-12:00"}},
+{"lat":51.62145,"lon":14.5904,"t":{"name":"Hirsch-Apotheke","addr:street":"Forster Straße","addr:housenumber":"62","addr:postcode":"03159","addr:city":"Döbern","phone":"+49 35600 6378","opening_hours":"Mo-Fr 08:00-18:00;Sa 09:00-12:00"}},
+{"lat":51.74271,"lon":14.64647,"t":{"name":"Hufeland-Apotheke"}},
+{"lat":51.7428,"lon":14.64574,"t":{"name":"Rosenapotheke"}},
+{"lat":51.74461,"lon":14.64343,"t":{"name":"Apotheke Cottbuser Straße","addr:street":"Cottbuser Straße","addr:housenumber":"26","addr:postcode":"03149","addr:city":"Forst (Lausitz)","phone":"+49 3562 6433","website":"https://www.apotheke-cottbuser-strasse.de/","opening_hours":"Mo-Fr 08:00-18:00; Sa 08:00-12:00","email":"info@apotheke-cottbuser-strasse.de"}},
+{"lat":51.94644,"lon":14.70412,"t":{"name":"Alexander-Tschirch-Apotheke","phone":"+49 3561 2387","website":"https://www.alexander-tschirch-apotheke.de/","opening_hours":"Mo-Fr 08:00-18:00; Sa 09:00-12:00"}},
+{"lat":51.95165,"lon":14.67648,"t":{"name":"Schiller Apotheke","phone":"+49 3561 540727","website":"https://www.schiller-apotheke-guben.de/","opening_hours":"Mo-Fr 08:00-18:00"}},
+{"lat":51.95186,"lon":14.71496,"t":{"name":"Stadtapotheke"}},
+{"lat":51.95318,"lon":14.71377,"t":{"name":"Neiße Apotheke","phone":"+49 3561 49215","website":"http://www.neisseapotheke-guben.de/","email":"neisse@neisse-apotheke.de"}},
+{"lat":51.95321,"lon":14.68265,"t":{"name":"Fuchs Apotheke","addr:street":"Klaus-Herrmann-Straße","addr:housenumber":"19","addr:postcode":"03172","addr:city":"Guben","phone":"+49 3561 52062","website":"https://www.fuchs-apotheke-guben.de/","opening_hours":"Mo-Fr 08:00-18:00; Sa 09:00-12:00","email":"info@fuchs-apotheke-guben.de"}},
+{"lat":51.50281,"lon":14.64098,"t":{"name":"Flora"}},
+{"lat":51.50358,"lon":14.63943,"t":{"name":"Löwen-Apotheke","addr:street":"Berliner Straße","addr:housenumber":"2","phone":"+49 3576 207752","website":"https://www.loewen-apotheke-weisswasser.de","opening_hours":"Mo-Fr 08:00-18:00; Sa 09:00-12:00; PH off"}},
+{"lat":51.50547,"lon":14.64658,"t":{"name":"Adler-Apotheke","addr:street":"Karl-Marx-Straße","addr:housenumber":"19","addr:postcode":"02943","addr:city":"Weißwasser/O.L."}},
+{"lat":51.51575,"lon":14.71704,"t":{"name":"Heide-Apotheke","addr:street":"Geschwister-Scholl-Straße","addr:housenumber":"5","addr:postcode":"02957","addr:city":"Krauschwitz","contact:phone":"+49 35771 69550","website":"https://www.apotheke-krauschwitz.de","opening_hours":"Mo-Fr 08:00-18:00, Sa 08:00-11:00; PH off"}},
+{"lat":51.53919,"lon":14.53254,"t":{"name":"Linden-Apotheke","addr:street":"Strugaaue","addr:housenumber":"6","addr:postcode":"02959","addr:city":"Schleife","contact:phone":"+49 35773 71203","contact:website":"http://www.linden-apotheke-schleife.de","opening_hours":"Mo-Fr 08:00-12:30,14:00-18:00; Sa 09:00-12:00; Su,PH off","contact:email":"fred.conrad-schleife@t-online.de","delivery":"yes"}},
+{"lat":51.54657,"lon":14.72003,"t":{"name":"Marktapotheke","addr:street":"Kirchstraße","addr:housenumber":"71","addr:postcode":"02953","addr:city":"Bad Muskau","opening_hours":"Mo-Fr 08:00-18:00; Sa 09:00-12:00"}}
+]}

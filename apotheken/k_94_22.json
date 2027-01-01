@@ -1,0 +1,13 @@
+{"praxen":[
+{"lat":47.44022,"lon":11.26542,"t":{"name":"Bahnhof-Apotheke","addr:street":"Bahnhofplatz","addr:housenumber":"10","addr:postcode":"82481","addr:city":"Mittenwald","opening_hours":"Mo-Fr 08:30-18:00, Sa 08:30-13:00"}},
+{"lat":47.44196,"lon":11.26026,"t":{"name":"Apotheke im Goethehaus","addr:street":"Obermarkt","addr:housenumber":"2","addr:postcode":"82481","addr:city":"Mittenwald","opening_hours":"Mo,Tu 08:30-18:30; We-Fr 08:30-12:30,14:00-18:30; Sa 08:30-12:30; PH,Su off"}},
+{"lat":47.47762,"lon":11.02347,"t":{"name":"Zugspitz-Apotheke","addr:street":"Unterer Dorfplatz","addr:housenumber":"1","addr:postcode":"82491","addr:city":"Grainau","phone":"+49 8821 8832","website":"https://www.zugspitz-apotheke.de/","email":"info@zugspitz-apotheke.de"}},
+{"lat":47.49172,"lon":11.08668,"t":{"name":"Promenade-Apotheke","addr:street":"Alpspitzstraße","addr:housenumber":"1","addr:postcode":"82467","addr:city":"Garmisch-Partenkirchen","opening_hours":"Mo-Fr 08:30-18:00; Sa 08:30-12:30"}},
+{"lat":47.49234,"lon":11.10764,"t":{"name":"Dreitorspitz Apotheke","opening_hours":"Mo-Fr 08:30-18:00; Sa 08:30-12:30"}},
+{"lat":47.49289,"lon":11.08652,"t":{"name":"Die Alte Apotheke","addr:street":"Marienplatz","addr:housenumber":"10","addr:postcode":"82467","addr:city":"Garmisch-Partenkirchen","contact:phone":"+49 8821 2050","contact:website":"http://www.alte-apotheke-garmisch.de","opening_hours":"Mo-Fr 08:30-18:00; Sa 08:30-12:30"}},
+{"lat":47.49337,"lon":11.08958,"t":{"name":"St.-Antonius-Apotheke","addr:street":"Klammstraße","addr:housenumber":"1","addr:postcode":"82467","addr:city":"Garmisch-Partenkirchen"}},
+{"lat":47.49337,"lon":11.09684,"t":{"name":"Bahnhof-Apotheke","opening_hours":"Mo-Fr 08:30-18:00; Sa 08:30-12:00"}},
+{"lat":47.49365,"lon":11.08946,"t":{"name":"St. Martins-Apotheke"}},
+{"lat":47.49395,"lon":11.11116,"t":{"name":"Ludwigs-Apotheke","addr:street":"Ludwigstraße","addr:housenumber":"50","addr:postcode":"82467","addr:city":"Garmisch-Partenkirchen","phone":"+4988214897","website":"https://www.ludwigs-apotheke-partenkirchen.de/","opening_hours":"Mo-Fr 08:30-18:00, Sa 08:30-12:30","email":"info@ludwigs-apotheke-partenkirchen.de"}},
+{"lat":47.49419,"lon":11.10421,"t":{"name":"Enzian Apotheke","addr:street":"Rathausplatz","addr:housenumber":"2","addr:postcode":"82467","addr:city":"Garmisch-Partenkirchen","phone":"+49 8821 942030","opening_hours":"Mo-Fr 08:30-18:00; Sa 09:00-12:30"}}
+]}

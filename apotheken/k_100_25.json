@@ -1,0 +1,7 @@
+{"praxen":[
+{"lat":50.41887,"lon":12.97024,"t":{"name":"Adler-Apotheke","addr:street":"Markt","addr:housenumber":"1","addr:postcode":"09484","addr:city":"Kurort Oberwiesenthal","contact:phone":"+49 37348 8626","contact:website":"https://adler-apotheke-oberwiesenthal.de/","opening_hours":"Mo,Tu,Th,Fr 08:00-12:00,14:00-17:00; Sa 09:00-12:00; We 08:00-14:00","contact:email":"info@adler-apotheke-oberwiesenthal.de"}},
+{"lat":50.43721,"lon":12.70629,"t":{"name":"Doc Morris Apotheke"}},
+{"lat":50.43727,"lon":12.70641,"t":{"name":"Glück Auf Apotheke","addr:street":"Eibenstocker Straße","addr:housenumber":"70","addr:postcode":"08349","addr:city":"Johanngeorgenstadt","contact:phone":"+49 3773 50005"}},
+{"lat":50.47388,"lon":12.76062,"t":{"name":"Land-Apotheke","addr:street":"Dorfberg","addr:housenumber":"8","addr:postcode":"08359","contact:phone":"+49 37756 179088","opening_hours":"Mo-Fr 08:30-18:30; Sa 08:30-12:00"}},
+{"lat":50.49731,"lon":12.60081,"t":{"name":"Galenos Apotheke","addr:street":"Schneeberger Straße","addr:housenumber":"13A","addr:postcode":"08309","addr:city":"Eibenstock","contact:phone":"+49 37752 4122","website":"https://www.galenos-apotheke-eibenstock.de","email":"galenos-apotheke-eibenstock@t-online.de"}}
+]}

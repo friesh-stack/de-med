@@ -1,0 +1,12 @@
+{"praxen":[
+{"lat":52.11534,"lon":12.45818,"t":{"name":"Park-Apotheke","addr:street":"Gliener Straße","addr:housenumber":"1","addr:postcode":"14827","addr:city":"Wiesenburg/Mark"}},
+{"lat":52.172,"lon":12.37476,"t":{"name":"Linden Apotheke","addr:street":"Chausseestraße","addr:housenumber":"53","addr:postcode":"14828","addr:city":"Görzke"}},
+{"lat":52.38396,"lon":12.3759,"t":{"name":"Hirsch-Apotheke","addr:street":"Ernst-Thälmann-Straße","addr:housenumber":"6","addr:postcode":"14789","addr:city":"Wusterwitz","phone":"+49 33839 220","website":"https://www.hirsch-apotheke-wusterwitz.de/","opening_hours":"Mo-Fr 08:00-18:00; Sa 08:00-12:00"}},
+{"lat":52.38816,"lon":12.40835,"t":{"name":"Apotheke am Südtor","addr:street":"Am Südtor","addr:housenumber":"4","addr:postcode":"14774","addr:city":"Brandenburg an der Havel","phone":"+49 3381 801282","website":"https://apo-am-suedtor.de","opening_hours":"Mo-Fr 08:00-18:00;Sa 08:00-12:00"}},
+{"lat":52.49647,"lon":12.45629,"t":{"name":"Sonnen-Apotheke","addr:street":"Dammstraße","addr:housenumber":"16","addr:postcode":"14798","addr:city":"Havelsee"}},
+{"lat":52.11582,"lon":12.07307,"t":{"name":"Linden-Apotheke","contact:phone":"+49 39245 91465","contact:website":"https://apo2u.com/ojkh/","opening_hours":"Mo,Tu,Th,Fr 08:00-18:00; We 08:00-13:00","contact:email":"dreilindenapo@gmx.de"}},
+{"lat":52.39929,"lon":12.15441,"t":{"name":"Sonnen-Apotheke","contact:phone":"+49 3933 3679","contact:website":"https://www.apotheken.de/39307/Genthin/sonnen-apotheke/","opening_hours":"Mo-Fr 08:00-18:00;Sa 09:00-12:00"}},
+{"lat":52.40538,"lon":12.16534,"t":{"name":"Einhorn-Apotheke","addr:street":"Karower Straße","addr:housenumber":"2B","addr:postcode":"39307","addr:city":"Genthin","contact:phone":"+49 3933 93270","contact:website":"https://www.einhorn-genthin.de/","contact:email":"bestellung@einhorn-genthin.de"}},
+{"lat":52.40618,"lon":12.15713,"t":{"name":"Adler-Apotheke","addr:street":"Marktplatz","addr:housenumber":"1","addr:postcode":"39307","addr:city":"Genthin","contact:phone":"+49 3933 3880","contact:website":"http://www.adler-apotheke-genthin.de/","opening_hours":"Mo-Fr 08:00-18:00; Sa 09:00-12:00","contact:email":"adler_apotheke@yahoo.de"}},
+{"lat":52.49916,"lon":12.02411,"t":{"name":"Kloster-Apotheke","addr:street":"Marktstraße","addr:housenumber":"10","addr:postcode":"39319","addr:city":"Jerichow","contact:phone":"+49 39343 201","opening_hours":"Mo-Fr 08:00-12:30,14:00-18:00; We 08:00-12:30","contact:email":"mfehrig@gmx.de"}}
+]}

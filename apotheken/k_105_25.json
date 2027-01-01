@@ -1,0 +1,23 @@
+{"praxen":[
+{"lat":52.53945,"lon":12.99803,"t":{"name":"Elstal-Apotheke","addr:street":"Rosa-Luxemburg-Allee","addr:housenumber":"30","addr:postcode":"14641","addr:city":"Wustermark","phone":"+49 33234 24151","opening_hours":"Mo,Tu,Th,Fr 08:30-19:00; We 08:30-18:00; Sa 08:30-13:00"}},
+{"lat":52.54699,"lon":12.93881,"t":{"name":"Wustermarker Apotheke","opening_hours":"Mo,Tu,Th 08:30-19:00,09:00-18:00; We,Fr 08:30-18:00; Sa 09:00-13:00"}},
+{"lat":52.59987,"lon":12.87266,"t":{"name":"Apotheke Ketziner Straße"}},
+{"lat":52.60227,"lon":12.50821,"t":{"name":"Fouque Apotheke","addr:street":"Buckower Straße","addr:housenumber":"8a","addr:postcode":"14715","addr:city":"Nennhausen","phone":"+49 33878 60386"}},
+{"lat":52.60477,"lon":12.87635,"t":{"name":"Neue Apoheke","phone":"+49 3321455265","website":"https://www.apotheke-nauen.de/"}},
+{"lat":52.60681,"lon":12.87749,"t":{"name":"Adler Apotheke","addr:street":"Marktstraße","addr:housenumber":"2","addr:postcode":"14641","addr:city":"Nauen","website":"https://www.adler-apotheke-nauen.de/","opening_hours":"Mo-Fr 08:00-18:00; Sa 09:00-12:00"}},
+{"lat":52.60883,"lon":12.88009,"t":{"name":"Havelland Apotheke","opening_hours":"Mo-Fr 08:00-18:00; Sa 09:00-12:00"}},
+{"lat":52.74192,"lon":12.57943,"t":{"name":"Stadt-Apotheke","addr:street":"Marktstraße","addr:housenumber":"1","addr:postcode":"14662","addr:city":"Friesack","phone":"+49 33235 1402"}},
+{"lat":52.81141,"lon":12.7734,"t":{"name":"Kurfürsten Apotheke","opening_hours":"Mo-Fr 08:00-18:00; Sa 08:00-12:00"}},
+{"lat":52.91334,"lon":12.79327,"t":{"name":"Sonnenapotheke","opening_hours":"Mo-Fr 08:00-17:30"}},
+{"lat":52.91495,"lon":12.78941,"t":{"name":"Neue Apotheke im REIZ","addr:street":"Junckerstraße","addr:housenumber":"26","addr:postcode":"16816","addr:city":"Neuruppin","phone":"+49 3391 5100404","opening_hours":"Mo-Sa 08:00-20:00"}},
+{"lat":52.91814,"lon":12.80156,"t":{"name":"Paulinen Apotheke"}},
+{"lat":52.9191,"lon":12.79696,"t":{"name":"Ruppiner Apotheke","addr:street":"Junckerstraße","addr:housenumber":"10","addr:postcode":"16816","addr:city":"Neuruppin"}},
+{"lat":52.92147,"lon":12.80117,"t":{"name":"Fontane Apotheke","phone":"+49 3391 398302","opening_hours":"Mo-Fr 08:00-18:00"}},
+{"lat":52.92324,"lon":12.80293,"t":{"name":"Zieten Apotheke","addr:street":"Karl-Marx-Straße","addr:housenumber":"50","addr:postcode":"16816","addr:city":"Neuruppin","phone":"+49 3391 2261","opening_hours":"Mo-Fr 08:00-18:00; Sa 09:00-12:00"}},
+{"lat":52.92567,"lon":12.80668,"t":{"name":"Löwen Apotheke","addr:street":"Karl-Marx-Straße","addr:housenumber":"84","addr:postcode":"16816","addr:city":"Neuruppin","phone":"+49 3391 397193","opening_hours":"Mo-Fr 08:00-18:00; Sa 08:00-12:00"}},
+{"lat":52.92736,"lon":12.80841,"t":{"name":"Adler Apotheke","addr:street":"Karl-Marx-Straße","addr:housenumber":"18","addr:postcode":"16816","addr:city":"Neuruppin","phone":"+49 3391 2564","website":"https://www.adler-apotheke-neuruppin.de/","opening_hours":"Mo-Fr 08:00-18:00; Sa 08:00-12:00","email":"adler-apotheke-neuruppin@web.de"}},
+{"lat":52.93187,"lon":12.81315,"t":{"name":"Schlossgarten Apotheke"}},
+{"lat":52.94479,"lon":12.85007,"t":{"name":"Adler Apotheke - Am Alten Rhin","addr:street":"Wulkower Chaussee","addr:housenumber":"2a","addr:postcode":"16827","addr:city":"Alt Ruppin","phone":"+49 3391 771388","website":"https://www.adlerapotheke-glaser.de/index.html","email":"info@adlerapotheke-glaser.de"}},
+{"lat":52.95035,"lon":12.8423,"t":{"name":"Adler Apotheke - Am Alten Rhin","addr:street":"Friedrich-Engels-Straße","addr:housenumber":"11","addr:postcode":"16827","addr:city":"Neuruppin","phone":"+49 3391 771388","website":"https://www.adlerapotheke-glaser.de/"}},
+{"lat":52.9762,"lon":12.98688,"t":{"name":"Lindow Apotheke","addr:street":"Rheinsberger Straße","addr:housenumber":"2","addr:postcode":"16835","addr:city":"Lindow (Mark)"}}
+]}

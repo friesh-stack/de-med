@@ -1,0 +1,17 @@
+{"praxen":[
+{"lat":53.14696,"lon":12.18002,"t":{"name":"ambulanter Pflegedienst","addr:street":"Doerfelstraße","addr:housenumber":"8","addr:postcode":"16928","addr:city":"Pritzwalk"}},
+{"lat":53.14924,"lon":12.1735,"t":{"name":"Hirschapotheke","addr:street":"Perleberger Tor","addr:housenumber":"3","addr:postcode":"16928","addr:city":"Pritzwalk"}},
+{"lat":53.14941,"lon":12.18472,"t":{"name":"Lindenapotheke"}},
+{"lat":53.14944,"lon":12.1772,"t":{"name":"Adlerapotheke","opening_hours":"Mo-Fr 08:00-18:00; Sa 08:30-12:00"}},
+{"lat":53.15345,"lon":12.4777,"t":{"name":"Sonnen-Apotheke","phone":"+49 3394 712636","website":"https://www.sonnen-apotheke-wittstock.de/","opening_hours":"Mo,Tu,Th,Fr 08:00-18:00; We 08:00-13:00"}},
+{"lat":53.16337,"lon":12.48461,"t":{"name":"Löwen-Apotheke","phone":"+49 3394 430113","website":"https://www.apothekewittstock.de/","opening_hours":"Mo-Fr 08:00-18:00; Sa 08:00-12:00"}},
+{"lat":53.16358,"lon":12.48598,"t":{"name":"Adler-Apotheke","addr:street":"Gröperstraße","addr:housenumber":"3","addr:postcode":"16909","addr:city":"Wittstock/Dosse","phone":"+49 3394 433686"}},
+{"lat":53.16445,"lon":12.48551,"t":{"name":"Apotheke am Gröpertor"}},
+{"lat":53.24989,"lon":12.03991,"t":{"name":"Löwen-Apotheke"}},
+{"lat":53.31433,"lon":12.24198,"t":{"name":"Prignitz-Apotheke","phone":"+49 33968 80258","website":"https://www.prignitzapotheke.de/","opening_hours":"Mo-Fr 08:00-18:00; Sa 08:00-12:00; Su off"}},
+{"lat":53.45885,"lon":12.26362,"t":{"name":"Burg-Apotheke","addr:street":"Steinstraße","addr:housenumber":"14","addr:postcode":"19395","addr:city":"Plau am See","phone":"+49 38735 44595","website":"https://www.burg-apotheke-plau.de/","opening_hours":"Mo-Fr 07:30-18:00; Sa 09:00-12:00","email":"burg-apotheke-plau@web.de"}},
+{"lat":53.4589,"lon":12.2617,"t":{"name":"Plawe-Apotheke","addr:street":"Steinstraße","addr:housenumber":"42","addr:postcode":"19395","addr:city":"Plau am See","phone":"+49 38735 42196","website":"https://www.plawe-apotheke.de/","opening_hours":"Mo-Fr 07:30-18:00","email":"plawe-apotheke@web.de"}},
+{"lat":53.46592,"lon":12.0398,"t":{"name":"Alaska-Apotheke","addr:street":"An der Brücke","addr:housenumber":"1","addr:postcode":"19386","addr:city":"Lübz","phone":"+49 38731 5040","contact:website":"https://www.alaska-apo-luebz.de/","opening_hours":"Mo-Fr 08:00-19:00; Sa 08:00-12:00","contact:email":"alaska@luebzer-apotheken.de"}},
+{"lat":53.47525,"lon":12.43049,"t":{"name":"Hubertus-Apotheke","addr:street":"Lange Straße","addr:housenumber":"44","addr:postcode":"17213","addr:city":"Malchow","phone":"+49 3 99 32 1 33 45","website":"https://www.apotheke-malchow.de/","opening_hours":"Mo-Fr 08:00-18:00; Sa 08:00-12:00 \"alle 14 Tage\"","email":"info@apotheke-malchow.de"}},
+{"lat":53.47591,"lon":12.4256,"t":{"name":"Stadt Apotheke Malchow","addr:street":"Güstrower Straße","addr:housenumber":"25","addr:postcode":"17213","addr:city":"Malchow","phone":"+49 39932 19373","website":"https://www.stadtapotheke-malchow.de/","opening_hours":"Mo-Fr 08:00-18:00; Sa 09:00-12:00"}}
+]}

@@ -1,0 +1,16 @@
+{"praxen":[
+{"lat":53.01285,"lon":13.99329,"t":{"name":"Hirsch-Apotheke","addr:street":"Rudolf-Breitscheid-Straße","addr:housenumber":"27","addr:postcode":"16278","addr:city":"Angermünde","contact:phone":"+49 3331 23951","contact:website":"https://www.hirsch-apotheke-angermuende.de/","opening_hours":"Mo-Fr 08:00-18:00; Sa 08:00-12:00; Su,PH off","contact:email":"hirsch-apotheke@cctoll.de"}},
+{"lat":53.11421,"lon":13.51051,"t":{"name":"Löwenzahn-Apotheke","addr:street":"Straße des Friedens","addr:housenumber":"19","addr:postcode":"17268","addr:city":"Templin","phone":"+49 3987 409908","website":"https://www.loewenzahn-apo.de/","opening_hours":"Mo-Fr 08:00-18:00; Sa 09:00-12:00; PH off"}},
+{"lat":53.11711,"lon":13.50581,"t":{"name":"Sonnenapotheke","addr:street":"Friedrich-Engels-Straße","addr:housenumber":"15","addr:postcode":"17268","addr:city":"Templin","phone":"+49 3987 74770","opening_hours":"Mo-Fr 08:00-18:00; Sa 08:00-12:00"}},
+{"lat":53.11784,"lon":13.50524,"t":{"name":"Kastanien-Apotheke","addr:street":"Obere Mühlenstraße","addr:housenumber":"10a","addr:postcode":"17268","addr:city":"Templin","opening_hours":"Mo,Tu,Th,Fr 08:00-18:00; We 08:00-17:00; Sa 08:00-12:00"}},
+{"lat":53.11924,"lon":13.50168,"t":{"name":"Delphin Apotheke","addr:street":"Am Markt","addr:housenumber":"6","addr:postcode":"17268","addr:city":"Templin","website":"https://delphin-apotheke-templin.de/","opening_hours":"Mo-Fr 08:00-18:00; Sa 08:00-12:00"}},
+{"lat":53.11986,"lon":13.50073,"t":{"name":"Adler","addr:street":"Am Markt","addr:housenumber":"1","addr:postcode":"17268","addr:city":"Templin","contact:phone":"+49 3987 2258","opening_hours":"Mo-Fr 08:00-18:00; Sa 08:00-12:00"}},
+{"lat":53.17166,"lon":13.75241,"t":{"name":"Linden-Apotheke","addr:street":"Lindenplatz","addr:housenumber":"6","addr:postcode":"17268","addr:city":"Gerswalde","opening_hours":"Mo-Tu 08:30-18:00, We 08:30-13:00, Th-Fr 08:30-18:00"}},
+{"lat":53.31124,"lon":13.8597,"t":{"name":"Grüne Apotheke"}},
+{"lat":53.31305,"lon":13.85745,"t":{"name":"Grüne Apotheke am Markt","addr:street":"Marktberg","addr:housenumber":"23","addr:postcode":"17291","addr:city":"Prenzlau","phone":"+49 3984 800530","website":"https://www.gesundheitszentrum-kranz.de/","opening_hours":"Mo,Tu,Th 08:00-18:00; We,Fr 08:00-15:00"}},
+{"lat":53.31482,"lon":13.86001,"t":{"name":"Delphin-Apotheke City","addr:street":"Friedrichstraße","addr:housenumber":"10","phone":"+49 3984 804448","website":"https://www.delphinapotheke-prenzlau.de/","opening_hours":"Mo-Fr 08:00-18:00; Sa 08:00-12:00","email":"info@delphinapotheke-prenzlau.de"}},
+{"lat":53.31544,"lon":13.8657,"t":{"name":"Park-Apotheke","addr:street":"Grabowstraße","addr:housenumber":"32","addr:postcode":"17291","addr:city":"Prenzlau"}},
+{"lat":53.32008,"lon":13.86972,"t":{"name":"Delphin-Apotheke","addr:street":"Brüssower Allee","addr:housenumber":"8","addr:postcode":"17291","addr:city":"Prenzlau","opening_hours":"Mo-Fr 08:00-18:00"}},
+{"lat":53.45919,"lon":13.584,"t":{"name":"Apotheke am Markt","addr:street":"Burgtorstraße","addr:housenumber":"1A","addr:postcode":"17348","addr:city":"Woldegk","phone":"+49 3963 221195"}},
+{"lat":53.45988,"lon":13.58251,"t":{"name":"Hermann-Thoms-Apotheke","addr:street":"Ernst-Thälmann-Straße","addr:housenumber":"12","addr:postcode":"17348","addr:city":"Woldegk","phone":"+49 3963 210531"}}
+]}

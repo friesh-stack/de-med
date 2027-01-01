@@ -1,0 +1,16 @@
+{"praxen":[
+{"lat":52.49356,"lon":6.9601,"t":{"name":"Ärztehaus"}},
+{"lat":52.49501,"lon":6.88791,"t":{"name":"Markt-Apotheke","addr:street":"Am Markt","addr:housenumber":"5","addr:postcode":"49843","addr:city":"Uelsen","phone":"+49 5942 808"}},
+{"lat":52.49518,"lon":6.88973,"t":{"name":"Kronen-Apotheke","addr:street":"Neuenhauser Straße","addr:housenumber":"10","addr:postcode":"49843","addr:city":"Uelsen","phone":"+49 5942 535"}},
+{"lat":52.49773,"lon":6.96511,"t":{"name":"Burg-Apotheke","addr:street":"Hauptstraße","addr:housenumber":"30","addr:postcode":"49828","addr:city":"Neuenhaus","contact:phone":"+49 5941 8400","opening_hours":"Mo-Fr 08:00-18:30; Sa 08:30-12:30","contact:email":"info@burgapotheke-neuenhaus.de"}},
+{"lat":52.49791,"lon":6.96683,"t":{"name":"Dinkel-Apotheke","opening_hours":"Mo-Fr 08:00-13:00,14:30-18:30; Sa 08:30-12:30"}},
+{"lat":52.03243,"lon":6.82227,"t":{"name":"Mühlen-Apotheke","addr:street":"Bahnhofstraße","addr:housenumber":"11","addr:postcode":"48691","addr:city":"Vreden","website":"https://www.muehlen-apotheke.eu/","opening_hours":"Mo-Th 08:15-13:00,14:30-18:30; Fr 08:15-18:30; Sa 09:00-13:00"}},
+{"lat":52.03581,"lon":6.82667,"t":{"name":"Marienapotheke","addr:street":"Wüllener Straße","addr:housenumber":"24","addr:postcode":"48691","addr:city":"Vreden"}},
+{"lat":52.03631,"lon":6.82423,"t":{"name":"Hirsch-Apotheke","addr:street":"Wessendorfer Straße","addr:housenumber":"4","addr:postcode":"48691","addr:city":"Vreden"}},
+{"lat":52.03697,"lon":6.82225,"t":{"name":"Widukind-Apotheke","addr:street":"Königstraße","addr:housenumber":"5","addr:postcode":"48691","addr:city":"Vreden"}},
+{"lat":52.03708,"lon":6.82389,"t":{"name":"Burgapotheke","addr:street":"Windmühlenstraße","addr:housenumber":"17","addr:postcode":"48691","addr:city":"Vreden","phone":"+492564 4049","website":"https://burg-apotheke-vreden.de","opening_hours":"Mo-Fr 08:30-13:00,14:30-18:30; We 08:30-13:00; Th off; Sa 09:00-12:30","email":"burgapo-vreden@t-online.de"}},
+{"lat":52.06761,"lon":6.98059,"t":{"name":"Gesundpunkt Apotheke","phone":"+49 2561 9635870","website":"https://www.gesundpunkt.de/","opening_hours":"Mo-Fr 08:30-13:00,14:30-18:30; Sa 08:30-13:00","email":"gesundpunkt@gesundpunkt.de"}},
+{"lat":52.06989,"lon":6.99233,"t":{"name":"Aesculap-Apotheke","addr:street":"Wüllener Straße","addr:housenumber":"97b","addr:postcode":"48683","addr:city":"Ahaus","contact:phone":"+49 2561 8603300","contact:website":"http://www.aesculap-ahaus.de","opening_hours":"Mo-Th 08:00-18:00; Fr 08:00-17:00; Sa 10:00-16:00","contact:email":"apotheke@aesculap-ahaus.de"}},
+{"lat":52.07324,"lon":6.91851,"t":{"name":"St. Georg-Apotheke","addr:street":"Wiegbold","addr:housenumber":"19-21","addr:postcode":"48683","addr:city":"Ahaus","phone":"+49 2561 987290","email":"urwagner@web.de"}},
+{"lat":52.12699,"lon":6.91535,"t":{"name":"Hamaland Apotheke","addr:street":"Haaksbergener Straße","addr:housenumber":"1","addr:postcode":"48683","addr:city":"Ahaus","phone":"+49 2567 443","email":"hamaland-apotheke@gmx.de"}}
+]}

@@ -1,0 +1,22 @@
+{"praxen":[
+{"lat":52.52246,"lon":12.31215,"t":{"name":"Anker-Apotheke","addr:street":"Friedensstraße","addr:housenumber":"105","addr:postcode":"14715","addr:city":"Milower Land"}},
+{"lat":52.52864,"lon":12.34065,"t":{"name":"Apotheke im Gesundheitszentrum","addr:street":"Gerhart-Hauptmann-Straße","addr:housenumber":"1","addr:postcode":"14727","addr:city":"Premnitz"}},
+{"lat":52.53081,"lon":12.3394,"t":{"name":"Fontane Apotheke","addr:street":"Heinrich-Heine-Straße","addr:housenumber":"34","addr:postcode":"14727","addr:city":"Premnitz","opening_hours":"Mo-Fr 08:00-18:00; Sa 08:00-12:00"}},
+{"lat":52.53153,"lon":12.34753,"t":{"name":"Liebig-Apotheke","addr:street":"Friedrich-Engels-Straße","addr:housenumber":"5a","addr:postcode":"14727","addr:city":"Premnitz"}},
+{"lat":52.60124,"lon":12.33771,"t":{"name":"Südstern-Apotheke","addr:street":"Große Milower Straße","addr:housenumber":"67","addr:postcode":"14712","addr:city":"Rathenow","website":"https://www.suedstern-apotheke.de/","opening_hours":"Sa 08:00-12:00; Mo-Fr 08:00-18:00"}},
+{"lat":52.60471,"lon":12.35424,"t":{"name":"Apotheke am Philosophenweg","addr:street":"Friedrich-Ebert-Ring","addr:housenumber":"57","addr:postcode":"14712","addr:city":"Rathenow","phone":"+49 3385 4948970","opening_hours":"Mo-Fr 08:00-18:00; Sa 08:00-12:00; Su,PH off"}},
+{"lat":52.60627,"lon":12.34396,"t":{"name":"Neustadt Apotheke","addr:street":"Forststraße","addr:housenumber":"58","addr:postcode":"14712","addr:city":"Rathenow","opening_hours":"Mo-Fr 08:00-18:00; Sa 08:00-12:00"}},
+{"lat":52.60723,"lon":12.33533,"t":{"name":"Altstädtische Apotheke","addr:street":"Steinstraße","addr:housenumber":"1","addr:postcode":"14712","addr:city":"Rathenow","opening_hours":"Mo-Fr 08:00-18:30; Sa 08:00-12:00"}},
+{"lat":52.61304,"lon":12.33729,"t":{"name":"Curlandapotheke","addr:street":"Curlandstraße","addr:housenumber":"70","addr:postcode":"14712","addr:city":"Rathenow","opening_hours":"Mo-Fr 08:00-18:00; Sa 08:00-12:00"}},
+{"lat":52.75119,"lon":12.34218,"t":{"name":"Otto-Lilienthal-Apotheke"}},
+{"lat":52.85336,"lon":12.4458,"t":{"name":"Vogelsang-Apotheke","addr:street":"Poststraße","addr:housenumber":"3","addr:postcode":"16845","addr:city":"Neustadt (Dosse)","phone":"+49 33970 9870","website":"https://www.vogelsang-apotheke.de/","opening_hours":"Mo-Fr 08:00-18:00; Sa 09:00-12:00"}},
+{"lat":52.89033,"lon":12.46229,"t":{"name":"Lilien-Apotheke","addr:street":"Am Markt","addr:housenumber":"22","addr:postcode":"16868","addr:city":"Wusterhausen/Dosse","phone":"+49 33979 13900","website":"https://www.lilien-apotheke-wusterhausen.de/","opening_hours":"Mo-Fr 08:00-18:30; Sa 08:00-12:00"}},
+{"lat":52.90907,"lon":12.08508,"t":{"name":"Wald-Apotheke","addr:street":"Bahnhofstraße","addr:housenumber":"37","phone":"+49 38787 70315","website":"https://www.apotheke-gloewen.de","opening_hours":"Mo-Fr 08:30-18:00; Sa 09:00-12:00; Su off","email":"waldapotheke-gloewen@web.de"}},
+{"lat":52.94192,"lon":12.38581,"t":{"name":"Fontane-Apotheke","addr:street":"Straße der Jugend","addr:housenumber":"5","addr:postcode":"16866","addr:city":"Hansestadt Kyritz","phone":"+49 33971 72025","opening_hours":"Mo-Fr 08:00-18:00; Sa 09:00-12:00"}},
+{"lat":52.94232,"lon":12.39811,"t":{"name":"Kreis-Apotheke Kyritz","addr:street":"Marktplatz","addr:housenumber":"7","addr:postcode":"16866","addr:city":"Hansestadt Kyritz","phone":"+49 33971 52323","website":"https://www.kreis-apotheke.de/"}},
+{"lat":52.58231,"lon":12.03696,"t":{"name":"Fontane Apotheke","opening_hours":"Mo-Fr 08:00-13:00,15:00-18:00; Sa 08:00-11:00"}},
+{"lat":52.67522,"lon":12.00575,"t":{"name":"Adler-Apotheke","addr:street":"Breite Straße","addr:housenumber":"53","addr:postcode":"39596","addr:city":"Arneburg","contact:phone":"+49 39321 2108","contact:website":"https://www.adler-apotheke-arneburg.de/","opening_hours":"Mo-Fr 08:00-12:30, 14:00-18:00; Sa 09:00-11:00","contact:email":"adler-apotheke@arneburg.com"}},
+{"lat":52.82487,"lon":12.07486,"t":{"name":"Markt Apotheke","phone":"+4939387721720","opening_hours":"Mo,Tu,Th,Fr 08:00-18:00; We 08:00-14:00; Sa 09:00-12:00","email":"marktapotheke-havelberg@t-online.de"}},
+{"lat":52.82914,"lon":12.07861,"t":{"name":"Dom-Apotheke","phone":"+49 39387 729140","opening_hours":"Mo-Fr 08:00-18:00; Sa 08:00-12:00"}},
+{"lat":52.83146,"lon":12.08003,"t":{"name":"Havel-Apotheke","addr:street":"Semmelweisstraße","addr:housenumber":"7","addr:postcode":"39539","addr:city":"Hansestadt Havelberg","phone":"+4939387729140","opening_hours":"Mo-Fr 08:00-18:00, Sa 08:00-12:00"}}
+]}

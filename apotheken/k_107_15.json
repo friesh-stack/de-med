@@ -1,0 +1,21 @@
+{"praxen":[
+{"lat":53.52717,"lon":7.78097,"t":{"name":"Löwen-Apotheke","addr:street":"Hauptstraße","addr:housenumber":"14","addr:postcode":"26409","addr:city":"Wittmund","phone":"+49 4462 92 31 41","opening_hours":"Mo-Th 08:30-13:00,15:00-18:30; We 08:30-13:00; Fr 08:30-13:00,15:00-18:00; Sa 09:00-12:00"}},
+{"lat":53.53535,"lon":7.94817,"t":{"name":"Mühlen-Apotheke","addr:street":"Menkestraße","addr:housenumber":"47","addr:postcode":"26419","addr:city":"Schortens","phone":"+49 4461 81414"}},
+{"lat":53.5382,"lon":7.59605,"t":{"name":"Friesen-Apotheke","addr:street":"Esenser Straße","addr:housenumber":"291","addr:postcode":"26607","addr:city":"Aurich","phone":"+49 4947 265"}},
+{"lat":53.53885,"lon":7.94785,"t":{"name":"gesundleben","addr:street":"Menkestraße","addr:housenumber":"10","addr:postcode":"26419","addr:city":"Schortens","phone":"+49 4461 8866"}},
+{"lat":53.54152,"lon":7.94937,"t":{"name":"Vital-Apotheke","addr:street":"Menkestraße","addr:housenumber":"3","addr:postcode":"26419","addr:city":"Schortens","phone":"+49 4461 986250"}},
+{"lat":53.55256,"lon":7.99039,"t":{"name":"Brunnen-Apotheke","addr:street":"Peter-Grave-Straße","addr:housenumber":"1","addr:postcode":"26419","addr:city":"Schortens","phone":"+49 4423 6241"}},
+{"lat":53.57263,"lon":7.89545,"t":{"name":"Bären-Apotheke","addr:street":"Bahnhofstraße","addr:housenumber":"3","addr:postcode":"26441","addr:city":"Jever","opening_hours":"Mo-Fr 08:00-18:30; Sa,Su,PH off"}},
+{"lat":53.57318,"lon":7.90207,"t":{"name":"Hof-Apotheke","addr:street":"Schloßstraße","addr:housenumber":"5","addr:postcode":"26441","addr:city":"Jever","website":"http://www.hof-apotheke24.de","opening_hours":"Mo,Tu 08:00-13:30,14:30-18:30; We-Fr 08:00-13:30,14:30-18:00; Sa 08:30-12:30; Su,PH off"}},
+{"lat":53.57338,"lon":7.89939,"t":{"name":"Löwen-Apotheke","addr:street":"Steinstraße","addr:housenumber":"1","addr:postcode":"26441","addr:city":"Jever","phone":"+49 4461 2225","opening_hours":"Mo,We,Th 08:30-13:00,14:30-18:00; Tu,Fr 08:15-13:00,14:30-18:00; Sa 09:00-13:00; Su,PH off"}},
+{"lat":53.57412,"lon":7.90405,"t":{"name":"Schloß-Apotheke","addr:street":"Alter Markt","addr:housenumber":"1","addr:postcode":"26441","addr:city":"Jever","contact:phone":"+49 4461 6866","contact:website":"https://www.schloss-apotheke-jever.de/","opening_hours":"Mo-Fr 08:00-18:30; Sa 08:30-14:00; Su,PH off"}},
+{"lat":53.57477,"lon":7.78329,"t":{"name":"Apotheke am Markt","addr:street":"Am Markt","addr:housenumber":"10","addr:postcode":"26409","addr:city":"Wittmund","contact:phone":"+49 4462 3333","contact:website":"https://www.apo-am-markt-wittmund.de/","opening_hours":"Mo-Tu 08:30-13:00, 14:30-18:30; We 08:30-13:00; Th-Fr 08:30-13:00, 14:30-18:30; Sa 09:00-12:30; PH off"}},
+{"lat":53.57532,"lon":7.55652,"t":{"name":"Linden-Apotheke"}},
+{"lat":53.57752,"lon":7.77984,"t":{"name":"Finkenburg-Apotheke"}},
+{"lat":53.60375,"lon":7.70826,"t":{"name":"Friesen-Apotheke","addr:street":"Bahnhofstraße","addr:housenumber":"26","addr:postcode":"26409","addr:city":"Wittmund"}},
+{"lat":53.64592,"lon":7.60871,"t":{"name":"Löwen-Apotheke","addr:street":"Herdetor","addr:housenumber":"26","addr:postcode":"26427","opening_hours":"Mo-Fr 08:00-13:30,14:30-18:00; Sa 08:30-13:00"}},
+{"lat":53.64685,"lon":7.61098,"t":{"name":"Bären Apotheke","opening_hours":"Mo-Fr 08:00-18:30; Sa 08:30-13:00"}},
+{"lat":53.65993,"lon":7.91659,"t":{"name":"Sonnen-Apotheke","addr:street":"Jeversche Straße","addr:housenumber":"23","addr:postcode":"26434","addr:city":"Wangerland","contact:phone":"+49 4463 202","contact:website":"https://www.apotheke-hohenkirchen.de/","opening_hours":"Mo-Fr 08:00-12:30,14:30-18:30; We,Sa 08:00-12:30"}},
+{"lat":53.76988,"lon":7.6942,"t":{"name":"Insel-Apotheke","contact:phone":"+49 4976 597","opening_hours":"Mo-Fr 09:15-12:00, Mo,Tu,Th,Fr 15:00-18:00, We,Su 17:00-18:00, PH,Su 10:30-12:00,17:00-18:00; Sa off"}},
+{"lat":53.79129,"lon":7.89979,"t":{"name":"Insel-Apotheke","addr:street":"Zedeliusstraße","addr:housenumber":"31","addr:postcode":"26486","addr:city":"Wangerooge","phone":"+49 4469 1435","website":"https://www.insel-apotheke-wangerooge.de/","opening_hours":"Mo-Sa 09:00-12:30, Mo,Tu,Th,Fr 16:00-18:00"}}
+]}

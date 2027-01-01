@@ -1,0 +1,6 @@
+{"praxen":[
+{"lat":52.51569,"lon":6.99671,"t":{"name":"Rats-Apotheke","addr:street":"Dr.-Picardt-Straße","addr:housenumber":"44","addr:postcode":"49828","addr:city":"Neuenhaus","opening_hours":"Mo-Fr 08:00-13:00,14:00-18:30, Sa 08:00-13:00"}},
+{"lat":52.58066,"lon":6.94508,"t":{"name":"Vechtetal-Apotheke","addr:street":"Wilsumer Straße","addr:housenumber":"3d","addr:postcode":"49846","addr:city":"Hoogstede","phone":"+49 5944 9969994"}},
+{"lat":52.60588,"lon":6.85166,"t":{"name":"Müller´sche Apotheke"}},
+{"lat":52.61517,"lon":6.84831,"t":{"name":"Apotheke am Wäldchen"}}
+]}

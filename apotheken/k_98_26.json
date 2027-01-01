@@ -1,0 +1,9 @@
+{"praxen":[
+{"lat":49.01183,"lon":13.22511,"t":{"name":"Raphael Apotheke am Anger Zwiesel","addr:street":"Angerstraße","addr:housenumber":"34","addr:postcode":"94227","addr:city":"Zwiesel","website":"https://www.raphael-apotheken.de/","opening_hours":"Mo,Tu,We,Th,Fr 07:30-18:00; Sa 08:00-12:00"}},
+{"lat":49.01201,"lon":13.2252,"t":{"name":"Arberland Apotheke am Anger","addr:street":"Angerstraße","addr:housenumber":"32","addr:postcode":"94227","addr:city":"Zwiesel","contact:phone":"+49 9922 84530","website":"https://www.arberlandapotheke.de/","opening_hours":"Mo-Fr 07:30-18:30; We 07:30-18:00; Sa 08:00-12:00"}},
+{"lat":49.01229,"lon":13.2259,"t":{"name":"Arberland Apotheke","addr:street":"Angerstraße","addr:housenumber":"28","addr:postcode":"94227","addr:city":"Zwiesel","website":"https://www.arberlandapotheke.de/","opening_hours":"Mo-Fr 07:30-18:30; We 07:30-18:00; Sa 08:00-12:00"}},
+{"lat":49.01339,"lon":13.23101,"t":{"name":"Raphael Apotheke am Stadtplatz Zwiesel","website":"https://www.raphael-apotheken.de/","opening_hours":"Mo-Fr 08:00-18:00"}},
+{"lat":49.06938,"lon":13.0996,"t":{"name":"Marien-Apotheke","contact:phone":"+49 9924 223"}},
+{"lat":49.10711,"lon":13.01045,"t":{"name":"Zellertalapotheke","opening_hours":"Mo-Fr 08:00-12:30,13:30-18:30; Sa 08:30-12:00"}},
+{"lat":49.19842,"lon":13.04858,"t":{"name":"Osser-Apotheke","addr:street":"Marktplatz","addr:housenumber":"24","addr:postcode":"93462","addr:city":"Lam"}}
+]}

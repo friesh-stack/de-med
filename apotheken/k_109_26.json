@@ -1,0 +1,4 @@
+{"praxen":[
+{"lat":54.56503,"lon":13.10375,"t":{"name":"Rezeptsammelstelle Vitte","addr:street":"Süderende","addr:housenumber":"57","addr:postcode":"18565","addr:city":"Insel Hiddensee","phone":"+49 38300 50110","opening_hours":"24/7"}},
+{"lat":54.63657,"lon":13.34279,"t":{"name":"Kap-Apotheke","addr:street":"Max-Reimann-Straße","addr:housenumber":"2","addr:postcode":"18556","addr:city":"Altenkirchen","phone":"+49 38391 287","website":"https://www.jasmund-apotheke-sagard.de/apotheke/kapapotheke.htm","opening_hours":"Mo-Fr 08:00-12:30, 14:30-18:00; Sa 09:00-12:00","email":"kap-apotheke@jasmund-apotheke-sagard.de"}}
+]}

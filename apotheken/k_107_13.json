@@ -1,0 +1,6 @@
+{"praxen":[
+{"lat":53.58523,"lon":6.66554,"t":{"name":"Neue Apotheke","addr:street":"Neue Straße","addr:housenumber":"35","addr:postcode":"26757","addr:city":"Borkum","phone":"+49 4922 9243436","website":"https://www.neue-apotheke-borkum.de/","opening_hours":"Mo-Fr 08:30-13:00,15:00-18:30; Sa 08:30-13:00; Su off"}},
+{"lat":53.58784,"lon":6.66299,"t":{"name":"Insel-Apotheke","addr:street":"Georg-Schütte-Platz","addr:housenumber":"4","addr:postcode":"26757","addr:city":"Borkum","phone":"+49 4922 3500","website":"https://insel-apotheke-borkum.de/","contact:website":"https://insel-apotheke-borkum.de/","opening_hours":"Mo-Fr 08:30-18:30; Sa 08:30-13:00; Apr-Oct: Su 11:00-12:00"}},
+{"lat":53.58808,"lon":6.66761,"t":{"name":"Nordsee-Apotheke","addr:street":"Neue Straße","addr:housenumber":"2","addr:postcode":"26757","addr:city":"Borkum","phone":"+49 4922 818","website":"https://www.nordsee-apotheke.de/","opening_hours":"Mo-Sa 09:00-13:00; Mo-Fr 15:00-18:00"}},
+{"lat":53.67839,"lon":6.99755,"t":{"name":"Seehund-Apotheke","contact:phone":"+49 4935 1041","website":"https://www.juist-unterkunft.de/Karte-Juist/Seehund-Apotheke.htm","opening_hours":"Mo-Fr 09:00-12:00,15:30-18:00; Sa 09:00-12:00; Su 11:00-12:00"}}
+]}

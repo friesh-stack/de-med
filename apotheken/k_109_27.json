@@ -1,0 +1,6 @@
+{"praxen":[
+{"lat":54.515,"lon":13.64116,"t":{"name":"Störtebeker-Apotheke","addr:street":"Hauptstraße","addr:housenumber":"69A","addr:postcode":"18546","addr:city":"Sassnitz","phone":"+49 38392 36851","opening_hours":"Mo-Fr 09:00-19:00; Sa 08:30-13:00"}},
+{"lat":54.51561,"lon":13.63947,"t":{"name":"Hanse Apotheke","addr:street":"Bachstraße","addr:housenumber":"17B","addr:postcode":"18546","addr:city":"Sassnitz","phone":"+49 38392 67633","opening_hours":"Mo-Fr 08:00-12:00, Mo,Tu,Th 15:00-18:00"}},
+{"lat":54.51616,"lon":13.64381,"t":{"name":"Baltic Apotheke","addr:street":"Hauptstraße","addr:housenumber":"12","addr:postcode":"18546","addr:city":"Sassnitz","phone":"+49 38392 23166"}},
+{"lat":54.52895,"lon":13.55374,"t":{"name":"Jasmund Apotheke","addr:street":"Schulstraße","addr:housenumber":"1a","addr:postcode":"18551","addr:city":"Sagard","phone":"+49 38302 2748","website":"https://www.jasmund-apotheke-sagard.de/apotheke/willkommen.htm","opening_hours":"Mo-Fr 08:00-13:00, 14:00-18:00; Sa 09:00-12:00"}}
+]}

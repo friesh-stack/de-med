@@ -1,0 +1,12 @@
+{"praxen":[
+{"lat":50.49077,"lon":6.44021,"t":{"name":"Sonnen Apotheke","addr:street":"Kölner Straße","addr:housenumber":"58","addr:postcode":"53940","addr:city":"Hellenthal","phone":"+49 2482 1387"}},
+{"lat":50.49617,"lon":6.46075,"t":{"name":"Adler-Apotheke","phone":"+49 2482 2206","website":"http://adlerapo.de","opening_hours":"Mo, Tu, Th, Fr 08:30-18:30; We 08:30-14:00; Sa 08:30-13:00"}},
+{"lat":50.01108,"lon":6.29444,"t":{"name":"Schloss Apotheke"}},
+{"lat":50.0143,"lon":6.29187,"t":{"name":"Schloss Apotheke","addr:street":"Poststraße","addr:housenumber":"3","addr:postcode":"54673","addr:city":"Neuerburg","phone":"+49 656 42198","website":"https://www.apotheke-neuerburg.de/","opening_hours":"Mo-Fr 08:00-18:30; We 08:00-13:00; Sa 09:00-12:30","email":"service@apotheke-neuerburg.de"}},
+{"lat":50.08889,"lon":6.27218,"t":{"name":"Apotheke im Islek","addr:street":"Rote-Kreuz-Straße","addr:housenumber":"5","addr:postcode":"54687","addr:city":"Arzfeld","phone":"+49 6550 9298727","website":"https://apotheke-im-islek.de/","opening_hours":"Mo,Tu,Th,Fr 08:00-13:00,15:00-18:30; We 08:00-13:00; Sa 09:00-12:00","email":"info@apotheke-im-islek.de"}},
+{"lat":50.09223,"lon":6.36325,"t":{"name":"Einhorn Apotheke","addr:street":"Hauptstraße","addr:housenumber":"22","addr:postcode":"54649","addr:city":"Waxweiler","phone":"+49 6554 93040","website":"https://www.einhornapotheke-waxweiler.de/","opening_hours":"Mo-Fr 08:30-13:00,14:00-18:00; Sa 08:30-12:00"}},
+{"lat":50.15799,"lon":6.46547,"t":{"name":"Burgapotheke","addr:street":"Alter Markt","addr:housenumber":"9","addr:postcode":"54614","addr:city":"Schönecken","opening_hours":"Mo,Tu,Th,Fr 08:00-18:00; We 08:00-13:00; Sa 08:00-12:00"}},
+{"lat":50.20747,"lon":6.42317,"t":{"name":"Adler-Apotheke","addr:street":"Hahnstraße","addr:housenumber":"3","addr:postcode":"54595","addr:city":"Prüm","opening_hours":"Mo-Fr 08:30-13:00,14:00-18:00; Sa 08:30-12:00"}},
+{"lat":50.20836,"lon":6.42608,"t":{"name":"Apotheke am Teichplatz","opening_hours":"Mo-Fr 08:00-18:00; Sa 09:00-13:00; PH closed"}},
+{"lat":50.24013,"lon":6.28685,"t":{"name":"Apotheke in Bleialf"}}
+]}

@@ -1,0 +1,4 @@
+{"praxen":[
+{"lat":50.99292,"lon":5.99629,"t":{"name":"Hirsch Apotheke","addr:street":"Sittarder Straße","addr:housenumber":"9","addr:postcode":"52538","addr:city":"Gangelt","phone":"+49 2454 92140"}},
+{"lat":50.99624,"lon":5.99925,"t":{"name":"Grenzland-Apotheke","addr:street":"Lindenstraße","addr:housenumber":"2","addr:postcode":"52538","addr:city":"Gangelt","phone":"+49 2454 938638","website":"https://www.grenzland-apotheke-gangelt.de/","opening_hours":"Mo-Fr 08:00-13:00,14:30-18:30; Sa 08:00-13:00","email":"grenzlandapotheke@t-online.de"}}
+]}

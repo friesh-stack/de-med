@@ -1,0 +1,15 @@
+{"praxen":[
+{"lat":52.50312,"lon":14.14037,"t":{"name":"Stadt-Apotheke","addr:street":"Ernst-Thälmann-Straße","addr:housenumber":"79","addr:postcode":"15374","addr:city":"Müncheberg","contact:phone":"+49 33432 347"}},
+{"lat":52.52886,"lon":14.3841,"t":{"name":"Turm-Apotheke","opening_hours":"Mo-Fr 08:00-18:00"}},
+{"lat":52.52938,"lon":14.36702,"t":{"name":"Apotheke am EKZ","addr:street":"Diedersdorfer Straße","addr:housenumber":"12a","addr:postcode":"15306","addr:city":"Seelow","phone":"+49 3346 88991","opening_hours":"Mo-Fr 08:30-13:00,14:00-19:00"}},
+{"lat":52.5676,"lon":14.07343,"t":{"name":"Adler-Apotheke","addr:street":"Hauptstraße","addr:housenumber":"3","addr:postcode":"15377","addr:city":"Buckow (Märkische Schweiz)","contact:phone":"+49 33433 228","contact:website":"http://www.adler-apotheke-buckow.de","opening_hours":"Mo,Tu,Th,Fr 08:00-18:00; Sa 09:00-12:00; We 08:00-13:00; Su off"}},
+{"lat":52.59717,"lon":14.23583,"t":{"name":"Schloss Apotheke","opening_hours":"Mo-Fr 08:00-13:00,14:00-18:00, Sa 09:00-12:00"}},
+{"lat":52.6464,"lon":14.36018,"t":{"name":"Fontane-Apotheke","addr:street":"Fontanestraße","addr:housenumber":"20","addr:postcode":"15324","addr:city":"Letschin","phone":"+49 33475 50231","website":"https://www.fontane-apotheke-letschin.de/","opening_hours":"Mo-Fr 08:00-18:00; Sa 08:00-12:00"}},
+{"lat":52.71801,"lon":14.13641,"t":{"name":"Wriezen Apotheke","addr:street":"Wilhelmstraße","addr:housenumber":"24","addr:postcode":"16269","addr:city":"Wriezen","phone":"+49 33456 2841","website":"https://www.wriezen-apotheke.de/","opening_hours":"Mo-Fr 08:00-18:30; Sa 08:00-12:00; Su off"}},
+{"lat":52.71835,"lon":14.1344,"t":{"name":"Adler-Apotheke","phone":"+49 33456 2054","website":"http://www.adler-apotheke-wriezen.de/","opening_hours":"Mo-Fr 08:00-18:30; Sa 08:00-12:00"}},
+{"lat":52.72089,"lon":14.13638,"t":{"name":"Wriezen-Apotheke","opening_hours":"Mo-Fr 08:00-18:00; Sa 08:00-12:00"}},
+{"lat":52.78629,"lon":14.03147,"t":{"name":"Alte Apotheke","addr:street":"Königstraße","addr:housenumber":"10","addr:postcode":"16259","addr:city":"Bad Freienwalde (Oder)","phone":"+49 3344 3709","website":"https://www.alteapotheke24.de/","opening_hours":"Mo-Fr 08:00-18:30; Sa 08:00-12:00; PH off"}},
+{"lat":52.78757,"lon":14.0308,"t":{"name":"Brunnen-Apotheke","addr:street":"Karl-Marx-Straße","addr:housenumber":"27","addr:postcode":"16259","addr:city":"Bad Freienwalde (Oder)","phone":"+49 3344 3667","opening_hours":"Mo-Fr 08:00-18:30; Sa 08:30-13:30; PH off"}},
+{"lat":52.79435,"lon":14.04203,"t":{"name":"Alte Apotheke im Kaufland","addr:street":"Eduardshof","addr:housenumber":"3","addr:postcode":"16259","addr:city":"Bad Freienwalde (Oder)","phone":"+49 3344 300805","website":"https://www.alteapotheke24.de/alte-apotheke-im-kaufland/","opening_hours":"Mo-Sa 09:00-20:00"}},
+{"lat":52.86579,"lon":14.04393,"t":{"name":"Landesapotheke","addr:street":"Berliner Straße","addr:housenumber":"84","addr:postcode":"16248","addr:city":"Oderberg","phone":"+49 33369 75799","website":"https://www.alteapotheke24.de/landesapotheke-oderberg/","opening_hours":"Mo-Fr 08:00-18:00; Sa 08:00-12:00"}}
+]}
