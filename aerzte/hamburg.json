@@ -1,6 +1,4 @@
 {"praxen":[
-{"lat":40.55955,"lon":-75.97543,"t":{"name":"Hamburg Animal Hospital","amenity":"veterinary","addr:street":"Franklin Street","addr:housenumber":"737","addr:postcode":"19526","addr:city":"Hamburg","phone":"+1-610-562-5000","website":"https://www.hamburganimalhospital.com/"}},
-{"lat":41.15672,"lon":-74.57301,"t":{"name":"Hamburg Vet","amenity":"veterinary"}},
 {"lat":53.40621,"lon":10.17601,"t":{"name":"Allgemeinarzt","amenity":"doctors","healthcare:speciality":"general"}},
 {"lat":53.40976,"lon":10.1715,"t":{"name":"Hausarztpraxis Kirchwerder","amenity":"doctors","healthcare:speciality":"general","addr:street":"Süderquerweg","addr:housenumber":"155","addr:postcode":"21037","addr:city":"Hamburg","website":"https://www.hausarzt-kirchwerder.de/"}},
 {"lat":53.42454,"lon":9.97929,"t":{"name":"PHV-Dialysezentrum Hamburg-Sinstorf","amenity":"doctors","healthcare:speciality":"nephrology","contact:phone":"+49 40 769837-0","contact:website":"https://www.phv-dialyse.de/hamburg-sinstorf/","opening_hours":"Mo,We,Fr 07:00-20:00, Tu,Th,Sa 07:00-14:00"}},
